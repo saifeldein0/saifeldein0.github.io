@@ -1,0 +1,478 @@
+<!doctype html><html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سيف الدين · مواقع وتطبيقات جوال</title>
+<meta name="description" content="أنا سيف الدين من القاهرة. أبني مواقع وتطبيقات وأدوات بالعربية والإنجليزية، مستعينًا بالذكاء الاصطناعي لأنجز بسرعة، وأختبر ما أبنيه بنفسي.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0e0e11">
+<script>(function (root) {
+  try {
+    if (localStorage.getItem('theme') !== 'light') return;
+    root.dataset.theme = 'light';
+    document.querySelector('[name=theme-color]').content = '#ffffff';
+  } catch (e) {}
+})(document.documentElement);</script>
+<script>(function (root) {
+  try {
+    var spot = sessionStorage.getItem('spot');
+    if (!spot) return;
+    sessionStorage.removeItem('spot');
+    root.dataset.spot = root.dataset.place = spot;
+    history.replaceState(null, '', location.pathname + location.search);
+    setTimeout(function () { delete root.dataset.spot; }, 2000);
+  } catch (e) {}
+})(document.documentElement);</script>
+<link rel="canonical" href="https://saifeldein0.github.io/ar/">
+<link rel="alternate" hreflang="ar" href="https://saifeldein0.github.io/ar/">
+<link rel="alternate" hreflang="en" href="https://saifeldein0.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="سيف الدين · مواقع وتطبيقات جوال">
+<meta property="og:description" content="أنا سيف الدين من القاهرة. أبني مواقع وتطبيقات وأدوات بالعربية والإنجليزية، مستعينًا بالذكاء الاصطناعي لأنجز بسرعة، وأختبر ما أبنيه بنفسي.">
+<meta property="og:url" content="https://saifeldein0.github.io/ar/">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://saifeldein0.github.io/og-ar.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://saifeldein0.github.io/og-ar.jpg">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="/css/site.css">
+<script type="module" src="/js/site.js"></script>
+</head>
+<body>
+<nav class="dock" aria-label="الرئيسية">
+  <div class="dock-links">
+    <span class="slide" aria-hidden="true"></span>
+    <a class="mark" href="#top">سيف</a>
+    <a href="#me">عني</a>
+    <a href="#projects">المشاريع</a>
+    <a href="#say-hi">راسلني</a>
+  </div>
+  <span class="sep" aria-hidden="true"></span>
+  <button class="round js-only" id="theme" type="button" aria-label="التحويل إلى الوضع الفاتح" data-light="التحويل إلى الوضع الفاتح" data-dark="التحويل إلى الوضع الداكن">
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2M12 19.2v2M2.8 12h2M19.2 12h2M5.5 5.5l1.4 1.4M17.1 17.1l1.4 1.4M18.5 5.5l-1.4 1.4M6.9 17.1l-1.4 1.4"/></svg>
+    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4 8.2 8.2 0 1 0 20 14.2Z"/></svg>
+  </button>
+  <a class="round lang" href="/" lang="en" hreflang="en" aria-label="English">EN</a>
+</nav>
+<main>
+<section class="hero" id="top">
+  <div class="glow" aria-hidden="true"><div class="orb b"><i></i></div><div class="orb p"><i></i></div></div>
+  <div class="page">
+    <p class="hello rise">أهلًا، أنا</p>
+    <h1 class="name rise" style="--d:60ms"><span class="both" id="name"><span>سيف الدين</span> <span class="alt" lang="en" dir="auto">Saif Eldein</span></span></h1>
+    <p class="intro rise" style="--d:130ms">أحب أن أستعمل الذكاء الاصطناعي والتقنية لأُبرز هوية كل إنسان أو نشاط تجاري أو مشروع، ولأُحدث تغييرًا ينفع الناس حقًا في حياتهم اليومية.</p>
+    <div class="acts rise" style="--d:200ms">
+      <a class="btn main magnet" href="#projects">شاهد ما بنيته</a>
+      <a class="btn" href="#say-hi">راسلني</a>
+    </div>
+    <div class="cats">
+      <a class="cat rise" href="#projects" data-cat="web" style="--d:260ms"><span class="t">مواقع ومنصات</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+      <a class="cat rise" href="#projects" data-cat="mobile" style="--d:320ms"><span class="t">تطبيقات جوال</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+      <a class="cat rise" href="#projects" data-cat="tools" style="--d:380ms"><span class="t">أدوات</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+    </div>
+  </div>
+</section>
+<section class="me" id="me" aria-labelledby="me-h">
+  <div class="page">
+    <h2 class="rise" id="me-h">نبذة عني</h2>
+    <div class="bento">
+      <article class="tile rise t-cairo" id="cairo">
+        <div class="top"><h3>القاهرة، مصر</h3><p class="quiet js-only" id="date"></p></div>
+        <div class="dial">
+        <svg class="arc" viewBox="0 0 428 184" aria-hidden="true"><defs><linearGradient id="ag" gradientUnits="userSpaceOnUse" x1="10" x2="418"><stop offset=".1" style="stop-color:var(--blue)"/><stop offset=".9" style="stop-color:var(--pink)"/></linearGradient><radialGradient id="hg"><stop offset="0" style="stop-color:var(--pink);stop-opacity:.75"/><stop offset=".5" style="stop-color:var(--blue);stop-opacity:.28"/><stop offset="1" style="stop-color:var(--blue);stop-opacity:0"/></radialGradient></defs><path class="track" d="M14 146A200 134 0 0 1 414 146"/><g class="ticks"><circle cx="14" cy="146" r="2"/><circle cx="72.6" cy="51.2" r="2"/><circle cx="214" cy="12" r="2"/><circle cx="355.4" cy="51.2" r="2"/><circle cx="414" cy="146" r="2"/></g><path class="gone"/><g class="js-only" id="now"><circle class="halo" r="34"/><circle r="11"/></g><text x="14" y="180">00</text><text x="93" y="76">06</text><text x="214" y="42">12</text><text x="335" y="76">18</text><text x="414" y="180">24</text></svg>
+        <div class="clock js-only" lang="en"><span id="time"></span><small id="sec" aria-hidden="true"></small></div>
+        </div>
+      </article>
+      <article class="tile rise t-day" id="day" style="--d:70ms">
+        <div class="words">
+          <h3 class="big">أعمل في الذكاء الاصطناعي بدوام كامل، ولذلك أعرف متى أشكّ فيه.</h3>
+          <div class="legend"><button class="again js-only" type="button" aria-label="نقاط جديدة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 6.3M20 5v6h-6"/></svg></button><p>النقاط الممتلئة تُعلّم الخط، والمفرّغة تختبره.</p></div>
+        </div>
+        <div class="fit" aria-hidden="true"><svg viewBox="0 0 340 220"><defs><linearGradient id="fg" gradientUnits="userSpaceOnUse" x1="14" x2="326"><stop offset="0" style="stop-color:var(--blue)"/><stop offset="1" style="stop-color:var(--pink)"/></linearGradient></defs><line x1="18.7" x2="18.7" y1="150" y2="153.9"/><line x1="45.2" x2="45.2" y1="182" y2="173.3"/><line x1="73.3" x2="73.3" y1="168" y2="177.2"/><line x1="104.5" x2="104.5" y1="178" y2="165.9"/><line x1="135.7" x2="135.7" y1="132" y2="143.4"/><line x1="166.9" x2="166.9" y1="122" y2="115.0"/><line x1="196.5" x2="196.5" y1="82" y2="87.3"/><line x1="226.2" x2="226.2" y1="66" y2="63.6"/><line x1="257.4" x2="257.4" y1="40" y2="48.0"/><line x1="290.1" x2="290.1" y1="62" y2="47.6"/><line x1="318.2" x2="318.2" y1="58" y2="64.8"/><line x1="88.9" x2="88.9" y1="188" y2="173.3"/><line x1="151.3" x2="151.3" y1="116" y2="129.6"/><line x1="241.8" x2="241.8" y1="58" y2="54.3"/><line x1="305.7" x2="305.7" y1="46" y2="54.9"/><path d="M14.0 148.6L21.8 157.1L29.6 164.0L37.4 169.4L45.2 173.3L53.0 176.0L60.8 177.4L68.6 177.6L76.4 176.7L84.2 174.8L92.0 172.1L99.8 168.5L107.6 164.1L115.4 159.0L123.2 153.4L131.0 147.3L138.8 140.7L146.6 133.9L154.4 126.7L162.2 119.4L170.0 112.0L177.8 104.6L185.6 97.3L193.4 90.1L201.2 83.2L209.0 76.6L216.8 70.4L224.6 64.7L232.4 59.6L240.2 55.1L248.0 51.4L255.8 48.5L263.6 46.5L271.4 45.5L279.2 45.5L287.0 46.7L294.8 49.2L302.6 53.0L310.4 58.1L318.2 64.8L326.0 73.0"/><circle cx="18.7" cy="150" r="5"/><circle cx="45.2" cy="182" r="5"/><circle cx="73.3" cy="168" r="5"/><circle cx="104.5" cy="178" r="5"/><circle cx="135.7" cy="132" r="5"/><circle cx="166.9" cy="122" r="5"/><circle cx="196.5" cy="82" r="5"/><circle cx="226.2" cy="66" r="5"/><circle cx="257.4" cy="40" r="5"/><circle cx="290.1" cy="62" r="5"/><circle cx="318.2" cy="58" r="5"/><circle class="test" cx="88.9" cy="188" r="5"/><circle class="test" cx="151.3" cy="116" r="5"/><circle class="test" cx="241.8" cy="58" r="5"/><circle class="test" cx="305.7" cy="46" r="5"/></svg></div>
+      </article>
+      <article class="tile rise t-lang" id="languages">
+        <div class="flip">
+          <span class="face f1"><small>العربية والإنجليزية</small><b>أهلًا</b></span>
+          <span class="face f2"><small aria-hidden="true">العربية والإنجليزية</small><b lang="en">Hello</b></span>
+        </div>
+      </article>
+      <article class="tile rise t-use" id="uses" style="--d:70ms">
+        <h3>أستعمل ما أبنيه</h3>
+        <div class="uses">
+          <a class="use" href="#mizan"><span class="mini bars" aria-hidden="true"><i></i><i></i><i></i></span><span><b>ميزان</b><small>تطبيق الميزانية الذي أستعمله كل يوم</small></span></a>
+          <a class="use" href="#diwan"><span class="mini q" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span><b>ديوان</b><small>مدير مهامي</small></span></a>
+        </div>
+      </article>
+      <article class="tile rise t-how" id="how">
+        <h3>كيف أعمل</h3>
+        <p class="big">أختبر ما أبنيه، بادئًا <mark>بما قد يتعطّل فيه.</mark> وما يكتبه الذكاء الاصطناعي <mark>أقرؤه بعين المختبِر</mark> وأصحّحه قبل أن يصل إليك. ثم أسلّمك دليل استعمال وبيانات تجريبية ومستودعًا مرتّبًا، <mark>لتشغّله من دوني.</mark></p>
+      </article>
+      <article class="tile rise t-count" id="fields" style="--d:70ms">
+        <h3>مجالات بنيت فيها</h3>
+        <div class="fields" role="group" aria-label="المجالات"><div class="field" data-field="healthcare"><span>الرعاية الصحية</span><span class="pips" aria-hidden="true"><i data-cat="web"></i><i data-cat="web"></i><i data-cat="mobile"></i><i data-cat="mobile"></i></span></div><div class="field" data-field="education"><span>التعليم</span><span class="pips" aria-hidden="true"><i data-cat="web"></i><i data-cat="web"></i><i data-cat="tools"></i><i data-cat="tools"></i><i data-cat="tools"></i></span></div><div class="field" data-field="small-business"><span>الأعمال الصغيرة</span><span class="pips" aria-hidden="true"><i data-cat="web"></i></span></div><div class="field" data-field="b2b-sales"><span>مبيعات بين الشركات</span><span class="pips" aria-hidden="true"><i data-cat="web"></i></span></div><div class="field" data-field="personal-finance"><span>المالية الشخصية</span><span class="pips" aria-hidden="true"><i data-cat="tools"></i></span></div><div class="field" data-field="productivity"><span>تنظيم المهام والوقت</span><span class="pips" aria-hidden="true"><i data-cat="tools"></i><i data-cat="tools"></i><i data-cat="tools"></i></span></div><div class="field" data-field="research"><span>البحث العلمي</span><span class="pips" aria-hidden="true"><i data-cat="web"></i><i data-cat="mobile"></i></span></div></div>
+        <div class="named" aria-live="polite"><p class="quiet js-only" data-field="">اختر مجالًا لترى ما بنيته فيه، وبأي تقنيات.</p><p data-field="healthcare"><span class="no-js">الرعاية الصحية: </span><a href="#mashwary-nour">مشواري نور</a>، <a href="#ihea">IHEA</a>، <a href="#motab3a">متابعة</a>، <a href="#dosemate">DoseMate</a></p><p data-field="education"><span class="no-js">التعليم: </span><a href="#tadarus-academy">تدارس للعلوم الشرعية</a>، <a href="#quran-academy">أكاديمية تعلّم القرآن والعربية</a>، <a href="#tadarus-auto-editor">مونتاج تدارس</a>، <a href="#grant-board">Grant board</a>، <a href="#learning-plan-tracker">Learning Plan Tracker</a></p><p data-field="small-business"><span class="no-js">الأعمال الصغيرة: </span><a href="#cafe-pos">Cafe-POS</a></p><p data-field="b2b-sales"><span class="no-js">مبيعات بين الشركات: </span><a href="#ihea">IHEA</a></p><p data-field="personal-finance"><span class="no-js">المالية الشخصية: </span><a href="#mizan">ميزان</a></p><p data-field="productivity"><span class="no-js">تنظيم المهام والوقت: </span><a href="#diwan">ديوان</a>، <a href="#grant-board">Grant board</a>، <a href="#learning-plan-tracker">Learning Plan Tracker</a></p><p data-field="research"><span class="no-js">البحث العلمي: </span><a href="#mashwary-nour">مشواري نور</a>، <a href="#motab3a">متابعة</a></p></div>
+        <p class="with">بتقنيات</p>
+        <ul class="techs" aria-label="التقنيات" dir="ltr"><li data-fields="healthcare research">Next.js</li><li data-fields="healthcare research">React</li><li data-fields="healthcare research">TypeScript</li><li data-fields="healthcare research">PostgreSQL</li><li data-fields="healthcare research">Vitest</li><li data-fields="healthcare research">Playwright</li><li data-fields="healthcare b2b-sales education">WordPress</li><li data-fields="education small-business">Laravel</li><li data-fields="education small-business">Livewire</li><li data-fields="education small-business">Filament</li><li data-fields="education small-business">Tailwind CSS</li><li data-fields="education small-business">Pest</li><li data-fields="small-business">SQLite</li><li data-fields="education">Node.js</li><li data-fields="education">FFmpeg</li><li data-fields="education">Whisper</li><li data-fields="education">llama.cpp</li><li data-fields="education">Poppler</li><li data-fields="healthcare research">Flutter</li><li data-fields="healthcare research">Firebase Auth</li><li data-fields="healthcare research">Cloud Firestore</li><li data-fields="personal-finance">Electron</li><li data-fields="personal-finance productivity education">JavaScript</li><li data-fields="personal-finance">Cloudflare Workers</li><li data-fields="personal-finance">Durable Objects</li></ul>
+      </article>
+    </div>
+    <section class="edge" id="edge" aria-labelledby="edge-h">
+      <h2 class="rise" id="edge-h">ما أضيفه إلى مشروعك</h2>
+      <ul><li class="rise" style="--d:0ms"><h3>عين المختبِر</h3><p>أحمل شهادة ISTQB لاختبار البرمجيات (المستوى التأسيسي)، فأبحث عمّا قد يتعطّل قبل أن يكتشفه عملاؤك.</p></li><li class="rise" style="--d:70ms"><h3>ذكاء اصطناعي أراجعه بنفسي</h3><p>الذكاء الاصطناعي عملي بدوام كامل. أنجز به بسرعة، ولديّ من الخبرة التقنية ما يكفي لألتقط أخطاءه وأصحّحها.</p></li><li class="rise" style="--d:0ms"><h3>أكثر من مجال</h3><p>بنيت للرعاية الصحية وتقنيات التعليم والأعمال الصغيرة، فكثيرًا ما أعرف المشكلات اليومية التي يصفها لي صاحب العمل.</p></li><li class="rise" style="--d:70ms"><h3>أستمع أولًا</h3><p>آخذ وقتي في فهم تفاصيل ما يزعجك، حتى الصغيرة منها، قبل أن أبني أي شيء.</p></li></ul>
+    </section>
+  </div>
+</section>
+<section class="work" id="projects" aria-labelledby="work-h">
+  <div class="page">
+    <h2 class="rise" id="work-h">المشاريع</h2>
+    <p class="note rise" style="--d:70ms">بدأ كل مشروع من حاجة مختلفة. افتح أيّها شئت لترى كيف لبّيتها.</p>
+    <div class="filters rise js-only" role="group" aria-label="تصفية المشاريع"><span class="slide" aria-hidden="true"></span><button type="button" data-filter="all" aria-pressed="true">الكل</button><button type="button" data-filter="web" aria-pressed="false">مواقع ومنصات</button><button type="button" data-filter="mobile" aria-pressed="false">تطبيقات جوال</button><button type="button" data-filter="tools" aria-pressed="false">أدوات</button></div>
+    <div class="group g-web" id="web" data-cat="web">
+      <div class="group-head rise"><h2><span class="dot"></span>مواقع ومنصات</h2><p>موقع شركة ومنصة تعليمية وحجز ولوحات إدارة ونقطة بيع تعمل بلا إنترنت.</p></div>
+      <div class="rows rise"><details class="row" name="projects" id="mashwary-nour" style="--tint-d:#E0608F;--tint-l:#BE185D">
+  <summary>
+    <h3>مشواري نور</h3>
+    <span class="line">ترافق الزوجين في رحلة أطفال الأنابيب مرحلةً مرحلة، وتجمع بيانات بحث تمريضي</span>
+    <span class="meta">يعمل الآن · 2026</span>
+    <span class="pane" aria-hidden="true"><img src="/img/mashwary-nour/window.webp" width="862" height="403" alt="" loading="lazy" decoding="async"></span>
+    <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+  </summary>
+  <div class="open">
+  <div class="detail">
+    <div class="body">
+      <p class="story">احتاجت باحثة في التمريض إلى إرشاد الأزواج في رحلة أطفال الأنابيب وقياس أثر ذلك لرسالتها للدكتوراه. فبنيت مكانًا واحدًا يقرأ فيه الزوجان كل مرحلة بالعربية ويجيبان عن استبياناتها، وتتابع هي كل زوجين من لوحتها.</p>
+      <ul class="feats"><li><b>بيانات جاهزة لبرنامج SPSS</b><span>ملف CSV لكل أداة من أدوات الدراسة، ومعها دليل ترميز. وتظهر العربية سليمة في Excel.</span></li><li><b>لكل من الزوجين إجاباته</b><span>حساب واحد للزوجين، واستبيانات منفصلة للزوجة والزوج، قبل العلاج وبعده.</span></li><li><b>من يحتاج إلى متابعة</b><span>ترتّب لوحة الباحثة الأزواج بحسب الحاجة إلى المتابعة، وتبيّن الاستبيانات الناقصة.</span></li><li><b>سبع مراحل بشرح مبسّط</b><span>الأدوية والتغذية والدعم النفسي وعلامات الخطر، مع موضع لفيديو في كل صفحة.</span></li><li><b>تعمل على الهاتف</b><span>يقرأ الزوجان ويجيبان من الهاتف، وتتابع الباحثة دراستها من هاتفها.</span></li></ul>
+    </div>
+    <div class="side">
+      <h4>بُني باستعمال</h4>
+      <ul class="chips"><li dir="ltr">Next.js 16</li><li dir="ltr">React 19</li><li dir="ltr">TypeScript</li><li dir="ltr">PostgreSQL (Neon)</li><li>CSS من دون إطار عمل</li><li dir="ltr">Vitest</li><li dir="ltr">Playwright</li></ul>
+      <div class="acts"><a class="btn small" href="https://mashwary-nour.vercel.app" target="_blank" rel="noopener">الموقع</a></div>
+      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    </div>
+  </div>
+  <div class="gal" tabindex="0" role="region" aria-label="مشواري نور: الشاشات"><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mashwary-nour/01-home-l.webp"><img src="/img/mashwary-nour/01-home-l.webp" width="1440" height="900" alt="الصفحة الرئيسية للزوجين: مراحل الرحلة السبع واستبيانات كل منهما، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 7">الصفحة الرئيسية للزوجين: مراحل الرحلة السبع واستبيانات كل منهما، بالعربية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mashwary-nour/02-medicines-l.webp"><img src="/img/mashwary-nour/02-medicines-l.webp" width="1440" height="900" alt="صفحة إرشادية تعرض الأدوية المستخدمة في كل مرحلة، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 7">صفحة إرشادية تعرض الأدوية المستخدمة في كل مرحلة، بالعربية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mashwary-nour/03-questionnaire-l.webp"><img src="/img/mashwary-nour/03-questionnaire-l.webp" width="1440" height="900" alt="استبيان الالتزام بالعلاج بخمسة خيارات لكل عبارة، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 7">استبيان الالتزام بالعلاج بخمسة خيارات لكل عبارة، بالعربية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mashwary-nour/04-admin-export-l.webp"><img src="/img/mashwary-nour/04-admin-export-l.webp" width="1440" height="900" alt="صفحة تنزيل البيانات للباحثة، بملف CSV لكل أداة من أدوات الدراسة، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 7">صفحة تنزيل البيانات للباحثة، بملف CSV لكل أداة من أدوات الدراسة، بالعربية</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/mashwary-nour/05-admin-phone-l.webp"><img src="/img/mashwary-nour/05-admin-phone-l.webp" width="739" height="1600" alt="متابعة الدراسة في لوحة الباحثة على الهاتف، ببيانات زوجين تجريبية، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="5 / 7">متابعة الدراسة في لوحة الباحثة على الهاتف، ببيانات زوجين تجريبية، بالعربية</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/mashwary-nour/06-landing-phone-l.webp"><img src="/img/mashwary-nour/06-landing-phone-l.webp" width="739" height="1600" alt="صفحة الترحيب على الهاتف، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="6 / 7">صفحة الترحيب على الهاتف، بالعربية</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/mashwary-nour/07-questionnaires-phone-l.webp"><img src="/img/mashwary-nour/07-questionnaires-phone-l.webp" width="739" height="1600" alt="قائمة استبيانات الزوجة على الهاتف، قبل العلاج وبعده، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="7 / 7">قائمة استبيانات الزوجة على الهاتف، قبل العلاج وبعده، بالعربية</figcaption></figure></div>
+  <button class="btn small shut js-only" type="button">إغلاق</button>
+  </div>
+</details><details class="row" name="projects" id="ihea" style="--tint-d:#F0575D;--tint-l:#D42027">
+  <summary>
+    <h3>IHEA</h3>
+    <span class="line">يعرّف المستشفيات في أفريقيا بالتجهيزات الطبية الإيطالية، بلغة يفهمها الزائر</span>
+    <span class="meta">يعمل الآن · 2026</span>
+    <span class="pane" aria-hidden="true"><img src="/img/ihea/window.webp" width="1064" height="498" alt="" loading="lazy" decoding="async"></span>
+    <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+  </summary>
+  <div class="open">
+  <div class="detail">
+    <div class="body">
+      <p class="story">وكالة إيطالية تجهّز المستشفيات في أفريقيا، وعملاؤها يقرؤون بلغات مختلفة. بنيت لها موقعًا يبيّن ما تورّده ومن يصنّعه وكيف يُركَّب ويُصان، ثم يقود الزائر إلى إرسال طلبه.</p>
+      <ul class="feats"><li><b>تجهيزات مرتّبة بحسب الحاجة</b><span>الغازات الطبية وغرف العمليات وغرف الأشعة والرنين وعيادات الأسنان: لكل مجال قسمه.</span></li><li><b>المصنّعون أمام الزائر</b><span>تظهر شعارات المصنّعين الإيطاليين بجوار تجهيزاتهم، فيعرف المشتري من صنعها.</span></li><li><b>طلبات بمعلومات كافية</b><span>يسأل نموذج التواصل عن المستشفى والدولة، وفي الصفحة نفسها رابط واتساب.</span></li><li><b>تبديل اللغة يبقيك في صفحتك</b><span>تنقّل بين الإيطالية والفرنسية والإنجليزية والعربية من دون الرجوع إلى الصفحة الرئيسية.</span></li><li><b>عربية من اليمين إلى اليسار</b><span>رُتّبت الصفحات العربية لقارئ العربية، حتى أسماء الحقول في النموذج.</span></li></ul>
+    </div>
+    <div class="side">
+      <h4>بُني باستعمال</h4>
+      <ul class="chips"><li dir="ltr">WordPress</li><li dir="ltr">Kadence</li><li dir="ltr">Polylang</li><li dir="ltr">WPForms</li><li>أربع لغات (الإنجليزية والإيطالية والفرنسية والعربية)</li></ul>
+      <div class="acts"><a class="btn small" href="https://ihea.it" target="_blank" rel="noopener">الموقع</a><a class="btn small" href="https://github.com/saifeldein0/ihea-website" target="_blank" rel="noopener">الكود المصدري</a></div>
+      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    </div>
+  </div>
+  <div class="gal" tabindex="0" role="region" aria-label="IHEA: الشاشات"><figure class="shot desktop" style="--r:2.2346"><a class="frame" href="/img/ihea/01-languages-l.webp"><img src="/img/ihea/01-languages-l.webp" width="1600" height="716" alt="صفحة الدخول، يختار منها الزائر الإيطالية أو الفرنسية أو الإنجليزية أو العربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 5">صفحة الدخول، يختار منها الزائر الإيطالية أو الفرنسية أو الإنجليزية أو العربية</figcaption></figure><figure class="shot desktop" style="--r:1.8059"><a class="frame" href="/img/ihea/02-home-l.webp"><img src="/img/ihea/02-home-l.webp" width="1600" height="886" alt="الصفحة الرئيسية فوق خريطة أفريقيا، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 5">الصفحة الرئيسية فوق خريطة أفريقيا، بالإنجليزية</figcaption></figure><figure class="shot desktop" style="--r:1.7877"><a class="frame" href="/img/ihea/03-partners-l.webp"><img src="/img/ihea/03-partners-l.webp" width="1600" height="895" alt="شعارات الشركاء الإيطاليين المصنّعين ودعوة إلى التواصل، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 5">شعارات الشركاء الإيطاليين المصنّعين ودعوة إلى التواصل، بالإنجليزية</figcaption></figure><figure class="shot desktop" style="--r:1.7957"><a class="frame" href="/img/ihea/04-expertise-l.webp"><img src="/img/ihea/04-expertise-l.webp" width="1600" height="891" alt="قسم عن التركيب والدعم المحلي بجانب صورة لجناح في مستشفى، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 5">قسم عن التركيب والدعم المحلي بجانب صورة لجناح في مستشفى، بالإنجليزية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/ihea/06-structural-equipment-l.webp"><img src="/img/ihea/06-structural-equipment-l.webp" width="1600" height="1000" alt="صفحة الخدمات: أبواب المستشفيات وأسقفها وإضاءتها، مع شعارات الشركاء، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="5 / 5">صفحة الخدمات: أبواب المستشفيات وأسقفها وإضاءتها، مع شعارات الشركاء، بالإنجليزية</figcaption></figure></div>
+  <button class="btn small shut js-only" type="button">إغلاق</button>
+  </div>
+</details><details class="row" name="projects" id="tadarus-academy" style="--tint-d:#C8AA6E;--tint-l:#A8803F">
+  <summary>
+    <h3>تدارس للعلوم الشرعية</h3>
+    <span class="line">يبيّن لطالب العلم الشرعي مراحل الطريق، ومن أين يبدأ</span>
+    <span class="meta">مكتمل · 2026</span>
+    <span class="pane" aria-hidden="true"><img src="/img/tadarus-academy/window.webp" width="948" height="443" alt="" loading="lazy" decoding="async"></span>
+    <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+  </summary>
+  <div class="open">
+  <div class="detail">
+    <div class="body">
+      <p class="story">تدارس منصة تطوّعية تدرّس العلوم الشرعية على مدى سنوات، ويحتاج الطالب الجديد إلى أن يرى الطريق قبل أن يسلكه. فصمّمت موقعها العربي وبنيته كله متطوّعًا: يعرض المراحل، ويجمع المقررات في مكان واحد، ويستقبل طلبات التقديم خطوةً بخطوة. وقد استعمله الطلاب.</p>
+      <ul class="feats"><li><b>الطريق على مراحل</b><span>سنة للتأسيس ثم ثلاث سنوات للتعمّق، ولكل مرحلة علومها وساعاتها ومحاضراتها، مع إعلان عن مرحلة ثالثة.</span></li><li><b>مقررات مجانية يسهل الوصول إليها</b><span>قائمة مقررات فيها بحث، وعلى بطاقة كل مقرر دراسي مرحلته وفصله الدراسي وزر للبدء.</span></li><li><b>اختبار لتحديد المستوى</b><span>اختبار لتحديد مستوى اللغة العربية بين المقررات، يبدأ بنقرة واحدة مثلها.</span></li><li><b>تقديم في ثلاث خطوات</b><span>بيانات الحساب، ثم المعلومات الشخصية، ثم الخلفية العلمية، وأسماء الخطوات ظاهرة من البداية.</span></li><li><b>هوية المعهد نفسها</b><span>خطّه العربي وألوانه الزيتوني والذهبي والكريمي حاضرة من الصفحة الرئيسية إلى نموذج التقديم.</span></li></ul>
+    </div>
+    <div class="side">
+      <h4>بُني باستعمال</h4>
+      <ul class="chips"><li dir="ltr">WordPress</li><li dir="ltr">Masteriyo</li><li dir="ltr">User Registration</li><li dir="ltr">LiteSpeed Cache</li><li>PHP وJavaScript مكتوبة خصيصًا</li></ul>
+      
+      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    </div>
+  </div>
+  <div class="gal" tabindex="0" role="region" aria-label="تدارس للعلوم الشرعية: الشاشات"><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/tadarus-academy/01-home-l.webp"><img src="/img/tadarus-academy/01-home-l.webp" width="1600" height="1000" alt="الصفحة الرئيسية: اسم المعهد بالخط العربي فوق مكتبة قديمة، وتحته زر التسجيل" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 8">الصفحة الرئيسية: اسم المعهد بالخط العربي فوق مكتبة قديمة، وتحته زر التسجيل</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/tadarus-academy/02-tracks-l.webp"><img src="/img/tadarus-academy/02-tracks-l.webp" width="1600" height="1000" alt="صفحة المسارات الدراسية، وفيها بطاقة مرقّمة لكل مرحلة من المراحل الثلاث" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 8">صفحة المسارات الدراسية، وفيها بطاقة مرقّمة لكل مرحلة من المراحل الثلاث</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/tadarus-academy/03-courses-l.webp"><img src="/img/tadarus-academy/03-courses-l.webp" width="1600" height="1000" alt="صفحة المقررات: خانة بحث ومقرران مجانيان واختبار لتحديد مستوى اللغة العربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 8">صفحة المقررات: خانة بحث ومقرران مجانيان واختبار لتحديد مستوى اللغة العربية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/tadarus-academy/04-about-l.webp"><img src="/img/tadarus-academy/04-about-l.webp" width="1600" height="1000" alt="صفحة «عن المعهد»، وفيها رسالة المنصة في خمس بطاقات مرقّمة" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 8">صفحة «عن المعهد»، وفيها رسالة المنصة في خمس بطاقات مرقّمة</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/tadarus-academy/05-apply-l.webp"><img src="/img/tadarus-academy/05-apply-l.webp" width="1600" height="1000" alt="نموذج التقديم في أولى خطواته الثلاث: بيانات الحساب" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="5 / 8">نموذج التقديم في أولى خطواته الثلاث: بيانات الحساب</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/tadarus-academy/06-home-phone-l.webp"><img src="/img/tadarus-academy/06-home-phone-l.webp" width="739" height="1600" alt="الصفحة الرئيسية على الهاتف" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="6 / 8">الصفحة الرئيسية على الهاتف</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/tadarus-academy/07-tracks-phone-l.webp"><img src="/img/tadarus-academy/07-tracks-phone-l.webp" width="739" height="1600" alt="المرحلة الثانية على الهاتف، بعدد ساعاتها ومحاضراتها" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="7 / 8">المرحلة الثانية على الهاتف، بعدد ساعاتها ومحاضراتها</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/tadarus-academy/08-courses-phone-l.webp"><img src="/img/tadarus-academy/08-courses-phone-l.webp" width="739" height="1600" alt="صفحة المقررات على الهاتف، ويظهر فيها مقرر مجاني" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="8 / 8">صفحة المقررات على الهاتف، ويظهر فيها مقرر مجاني</figcaption></figure></div>
+  <button class="btn small shut js-only" type="button">إغلاق</button>
+  </div>
+</details><details class="row" name="projects" id="quran-academy" style="--tint-d:#4FB894;--tint-l:#176B52">
+  <summary>
+    <h3>أكاديمية تعلّم القرآن والعربية</h3>
+    <span class="line">تحجز الأسر حصص القرآن والعربية وتتابع تقدّم كل طفل</span>
+    <span class="meta">قيد البناء · 2026</span>
+    <span class="pane" aria-hidden="true"><img src="/img/quran-academy/window-ar.webp" width="950" height="444" alt="" loading="lazy" decoding="async"></span>
+    <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+  </summary>
+  <div class="open">
+  <div class="detail">
+    <div class="body">
+      <p class="story">أكاديمية عن بُعد تعلّم أسرًا في بلدان مختلفة، لكل منها أوقاتها ومستوياتها. أبني لها مكانًا يحجز فيه الأهل الحصص ويتابعونها، ويكتب فيه المعلّمون تقاريرهم، وتدير منه الإدارة الاشتراكات والغياب والمدفوعات.</p>
+      <ul class="feats"><li><b>الحجز بتوقيتك</b><span>يظهر كل موعد بتوقيت القاهرة وبتوقيت الأسرة، فلا يحتاج أحد إلى الحساب.</span></li><li><b>المعلّم المناسب</b><span>ترى الأسرة المعلّمين والمعلّمات المناسبين لبرنامج الطالب ومستواه ولغة الشرح وأوقاته وسنّه وجنسه.</span></li><li><b>تقرير عن الحصة</b><span>يقرأ الأهل ما دُرس والواجب ومشاركة الطفل وملاحظة المعلّم.</span></li><li><b>اختبارات المستوى</b><span>اختبار مجاني يحدّد مستوى الطالب الجديد، واختبارات نهاية المستوى تُؤدّى من حساب الأسرة.</span></li><li><b>إدارة من مكان واحد</b><span>التسجيل والاشتراكات والغياب والمدفوعات والدورات في مكان واحد، مع تقارير قابلة للتنزيل.</span></li></ul>
+    </div>
+    <div class="side">
+      <h4>بُني باستعمال</h4>
+      <ul class="chips"><li dir="ltr">Laravel 13</li><li dir="ltr">Livewire 4</li><li dir="ltr">Filament 5</li><li dir="ltr">Tailwind CSS 4</li><li dir="ltr">Pest 4</li><li>ثلاث لغات (العربية والإنجليزية والفرنسية)</li></ul>
+      
+      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    </div>
+  </div>
+  <div class="gal" tabindex="0" role="region" aria-label="أكاديمية تعلّم القرآن والعربية: الشاشات"><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/quran-academy/02-courses-ar-l.webp"><img src="/img/quran-academy/02-courses-ar-l.webp" width="1440" height="900" alt="الدورات المكثفة بمواعيدها وأسعارها، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 8">الدورات المكثفة بمواعيدها وأسعارها، بالعربية</figcaption></figure><figure class="shot phone" style="--r:0.5019"><a class="frame" href="/img/quran-academy/03-booking-ar-phone-l.webp"><img src="/img/quran-academy/03-booking-ar-phone-l.webp" width="803" height="1600" alt="اختيار الأسرة موعد الحصة على الهاتف، بتوقيت القاهرة وبتوقيتها، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 8">اختيار الأسرة موعد الحصة على الهاتف، بتوقيت القاهرة وبتوقيتها، بالعربية</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/quran-academy/04-attendance-ar-phone-l.webp"><img src="/img/quran-academy/04-attendance-ar-phone-l.webp" width="739" height="1600" alt="حصص الأسرة وحضورها خلال الأسبوع على الهاتف، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 8">حصص الأسرة وحضورها خلال الأسبوع على الهاتف، بالعربية</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/quran-academy/05-exam-ar-phone-l.webp"><img src="/img/quran-academy/05-exam-ar-phone-l.webp" width="739" height="1600" alt="سؤال اختبار من متعدد على الهاتف، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 8">سؤال اختبار من متعدد على الهاتف، بالعربية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/quran-academy/07-teacher-home-ar-l.webp"><img src="/img/quran-academy/07-teacher-home-ar-l.webp" width="1440" height="900" alt="الصفحة الرئيسية للمعلّمة، وفيها دعوة إلى تحديد الأوقات المتاحة، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="5 / 8">الصفحة الرئيسية للمعلّمة، وفيها دعوة إلى تحديد الأوقات المتاحة، بالعربية</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/quran-academy/06-report-fr-phone-l.webp"><img src="/img/quran-academy/06-report-fr-phone-l.webp" width="739" height="1600" alt="تقرير المعلّم عن حصة أحد الأطفال على الهاتف، بالفرنسية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="6 / 8">تقرير المعلّم عن حصة أحد الأطفال على الهاتف، بالفرنسية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/quran-academy/01-public-site-en-l.webp"><img src="/img/quran-academy/01-public-site-en-l.webp" width="1440" height="900" alt="الصفحة الرئيسية للموقع العام، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="7 / 8">الصفحة الرئيسية للموقع العام، بالإنجليزية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/quran-academy/08-registrations-en-l.webp"><img src="/img/quran-academy/08-registrations-en-l.webp" width="1440" height="900" alt="تقرير التسجيلات بحسب البرنامج في لوحة الإدارة، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="8 / 8">تقرير التسجيلات بحسب البرنامج في لوحة الإدارة، بالإنجليزية</figcaption></figure></div>
+  <button class="btn small shut js-only" type="button">إغلاق</button>
+  </div>
+</details><details class="row" name="projects" id="cafe-pos" style="--tint-d:#D48A56;--tint-l:#904A1D">
+  <summary>
+    <h3>Cafe-POS</h3>
+    <span class="line">يبيّن لصاحب المقهى تكلفة كل مشروب وربحه، حتى مع انقطاع الإنترنت</span>
+    <span class="meta">مكتمل · 2026</span>
+    <span class="pane" aria-hidden="true"><img src="/img/cafe-pos/window.webp" width="1026" height="480" alt="" loading="lazy" decoding="async"></span>
+    <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+  </summary>
+  <div class="open">
+  <div class="detail">
+    <div class="body">
+      <p class="story">كان مقهى Gamgoum يُدار بالورقة والقلم، وأراد صاحبه أن يعرف ما بيع وكم يكلّفه كل مشروب وهل ربح الشهر. فبنيت له نقطة بيع للمقهى ولوحة متابعة يفتحها من هاتفه.</p>
+      <ul class="feats"><li><b>تعمل بلا إنترنت</b><span>كل شيء على حاسوب Windows واحد، ويتصل به هاتف المالك عبر شبكة المقهى.</span></li><li><b>تكلفة كل مشروب وربحه</b><span>لكل منتج وصفة، فتخصم كل عملية بيع مكوّناته من المخزون وتبيّن تكلفته التقديرية.</span></li><li><b>صافي الربح الشهري</b><span>المبيعات بعد خصم المشتريات والمصاريف الثابتة، ثم كمية كل منتج وتكلفته وهامشه.</span></li><li><b>ورديات محسوبة</b><span>إنهاء الوردية يقفل نقطة البيع ويعرض إيصالها: الأصناف والطلبات والملغى والإجمالي.</span></li><li><b>نسخة احتياطية كل ليلة</b><span>يحفظ الحاسوب نسخة كل ليلة ويُبقي أحدث 30 نسخة، والتثبيت بملف واحد.</span></li></ul>
+    </div>
+    <div class="side">
+      <h4>بُني باستعمال</h4>
+      <ul class="chips"><li dir="ltr">Laravel 13</li><li dir="ltr">Filament 5</li><li dir="ltr">Livewire 4</li><li dir="ltr">Tailwind CSS 4</li><li dir="ltr">SQLite</li><li dir="ltr">Pest 4</li><li>لغتان (الفرنسية والإنجليزية)</li></ul>
+      <div class="acts"><a class="btn small" href="https://github.com/saifeldein0/Cafe-POS" target="_blank" rel="noopener">الكود المصدري</a></div>
+      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    </div>
+  </div>
+  <div class="gal" tabindex="0" role="region" aria-label="Cafe-POS: الشاشات"><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/cafe-pos/01-till-fr-l.webp"><img src="/img/cafe-pos/01-till-fr-l.webp" width="1600" height="1000" alt="نقطة البيع وفيها طلب جارٍ، بالفرنسية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 8">نقطة البيع وفيها طلب جارٍ، بالفرنسية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/cafe-pos/03-shift-receipt-l.webp"><img src="/img/cafe-pos/03-shift-receipt-l.webp" width="1600" height="1000" alt="إيصال نهاية الوردية بالأصناف المبيعة والإجمالي، بالفرنسية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 8">إيصال نهاية الوردية بالأصناف المبيعة والإجمالي، بالفرنسية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/cafe-pos/04-shift-l.webp"><img src="/img/cafe-pos/04-shift-l.webp" width="1600" height="1000" alt="وردية سابقة مفتوحة من سجل الورديات، بالفرنسية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 8">وردية سابقة مفتوحة من سجل الورديات، بالفرنسية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/cafe-pos/05-dashboard-l.webp"><img src="/img/cafe-pos/05-dashboard-l.webp" width="1600" height="1000" alt="لوحة المالك: المبيعات والربح التقديري وآخر الورديات، بالفرنسية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 8">لوحة المالك: المبيعات والربح التقديري وآخر الورديات، بالفرنسية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/cafe-pos/06-monthly-report-l.webp"><img src="/img/cafe-pos/06-monthly-report-l.webp" width="1600" height="1000" alt="تقرير الأرباح الشهري بمبيعات كل منتج وتكلفته وهامشه، بالفرنسية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="5 / 8">تقرير الأرباح الشهري بمبيعات كل منتج وتكلفته وهامشه، بالفرنسية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/cafe-pos/07-recipe-l.webp"><img src="/img/cafe-pos/07-recipe-l.webp" width="1600" height="1000" alt="وصفة منتج بكمية كل مكوّن وتكلفته، بالفرنسية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="6 / 8">وصفة منتج بكمية كل مكوّن وتكلفته، بالفرنسية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/cafe-pos/02-till-en-l.webp"><img src="/img/cafe-pos/02-till-en-l.webp" width="1600" height="1000" alt="نقطة البيع وفيها طلب جارٍ، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="7 / 8">نقطة البيع وفيها طلب جارٍ، بالإنجليزية</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/cafe-pos/08-dashboard-phone-en-l.webp"><img src="/img/cafe-pos/08-dashboard-phone-en-l.webp" width="739" height="1600" alt="لوحة المالك على الهاتف، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="8 / 8">لوحة المالك على الهاتف، بالإنجليزية</figcaption></figure></div>
+  <button class="btn small shut js-only" type="button">إغلاق</button>
+  </div>
+</details></div>
+    </div><div class="group g-mobile" id="mobile" data-cat="mobile">
+      <div class="group-head rise"><h2><span class="dot"></span>تطبيقات جوال</h2><p>تطبيقات Flutter للمتابعة الصحية والدواء.</p></div>
+      <div class="rows rise"><details class="row" name="projects" id="motab3a" style="--tint-d:#ECA1C0;--tint-l:#DE98BD">
+  <summary>
+    <h3>متابعة</h3>
+    <span class="line">يساعد الحوامل، ولا سيما في المناطق الريفية ومحدودة الدخل، على متابعة كل فحوصهن</span>
+    <span class="meta">مكتمل · 2023</span>
+    <span class="pane" aria-hidden="true"><img src="/img/motab3a/window.webp" width="701" height="328" alt="" loading="lazy" decoding="async"></span>
+    <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+  </summary>
+  <div class="open">
+  <div class="detail">
+    <div class="body">
+      <p class="story">صُمّم هذا التطبيق للحوامل، ولا سيما في المناطق الريفية ومحدودة الدخل. تسجّل فيه الحامل فحوصها كلها وترفع صور نتائجها، ويرى طبيبها السجل نفسه، للمساعدة على اكتشاف علامات تسمّم الحمل مبكرًا. وقد بُني من أجل رسالة دكتوراه.</p>
+      <ul class="feats"><li><b>كل فحوصها في مكان واحد</b><span>تحاليل الدم والكبد والقياسات وحركة الجنين، مع رفع صور التحاليل والسونار.</span></li><li><b>طبيبها يرى السجل نفسه</b><span>القياسات ونتائج التحاليل التي تُدخلها هي نفسها التي يتابعها طبيبها.</span></li><li><b>علامات الخطر</b><span>صفحة بالأعراض الخطيرة، مثل تشوّش الرؤية أو تورّم اليدين، تراجعها الأم في بيتها.</span></li><li><b>المستشفيات على الخريطة</b><span>عند الطوارئ يعرض التطبيق المستشفيات الأقرب إليها.</span></li><li><b>إرشادات يومية</b><span>التغذية والراحة والرياضة والأدوية والضغوط النفسية، لكل منها صفحة.</span></li></ul>
+    </div>
+    <div class="side">
+      <h4>بُني باستعمال</h4>
+      <ul class="chips"><li dir="ltr">Flutter</li><li dir="ltr">Firebase Auth</li><li dir="ltr">Cloud Firestore</li><li>خرائط</li><li>العربية والإنجليزية</li></ul>
+      <div class="acts"><a class="btn small" href="https://github.com/saifeldein0/Motab3a" target="_blank" rel="noopener">الكود المصدري</a></div>
+      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    </div>
+  </div>
+  <div class="gal" tabindex="0" role="region" aria-label="متابعة: الشاشات"><figure class="shot phone" style="--r:0.4694"><a class="frame" href="/img/motab3a/01-home-l.webp"><img src="/img/motab3a/01-home-l.webp" width="406" height="865" alt="الشاشة الرئيسية بأقسامها الثمانية، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 8">الشاشة الرئيسية بأقسامها الثمانية، بالإنجليزية</figcaption></figure><figure class="shot phone" style="--r:0.4694"><a class="frame" href="/img/motab3a/02-login-l.webp"><img src="/img/motab3a/02-login-l.webp" width="406" height="865" alt="شاشة تسجيل الدخول، وفيها زرّان للعربية والإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 8">شاشة تسجيل الدخول، وفيها زرّان للعربية والإنجليزية</figcaption></figure><figure class="shot phone" style="--r:0.4694"><a class="frame" href="/img/motab3a/03-profile-l.webp"><img src="/img/motab3a/03-profile-l.webp" width="406" height="865" alt="نموذج الملف الشخصي للأم، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 8">نموذج الملف الشخصي للأم، بالإنجليزية</figcaption></figure><figure class="shot phone" style="--r:0.4694"><a class="frame" href="/img/motab3a/04-nutrition-l.webp"><img src="/img/motab3a/04-nutrition-l.webp" width="406" height="865" alt="إرشادات عن الأطعمة المناسبة في الحمل، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 8">إرشادات عن الأطعمة المناسبة في الحمل، بالإنجليزية</figcaption></figure><figure class="shot phone" style="--r:0.4694"><a class="frame" href="/img/motab3a/05-rest-l.webp"><img src="/img/motab3a/05-rest-l.webp" width="406" height="865" alt="إرشادات عن الراحة والرياضة، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="5 / 8">إرشادات عن الراحة والرياضة، بالإنجليزية</figcaption></figure><figure class="shot phone" style="--r:0.4694"><a class="frame" href="/img/motab3a/06-symptoms-l.webp"><img src="/img/motab3a/06-symptoms-l.webp" width="406" height="865" alt="قائمة الأعراض الخطيرة التي يجب الانتباه إليها، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="6 / 8">قائمة الأعراض الخطيرة التي يجب الانتباه إليها، بالإنجليزية</figcaption></figure><figure class="shot phone" style="--r:0.4694"><a class="frame" href="/img/motab3a/07-test-input-l.webp"><img src="/img/motab3a/07-test-input-l.webp" width="406" height="865" alt="نموذج القياسات وحركة الجنين وصورة السونار، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="7 / 8">نموذج القياسات وحركة الجنين وصورة السونار، بالإنجليزية</figcaption></figure><figure class="shot phone" style="--r:0.4694"><a class="frame" href="/img/motab3a/08-lab-results-l.webp"><img src="/img/motab3a/08-lab-results-l.webp" width="406" height="865" alt="نموذج نتائج التحاليل، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="8 / 8">نموذج نتائج التحاليل، بالإنجليزية</figcaption></figure></div>
+  <button class="btn small shut js-only" type="button">إغلاق</button>
+  </div>
+</details><details class="row" name="projects" id="dosemate" style="--tint-d:#7C7BEA;--tint-l:#3B2FA0">
+  <summary>
+    <h3>DoseMate</h3>
+    <span class="line">اعرف ما يعالجه الدواء وآثاره الجانبية ومادته الفعالة</span>
+    <span class="meta">مكتمل · 2023</span>
+    <span class="pane" aria-hidden="true"><img src="/img/dosemate/window.webp" width="718" height="336" alt="" loading="lazy" decoding="async"></span>
+    <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+  </summary>
+  <div class="open">
+  <div class="detail">
+    <div class="body">
+      <p class="story">من يتعايش مع مرض مزمن تتفرّق أدويته وتحاليله ونصائح غذائه في أماكن مختلفة. بنينا ضمن فريق طلابي تطبيقًا يجمعها على الهاتف.</p>
+      <ul class="feats"><li><b>قائمة أدوية واضحة</b><span>لكل دواء مادته الفعالة وآثاره الجانبية والحالات التي يعالجها ومستوى سعره.</span></li><li><b>أنظمة غذائية بحسب الحالة</b><span>صفحات غذائية منفصلة للسكري والضغط والكوليسترول وفقر الدم وعدم تحمّل اللاكتوز وغيرها.</span></li><li><b>الأمراض بشرح مبسّط</b><span>لكل مرض، مثل نزلة البرد، صفحة بأعراضه وعلاجه والعلاج البديل.</span></li></ul>
+    </div>
+    <div class="side">
+      <h4>بُني باستعمال</h4>
+      <ul class="chips"><li dir="ltr">Flutter</li><li dir="ltr">Firebase Auth</li><li dir="ltr">Cloud Firestore</li></ul>
+      <div class="acts"><a class="btn small" href="https://github.com/saifeldein0/DoseMate" target="_blank" rel="noopener">الكود المصدري</a></div>
+      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    </div>
+  </div>
+  <div class="gal" tabindex="0" role="region" aria-label="DoseMate: الشاشات"><figure class="shot phone" style="--r:0.4767"><a class="frame" href="/img/dosemate/01-home-l.webp"><img src="/img/dosemate/01-home-l.webp" width="717" height="1504" alt="الشاشة الرئيسية: البحث عن دواء وقائمة الأدوية والأنظمة الغذائية والطوارئ والتحاليل، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 4">الشاشة الرئيسية: البحث عن دواء وقائمة الأدوية والأنظمة الغذائية والطوارئ والتحاليل، بالإنجليزية</figcaption></figure><figure class="shot phone" style="--r:0.4767"><a class="frame" href="/img/dosemate/02-drug-list-l.webp"><img src="/img/dosemate/02-drug-list-l.webp" width="717" height="1504" alt="قائمة الأدوية بموادها الفعالة وآثارها الجانبية واستعمالاتها، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 4">قائمة الأدوية بموادها الفعالة وآثارها الجانبية واستعمالاتها، بالإنجليزية</figcaption></figure><figure class="shot phone" style="--r:0.4767"><a class="frame" href="/img/dosemate/03-diet-l.webp"><img src="/img/dosemate/03-diet-l.webp" width="717" height="1504" alt="قائمة الأنظمة الغذائية بحسب الحالة الصحية، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 4">قائمة الأنظمة الغذائية بحسب الحالة الصحية، بالإنجليزية</figcaption></figure><figure class="shot phone" style="--r:0.4767"><a class="frame" href="/img/dosemate/04-disease-l.webp"><img src="/img/dosemate/04-disease-l.webp" width="717" height="1504" alt="صفحة عن نزلة البرد بأعراضها وعلاجها، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 4">صفحة عن نزلة البرد بأعراضها وعلاجها، بالإنجليزية</figcaption></figure></div>
+  <button class="btn small shut js-only" type="button">إغلاق</button>
+  </div>
+</details></div>
+    </div><div class="group g-tools" id="tools" data-cat="tools">
+      <div class="group-head rise"><h2><span class="dot"></span>أدوات</h2><p>أدوات لسطح المكتب وبلا إنترنت: ميزانية ومهام ومتتبّعات ومحرّر فيديو للمحاضرات.</p></div>
+      <div class="rows rise"><details class="row" name="projects" id="tadarus-auto-editor" style="--tint-d:#A9BC8E;--tint-l:#576448">
+  <summary>
+    <h3>مونتاج تدارس</h3>
+    <span class="line">يحوّل المحاضرة المسجّلة وشرائحها إلى فيديو ممنتَج أو مقاطع قصيرة</span>
+    <span class="meta">مكتمل · 2026</span>
+    <span class="pane" aria-hidden="true"><img src="/img/tadarus-auto-editor/window.webp" width="950" height="444" alt="" loading="lazy" decoding="async"></span>
+    <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+  </summary>
+  <div class="open">
+  <div class="detail">
+    <div class="body">
+      <p class="story">تسجّل أكاديمية للعلوم الشرعية محاضرات طويلة، تحتاج كل منها إلى شرائح وتقريب ومقاطع قصيرة من دون المساس بكلام الشيخ. فبنيت أداة تقترح المونتاج كاملًا على حاسوب المونتير، وتنتظر موافقته.</p>
+      <ul class="feats"><li><b>كلام الشيخ كما هو</b><span>لا تحذف الأداة شيئًا من الكلام ولا تعيد ترتيبه من تلقاء نفسها، وتظهر الشرائح كما كُتبت.</span></li><li><b>مراجعة قبل الإخراج</b><span>لكل مشهد مقترح سببه ودرجة الثقة فيه، وتُعلَّم المشاهد الضعيفة للمراجعة.</span></li><li><b>مقاطع عمودية من المحاضرة</b><span>حدّد الأوقات بنفسك أو دع الأداة تقترحها، ويخرج المقطع بعنوان ونص للكلام.</span></li><li><b>يعمل بلا إنترنت بعد التثبيت</b><span>التفريغ والمونتاج والإخراج على حاسوب Windows واحد، فلا تُرفع المحاضرات إلى أي مكان.</span></li><li><b>ألوانك وشعارك</b><span>استعمل هوية الأكاديمية، أو عرّف هوية جديدة بأربعة ألوان وشعار.</span></li></ul>
+    </div>
+    <div class="side">
+      <h4>بُني باستعمال</h4>
+      <ul class="chips"><li dir="ltr">Node.js 22</li><li dir="ltr">FFmpeg</li><li dir="ltr">Whisper (large-v3, whisper.cpp)</li><li dir="ltr">llama.cpp</li><li dir="ltr">Poppler</li></ul>
+      
+      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    </div>
+  </div>
+  <div class="gal" tabindex="0" role="region" aria-label="مونتاج تدارس: الشاشات"><figure class="shot desktop" style="--r:1.6006"><a class="frame" href="/img/tadarus-auto-editor/01-files-l.webp"><img src="/img/tadarus-auto-editor/01-files-l.webp" width="1018" height="636" alt="الخطوة الأولى: إضافة فيديو المحاضرة وشرائحها، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 8">الخطوة الأولى: إضافة فيديو المحاضرة وشرائحها، بالعربية</figcaption></figure><figure class="shot desktop" style="--r:1.6006"><a class="frame" href="/img/tadarus-auto-editor/02-what-you-want-l.webp"><img src="/img/tadarus-auto-editor/02-what-you-want-l.webp" width="1018" height="636" alt="الخطوة الثانية: اختيار محاضرة كاملة أو مقاطع قصيرة أو مقطع عمودي واحد، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 8">الخطوة الثانية: اختيار محاضرة كاملة أو مقاطع قصيرة أو مقطع عمودي واحد، بالعربية</figcaption></figure><figure class="shot desktop" style="--r:1.6006"><a class="frame" href="/img/tadarus-auto-editor/03-look-l.webp"><img src="/img/tadarus-auto-editor/03-look-l.webp" width="1018" height="636" alt="الخطوة الثالثة: توزيع الشيخ والشريحة على الشاشة، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 8">الخطوة الثالثة: توزيع الشيخ والشريحة على الشاشة، بالعربية</figcaption></figure><figure class="shot desktop" style="--r:2.2472"><a class="frame" href="/img/tadarus-auto-editor/04-brand-l.webp"><img src="/img/tadarus-auto-editor/04-brand-l.webp" width="1018" height="453" alt="الخطوة الرابعة: اختيار الألوان والشعار، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 8">الخطوة الرابعة: اختيار الألوان والشعار، بالعربية</figcaption></figure><figure class="shot desktop" style="--r:1.6006"><a class="frame" href="/img/tadarus-auto-editor/05-editor-l.webp"><img src="/img/tadarus-auto-editor/05-editor-l.webp" width="1010" height="631" alt="شريط المونتاج الزمني، ولكل نوع من المشاهد لونه، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="5 / 8">شريط المونتاج الزمني، ولكل نوع من المشاهد لونه، بالعربية</figcaption></figure><figure class="shot desktop" style="--r:1.6006"><a class="frame" href="/img/tadarus-auto-editor/06-review-l.webp"><img src="/img/tadarus-auto-editor/06-review-l.webp" width="1010" height="631" alt="صفحة المراجعة: عدد المشاهد وما يحتاج إلى مراجعة قبل الإخراج، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="6 / 8">صفحة المراجعة: عدد المشاهد وما يحتاج إلى مراجعة قبل الإخراج، بالعربية</figcaption></figure><figure class="shot desktop" style="--r:1.5990"><a class="frame" href="/img/tadarus-auto-editor/07-reel-l.webp"><img src="/img/tadarus-auto-editor/07-reel-l.webp" width="953" height="596" alt="تحديد بداية المقطع العمودي ونهايته وعنوانه، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="7 / 8">تحديد بداية المقطع العمودي ونهايته وعنوانه، بالعربية</figcaption></figure><figure class="shot desktop" style="--r:1.5990"><a class="frame" href="/img/tadarus-auto-editor/08-short-clips-l.webp"><img src="/img/tadarus-auto-editor/08-short-clips-l.webp" width="953" height="596" alt="اختيار عدد المقاطع القصيرة وطولها، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="8 / 8">اختيار عدد المقاطع القصيرة وطولها، بالعربية</figcaption></figure></div>
+  <button class="btn small shut js-only" type="button">إغلاق</button>
+  </div>
+</details><details class="row" name="projects" id="mizan" style="--tint-d:#7FA6E0;--tint-l:#2B4C7E">
+  <summary>
+    <h3>ميزان</h3>
+    <span class="line">الصق ملاحظات مصروفك واعرف كم يمكنك أن تنفق كل يوم</span>
+    <span class="meta">مكتمل · 2026</span>
+    <span class="pane" aria-hidden="true"><img src="/img/mizan/window-ar.webp" width="1064" height="498" alt="" loading="lazy" decoding="async"></span>
+    <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+  </summary>
+  <div class="open">
+  <div class="detail">
+    <div class="body">
+      <p class="story">كنت أكتب مصروفي ملاحظات سريعة على الهاتف بالعربية والإنجليزية، وأرتّبه في جدول بيانات. فبنيت ميزان ليقرأ تلك الملاحظات ويصنّفها ويبيّن وضع الشهر، وأستعمله كل يوم.</p>
+      <ul class="feats"><li><b>الملاحظات تصير قيودًا</b><span>الصق قائمة بالعربية أو الإنجليزية، فيُؤرَّخ كل سطر ويُقرأ ويُصنَّف لتراجعه.</span></li><li><b>المتاح للصرف اليوم</b><span>مبلغ يومي محسوب مما تبقّى، مع تنبيه حين يقترب بند من حدّه.</span></li><li><b>لا يقرؤه غيرك</b><span>يُشفَّر كل تغيير على الجهاز أولًا، فلا يخزّن خادم المزامنة إلا ما لا يستطيع قراءته.</span></li><li><b>الحاسوب والهاتف معًا</b><span>تتحدّث بياناتهما لحظةً بلحظة، ويعملان بلا إنترنت، ثم يتزامنان عند عودة الاتصال.</span></li><li><b>المدّخرات والذهب والزكاة</b><span>الحسابات، والذهب بسعر اليوم، والأقساط، وصندوق طوارئ يُقاس بالأشهر.</span></li></ul>
+    </div>
+    <div class="side">
+      <h4>بُني باستعمال</h4>
+      <ul class="chips"><li dir="ltr">Electron</li><li dir="ltr">JavaScript</li><li dir="ltr">Cloudflare Workers</li><li dir="ltr">Durable Objects</li><li>تشفير AES-GCM</li><li>تطبيق ويب قابل للتثبيت</li><li>العربية والإنجليزية</li></ul>
+      
+      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    </div>
+  </div>
+  <div class="gal" tabindex="0" role="region" aria-label="ميزان: الشاشات"><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mizan/06-overview-ar-l.webp"><img src="/img/mizan/06-overview-ar-l.webp" width="1600" height="1000" alt="اللوحة الرئيسية بالعربية، من اليمين إلى اليسار" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 8">اللوحة الرئيسية بالعربية، من اليمين إلى اليسار</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/mizan/08-phone-overview-ar-l.webp"><img src="/img/mizan/08-phone-overview-ar-l.webp" width="739" height="1600" alt="اللوحة الرئيسية بالعربية على الهاتف" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 8">اللوحة الرئيسية بالعربية على الهاتف</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mizan/01-overview-l.webp"><img src="/img/mizan/01-overview-l.webp" width="1600" height="1000" alt="اللوحة الرئيسية: الرصيد الحالي والمبلغ المتاح للصرف يوميًا والتقدّم نحو أهداف الشهر" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 8">اللوحة الرئيسية: الرصيد الحالي والمبلغ المتاح للصرف يوميًا والتقدّم نحو أهداف الشهر</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mizan/02-entry-l.webp"><img src="/img/mizan/02-entry-l.webp" width="1600" height="1000" alt="ملاحظات منسوخة من الهاتف تحوّلت إلى قيود مؤرّخة وموزّعة على بنود الميزانية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 8">ملاحظات منسوخة من الهاتف تحوّلت إلى قيود مؤرّخة وموزّعة على بنود الميزانية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mizan/03-budgets-l.webp"><img src="/img/mizan/03-budgets-l.webp" width="1600" height="1000" alt="أهداف الشهر وحدود الإنفاق لكل بند من بنود الميزانية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="5 / 8">أهداف الشهر وحدود الإنفاق لكل بند من بنود الميزانية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mizan/04-savings-l.webp"><img src="/img/mizan/04-savings-l.webp" width="1600" height="1000" alt="حسابات الادخار والذهب، مع صندوق الطوارئ وسعر الذهب اليوم" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="6 / 8">حسابات الادخار والذهب، مع صندوق الطوارئ وسعر الذهب اليوم</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mizan/05-charts-l.webp"><img src="/img/mizan/05-charts-l.webp" width="1600" height="1000" alt="مخطط تدفّق الأموال من الراتب إلى المجموعات والبنود وما تبقّى منه" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="7 / 8">مخطط تدفّق الأموال من الراتب إلى المجموعات والبنود وما تبقّى منه</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/mizan/07-phone-month-l.webp"><img src="/img/mizan/07-phone-month-l.webp" width="739" height="1600" alt="صفحة الشهر على الهاتف: الدخل والأهداف مقابل الإنفاق الفعلي وأهم الملاحظات" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="8 / 8">صفحة الشهر على الهاتف: الدخل والأهداف مقابل الإنفاق الفعلي وأهم الملاحظات</figcaption></figure></div>
+  <button class="btn small shut js-only" type="button">إغلاق</button>
+  </div>
+</details><details class="row" name="projects" id="diwan" style="--tint-d:#E9BC4F;--tint-l:#BA8A0A">
+  <summary>
+    <h3>ديوان</h3>
+    <span class="line">يريك ما تبدأ به وما تخطّط له وما يحتمل التأجيل</span>
+    <span class="meta">مكتمل · 2026</span>
+    <span class="pane" aria-hidden="true"><img src="/img/diwan/window-ar.webp" width="753" height="352" alt="" loading="lazy" decoding="async"></span>
+    <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+  </summary>
+  <div class="open">
+  <div class="detail">
+    <div class="body">
+      <p class="story">أردت مهامي مرتّبة بحسب أهميتها، بالعربية أو الإنجليزية، في مكان أحبّ أن أفتحه. فبنيت ديوان على مصفوفة أيزنهاور، ورسمته فناءً أندلسيًّا تجري قنوات الماء بين أحواضه.</p>
+      <ul class="feats"><li><b>المهام تأخذ مكانها</b><span>قيّم الاستعجال والأهمية من 1 إلى 5، فتقع كل مهمة في حوضها.</span></li><li><b>اسحب لتغيّر الأولوية</b><span>نقل البطاقة إلى حوض آخر يعدّل درجاتها.</span></li><li><b>الأيام الفائتة محسوبة</b><span>يمكن أن تنتقل المهام المتكررة إلى موعدها التالي إن فاتت، وتحمل علامة «فاتت من قبل».</span></li><li><b>يُفتح بنقرتين</b><span>بلا حساب ولا خادم ولا تثبيت. تبقى المهام في متصفحك، ومعها نسخة احتياطية تصدّرها.</span></li><li><b>فناء للنهار وآخر لليل</b><span>مظهر نهاري عاجي وآخر ليلي أسود، كلاهما كامل بالعربية والإنجليزية.</span></li></ul>
+    </div>
+    <div class="side">
+      <h4>بُني باستعمال</h4>
+      <ul class="chips"><li dir="ltr">JavaScript</li><li>HTML وCSS من دون إطار عمل</li><li>حفظ في المتصفح (localStorage)</li><li>بلا خطوة بناء</li><li>العربية والإنجليزية</li></ul>
+      <div class="acts"><a class="btn small" href="https://github.com/saifeldein0/Diwan" target="_blank" rel="noopener">الكود المصدري</a></div>
+      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    </div>
+  </div>
+  <div class="gal" tabindex="0" role="region" aria-label="ديوان: الشاشات"><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/diwan/01-matrix-ar-l.webp"><img src="/img/diwan/01-matrix-ar-l.webp" width="1440" height="900" alt="مصفوفة المهام بالمظهر النهاري، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 4">مصفوفة المهام بالمظهر النهاري، بالعربية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/diwan/02-matrix-night-en-l.webp"><img src="/img/diwan/02-matrix-night-en-l.webp" width="1440" height="900" alt="مصفوفة المهام بالمظهر الليلي، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 4">مصفوفة المهام بالمظهر الليلي، بالإنجليزية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/diwan/03-today-night-en-l.webp"><img src="/img/diwan/03-today-night-en-l.webp" width="1440" height="900" alt="مهام اليوم: الفائتة والمستحقة والمنجزة، بالمظهر الليلي، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 4">مهام اليوم: الفائتة والمستحقة والمنجزة، بالمظهر الليلي، بالإنجليزية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/diwan/04-completed-en-l.webp"><img src="/img/diwan/04-completed-en-l.webp" width="1440" height="900" alt="المهام المنجزة وأعدادها بحسب الأسبوع والتصنيف والربع، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 4">المهام المنجزة وأعدادها بحسب الأسبوع والتصنيف والربع، بالإنجليزية</figcaption></figure></div>
+  <button class="btn small shut js-only" type="button">إغلاق</button>
+  </div>
+</details><details class="row" name="projects" id="grant-board" style="--tint-d:#5AC2AB;--tint-l:#0F6E5F">
+  <summary>
+    <h3>Grant board</h3>
+    <span class="line">يضع أقرب موعد لمنحة أمامك ويتابع كل طلب</span>
+    <span class="meta">مكتمل · 2026</span>
+    <span class="pane" aria-hidden="true"><img src="/img/grant-board/window.webp" width="990" height="463" alt="" loading="lazy" decoding="async"></span>
+    <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+  </summary>
+  <div class="open">
+  <div class="detail">
+    <div class="body">
+      <p class="story">المنح موزّعة على مواقع كثيرة، ولكل منها موعد وتمويل وشروط. فبنيت لوحة واحدة ترتّبها بحسب التاريخ، وتتابع ما أُنجز في كل طلب، وتبحث عن الجديد في مجالي.</p>
+      <ul class="feats"><li><b>المواعيد بالترتيب</b><span>خط زمني شهرًا بشهر يبيّن الأيام الباقية، وتبويب لما يحين موعده خلال 30 يومًا.</span></li><li><b>البحث في ثمانية عشر موقعًا</b><span>اكتب مجالك، فتبحث في مواقع الفرص وتستخرج الموعد النهائي من النص حين يمكن ذلك.</span></li><li><b>تصفية بحسب ظروفك</b><span>صفِّ النتائج بحسب التمويل والمنطقة والمدة وإمكان اصطحاب الأسرة.</span></li><li><b>التقدّم في كل طلب</b><span>لكل فرصة حالة وقائمة مهام وملاحظات، ونجمة تثبّتها في خطتك.</span></li><li><b>قائمتك على جهازك</b><span>ملف واحد يعمل بلا إنترنت ويحفظ في متصفحك، مع نسخة احتياطية تنزّلها.</span></li></ul>
+    </div>
+    <div class="side">
+      <h4>بُني باستعمال</h4>
+      <ul class="chips"><li dir="ltr">JavaScript</li><li>ملف HTML واحد</li><li>حفظ في المتصفح (localStorage)</li></ul>
+      <div class="acts"><a class="btn small" href="https://github.com/saifeldein0/Grants" target="_blank" rel="noopener">الكود المصدري</a></div>
+      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    </div>
+  </div>
+  <div class="gal" tabindex="0" role="region" aria-label="Grant board: الشاشات"><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/grant-board/01-board-light-l.webp"><img src="/img/grant-board/01-board-light-l.webp" width="1280" height="800" alt="اللوحة بالمظهر الفاتح وفي أعلاها أقرب موعد نهائي، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 4">اللوحة بالمظهر الفاتح وفي أعلاها أقرب موعد نهائي، بالإنجليزية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/grant-board/02-board-dark-l.webp"><img src="/img/grant-board/02-board-dark-l.webp" width="1280" height="800" alt="اللوحة نفسها بالمظهر الداكن، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 4">اللوحة نفسها بالمظهر الداكن، بالإنجليزية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/grant-board/03-board-l.webp"><img src="/img/grant-board/03-board-l.webp" width="1280" height="800" alt="خيارات التصفية مفتوحة: النوع والمنطقة والتمويل والمدة والحالة، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 4">خيارات التصفية مفتوحة: النوع والمنطقة والتمويل والمدة والحالة، بالإنجليزية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/grant-board/04-discover-l.webp"><img src="/img/grant-board/04-discover-l.webp" width="1280" height="800" alt="لوحة Discover ونتائج البحث عن علم البيانات الصحية، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 4">لوحة Discover ونتائج البحث عن علم البيانات الصحية، بالإنجليزية</figcaption></figure></div>
+  <button class="btn small shut js-only" type="button">إغلاق</button>
+  </div>
+</details><details class="row" name="projects" id="learning-plan-tracker" style="--tint-d:#A685FA;--tint-l:#7C3AED">
+  <summary>
+    <h3>Learning Plan Tracker</h3>
+    <span class="line">يعرض خطوة الدراسة الحالية وموعد إتمام الخطة كلها</span>
+    <span class="meta">مكتمل · 2026</span>
+    <span class="pane" aria-hidden="true"><img src="/img/learning-plan-tracker/window.webp" width="1064" height="498" alt="" loading="lazy" decoding="async"></span>
+    <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+  </summary>
+  <div class="open">
+  <div class="detail">
+    <div class="body">
+      <p class="story">خطة الدراسة التي تمتد شهورًا يسهل بدؤها ويصعب متابعتها. فبنيت صفحة تضع الخطوة الحالية في الأعلى، وتحسب الساعات الباقية، وتقول بوضوح هل أسير وفق الموعد.</p>
+      <ul class="feats"><li><b>خطوة واحدة في كل مرة</b><span>الخطوة الحالية في الأعلى، ومعها قائمة مهامها وموعدها ورابط المصدر.</span></li><li><b>موعد متوقع للانتهاء</b><span>الخطوات المنجزة والساعات الباقية وموعد الانتهاء المتوقع ومقدار التأخر، في صف واحد.</span></li><li><b>الخطة كلها أمامك</b><span>تنفتح المراحل عن خطوات بمواعيدها وساعاتها التقديرية، ويمكن إخفاء المنجز منها.</span></li><li><b>تراجع عن الخطأ</b><span>يمكن التراجع عن التغييرات الأخيرة، ويُحفظ التقدّم أولًا بأول.</span></li><li><b>يُثبَّت على الهاتف</b><span>تظهر الخطة نفسها على شاشة الهاتف، ويمكن تثبيتها تطبيقًا.</span></li></ul>
+    </div>
+    <div class="side">
+      <h4>بُني باستعمال</h4>
+      <ul class="chips"><li dir="ltr">JavaScript</li><li>ملف HTML واحد</li><li>حفظ في المتصفح (localStorage)</li><li>قاعدة بيانات Claude artifact</li></ul>
+      
+      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    </div>
+  </div>
+  <div class="gal" tabindex="0" role="region" aria-label="Learning Plan Tracker: الشاشات"><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/learning-plan-tracker/01-current-step-l.webp"><img src="/img/learning-plan-tracker/01-current-step-l.webp" width="1600" height="1000" alt="التقدّم والساعات الباقية وموعد الانتهاء المتوقع، وتحتها الخطوة الحالية وقائمة مهامها" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 4">التقدّم والساعات الباقية وموعد الانتهاء المتوقع، وتحتها الخطوة الحالية وقائمة مهامها</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/learning-plan-tracker/02-outline-l.webp"><img src="/img/learning-plan-tracker/02-outline-l.webp" width="1600" height="1000" alt="مخطط الخطة بمراحله ومواعيده وساعاته، مع إبراز الخطوة الحالية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 4">مخطط الخطة بمراحله ومواعيده وساعاته، مع إبراز الخطوة الحالية</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/learning-plan-tracker/03-phone-current-step-l.webp"><img src="/img/learning-plan-tracker/03-phone-current-step-l.webp" width="739" height="1600" alt="ملخص التقدّم والخطوة الحالية على الهاتف" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 4">ملخص التقدّم والخطوة الحالية على الهاتف</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/learning-plan-tracker/04-phone-outline-l.webp"><img src="/img/learning-plan-tracker/04-phone-outline-l.webp" width="739" height="1600" alt="مخطط الخطة على الهاتف، مفتوحًا عند الخطوة الحالية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 4">مخطط الخطة على الهاتف، مفتوحًا عند الخطوة الحالية</figcaption></figure></div>
+  <button class="btn small shut js-only" type="button">إغلاق</button>
+  </div>
+</details></div>
+    </div>
+  </div>
+</section>
+<section class="hi" id="say-hi" aria-labelledby="hi-h">
+  <div class="glow" aria-hidden="true"><div class="orb p"><i></i></div><div class="orb b"><i></i></div></div>
+  <div class="page">
+    <h2 class="rise" id="hi-h">ما الذي يعيق عملك؟</h2>
+    <p class="say rise js-only" style="--d:70ms">أكمل الجملة وأرسلها. سأردّ عليك بأسئلة أولًا، ثم بخطة.</p>
+    <p class="say no-js">أخبرني بما تريد بناءه ومن سيستعمله، وسأردّ عليك بخطة واضحة.</p>
+    <div class="builder rise" style="--d:140ms">
+      <div class="sentence js-only">
+        <div class="slot p-need" role="radiogroup" aria-label="ما تحتاج إليه"><span aria-hidden="true">أحتاج إلى</span><label><input type="radio" name="need" value="website" data-say="موقع" checked><span>موقع</span></label><label><input type="radio" name="need" value="app" data-say="تطبيق"><span>تطبيق</span></label><label><input type="radio" name="need" value="tool" data-say="أداة صغيرة"><span>أداة صغيرة</span></label><label><input type="radio" name="need" value="not_sure" data-say="شيء لم أحدّده بعد،"><span>شيء لم أحدّده بعد</span></label></div>
+        <div class="slot p-lang" role="radiogroup" aria-label="اللغة"><span aria-hidden="true">بأي لغة؟</span><label><input type="radio" name="lang" value="ar" data-say="بالعربية" checked><span>بالعربية</span></label><label><input type="radio" name="lang" value="en" data-say="بالإنجليزية"><span>بالإنجليزية</span></label><label><input type="radio" name="lang" value="both" data-say="بالعربية والإنجليزية"><span>باللغتين معًا</span></label></div>
+        <div class="slot p-when" role="radiogroup" aria-label="الموعد"><span aria-hidden="true">متى؟</span><label><input type="radio" name="when" value="soon" data-say="في أقرب وقت" checked><span>في أقرب وقت</span></label><label><input type="radio" name="when" value="this_quarter" data-say="قبل نهاية ربع السنة"><span>قبل نهاية ربع السنة</span></label><label><input type="radio" name="when" value="no_rush" data-say="ودون استعجال"><span>دون استعجال</span></label></div>
+      </div>
+      <div class="out">
+        <p class="bubble js-only" aria-live="polite">أهلًا سيف، أحتاج إلى <span class="p-need">موقع</span> <span class="p-lang">بالعربية</span>، <span class="p-when">في أقرب وقت</span>. هل أحكي لك عن الفكرة؟</p>
+        <div class="acts"><a class="btn main magnet" id="by-whatsapp" href="https://wa.me/201013903878" target="_blank" rel="noopener">أرسل عبر واتساب</a><a class="btn" id="by-mail" href="mailto:saifeldein72@gmail.com" data-subject="مشروع أودّ أن أحدّثك عنه">أرسل بالبريد</a></div>
+      </div>
+    </div>
+    <div class="also rise" style="--d:200ms">
+      <div><a id="mail" dir="ltr" href="mailto:saifeldein72@gmail.com">saifeldein72@gmail.com</a><button class="js-only" id="copy" type="button" aria-live="polite" data-done="تم النسخ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 9h11v11H9zM15 9V4H4v11h5"/></svg><span>انسخ البريد</span></button></div>
+      <div><a href="https://www.linkedin.com/in/saifeldein-ayman" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/saifeldein0" target="_blank" rel="noopener">GitHub</a></div>
+    </div>
+  </div>
+</section>
+</main>
+<dialog class="viewer" aria-label="الشاشات">
+  <button class="btn small" type="button" data-shut>إغلاق</button>
+  <div class="stage"></div>
+  <div class="bar"><button class="round" type="button" data-dir="-1" aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><p aria-hidden="true"></p><button class="round" type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+</dialog>
+<footer id="foot"><div class="page">
+  <div class="ends">
+    <p class="closing">رأيت عملي، ويسعدني أن أسمع عن عملك.</p>
+    <nav aria-label="الأقسام"><a href="#me">عني</a><a href="#projects">المشاريع</a><a href="#say-hi">راسلني</a></nav>
+    <nav aria-label="التواصل"><a href="https://wa.me/201013903878" target="_blank" rel="noopener">واتساب</a><a href="mailto:saifeldein72@gmail.com">البريد</a><a href="https://www.linkedin.com/in/saifeldein-ayman" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/saifeldein0" target="_blank" rel="noopener">GitHub</a></nav>
+  </div>
+  <p class="sign"><span>سيف الدين</span> <span class="alt" lang="en" dir="ltr">Saif Eldein</span></p>
+  <div class="ends">
+    <p>صُمّم وبُني في القاهرة.</p>
+    <div class="tail"><a href="/" lang="en" hreflang="en">English</a><a class="up" href="#top">إلى الأعلى <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></div>
+  </div>
+</div></footer></body>
+</html>

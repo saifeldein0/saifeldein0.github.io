@@ -1,0 +1,478 @@
+<!doctype html><html lang="en" dir="ltr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saif Eldein · websites and mobile apps</title>
+<meta name="description" content="I’m Saif Eldein, from Cairo. I build websites, apps and tools in Arabic and English, using AI to work fast and a tester’s eye to catch what breaks.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0e0e11">
+<script>(function (root) {
+  try {
+    if (localStorage.getItem('theme') !== 'light') return;
+    root.dataset.theme = 'light';
+    document.querySelector('[name=theme-color]').content = '#ffffff';
+  } catch (e) {}
+})(document.documentElement);</script>
+<script>(function (root) {
+  try {
+    var spot = sessionStorage.getItem('spot');
+    if (!spot) return;
+    sessionStorage.removeItem('spot');
+    root.dataset.spot = root.dataset.place = spot;
+    history.replaceState(null, '', location.pathname + location.search);
+    setTimeout(function () { delete root.dataset.spot; }, 2000);
+  } catch (e) {}
+})(document.documentElement);</script>
+<link rel="canonical" href="https://saifeldein0.github.io/">
+<link rel="alternate" hreflang="en" href="https://saifeldein0.github.io/">
+<link rel="alternate" hreflang="ar" href="https://saifeldein0.github.io/ar/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Saif Eldein · websites and mobile apps">
+<meta property="og:description" content="I’m Saif Eldein, from Cairo. I build websites, apps and tools in Arabic and English, using AI to work fast and a tester’s eye to catch what breaks.">
+<meta property="og:url" content="https://saifeldein0.github.io/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ar_EG">
+<meta property="og:image" content="https://saifeldein0.github.io/og-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://saifeldein0.github.io/og-en.jpg">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="/css/site.css">
+<script type="module" src="/js/site.js"></script>
+</head>
+<body>
+<nav class="dock" aria-label="Main">
+  <div class="dock-links">
+    <span class="slide" aria-hidden="true"></span>
+    <a class="mark" href="#top">Saif</a>
+    <a href="#me">Me</a>
+    <a href="#projects">Projects</a>
+    <a href="#say-hi">Say hi</a>
+  </div>
+  <span class="sep" aria-hidden="true"></span>
+  <button class="round js-only" id="theme" type="button" aria-label="Switch to light theme" data-light="Switch to light theme" data-dark="Switch to dark theme">
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2M12 19.2v2M2.8 12h2M19.2 12h2M5.5 5.5l1.4 1.4M17.1 17.1l1.4 1.4M18.5 5.5l-1.4 1.4M6.9 17.1l-1.4 1.4"/></svg>
+    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4 8.2 8.2 0 1 0 20 14.2Z"/></svg>
+  </button>
+  <a class="round lang" href="/ar/" lang="ar" hreflang="ar" aria-label="العربية">ع</a>
+</nav>
+<main>
+<section class="hero" id="top">
+  <div class="glow" aria-hidden="true"><div class="orb b"><i></i></div><div class="orb p"><i></i></div></div>
+  <div class="page">
+    <p class="hello rise">Hi, I’m</p>
+    <h1 class="name rise" style="--d:60ms"><span class="both" id="name"><span>Saif Eldein</span> <span class="alt" lang="ar" dir="auto">سيف الدين</span></span></h1>
+    <p class="intro rise" style="--d:130ms">I like using AI and technology to bring out the identity of a person, a business or a project, and make changes that genuinely help people in their daily lives.</p>
+    <div class="acts rise" style="--d:200ms">
+      <a class="btn main magnet" href="#projects">See what I’ve built</a>
+      <a class="btn" href="#say-hi">Say hi</a>
+    </div>
+    <div class="cats">
+      <a class="cat rise" href="#projects" data-cat="web" style="--d:260ms"><span class="t">Websites and platforms</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+      <a class="cat rise" href="#projects" data-cat="mobile" style="--d:320ms"><span class="t">Mobile apps</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+      <a class="cat rise" href="#projects" data-cat="tools" style="--d:380ms"><span class="t">Tools</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+    </div>
+  </div>
+</section>
+<section class="me" id="me" aria-labelledby="me-h">
+  <div class="page">
+    <h2 class="rise" id="me-h">A bit about me</h2>
+    <div class="bento">
+      <article class="tile rise t-cairo" id="cairo">
+        <div class="top"><h3>Cairo, Egypt</h3><p class="quiet js-only" id="date"></p></div>
+        <div class="dial">
+        <svg class="arc" viewBox="0 0 428 184" aria-hidden="true"><defs><linearGradient id="ag" gradientUnits="userSpaceOnUse" x1="10" x2="418"><stop offset=".1" style="stop-color:var(--blue)"/><stop offset=".9" style="stop-color:var(--pink)"/></linearGradient><radialGradient id="hg"><stop offset="0" style="stop-color:var(--pink);stop-opacity:.75"/><stop offset=".5" style="stop-color:var(--blue);stop-opacity:.28"/><stop offset="1" style="stop-color:var(--blue);stop-opacity:0"/></radialGradient></defs><path class="track" d="M14 146A200 134 0 0 1 414 146"/><g class="ticks"><circle cx="14" cy="146" r="2"/><circle cx="72.6" cy="51.2" r="2"/><circle cx="214" cy="12" r="2"/><circle cx="355.4" cy="51.2" r="2"/><circle cx="414" cy="146" r="2"/></g><path class="gone"/><g class="js-only" id="now"><circle class="halo" r="34"/><circle r="11"/></g><text x="14" y="180">00</text><text x="93" y="76">06</text><text x="214" y="42">12</text><text x="335" y="76">18</text><text x="414" y="180">24</text></svg>
+        <div class="clock js-only" lang="en"><span id="time"></span><small id="sec" aria-hidden="true"></small></div>
+        </div>
+      </article>
+      <article class="tile rise t-day" id="day" style="--d:70ms">
+        <div class="words">
+          <h3 class="big">AI is my full-time job, so I know when to doubt it.</h3>
+          <div class="legend"><button class="again js-only" type="button" aria-label="New points"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 6.3M20 5v6h-6"/></svg></button><p>Solid points teach the line. Hollow ones test it.</p></div>
+        </div>
+        <div class="fit" aria-hidden="true"><svg viewBox="0 0 340 220"><defs><linearGradient id="fg" gradientUnits="userSpaceOnUse" x1="14" x2="326"><stop offset="0" style="stop-color:var(--blue)"/><stop offset="1" style="stop-color:var(--pink)"/></linearGradient></defs><line x1="18.7" x2="18.7" y1="150" y2="153.9"/><line x1="45.2" x2="45.2" y1="182" y2="173.3"/><line x1="73.3" x2="73.3" y1="168" y2="177.2"/><line x1="104.5" x2="104.5" y1="178" y2="165.9"/><line x1="135.7" x2="135.7" y1="132" y2="143.4"/><line x1="166.9" x2="166.9" y1="122" y2="115.0"/><line x1="196.5" x2="196.5" y1="82" y2="87.3"/><line x1="226.2" x2="226.2" y1="66" y2="63.6"/><line x1="257.4" x2="257.4" y1="40" y2="48.0"/><line x1="290.1" x2="290.1" y1="62" y2="47.6"/><line x1="318.2" x2="318.2" y1="58" y2="64.8"/><line x1="88.9" x2="88.9" y1="188" y2="173.3"/><line x1="151.3" x2="151.3" y1="116" y2="129.6"/><line x1="241.8" x2="241.8" y1="58" y2="54.3"/><line x1="305.7" x2="305.7" y1="46" y2="54.9"/><path d="M14.0 148.6L21.8 157.1L29.6 164.0L37.4 169.4L45.2 173.3L53.0 176.0L60.8 177.4L68.6 177.6L76.4 176.7L84.2 174.8L92.0 172.1L99.8 168.5L107.6 164.1L115.4 159.0L123.2 153.4L131.0 147.3L138.8 140.7L146.6 133.9L154.4 126.7L162.2 119.4L170.0 112.0L177.8 104.6L185.6 97.3L193.4 90.1L201.2 83.2L209.0 76.6L216.8 70.4L224.6 64.7L232.4 59.6L240.2 55.1L248.0 51.4L255.8 48.5L263.6 46.5L271.4 45.5L279.2 45.5L287.0 46.7L294.8 49.2L302.6 53.0L310.4 58.1L318.2 64.8L326.0 73.0"/><circle cx="18.7" cy="150" r="5"/><circle cx="45.2" cy="182" r="5"/><circle cx="73.3" cy="168" r="5"/><circle cx="104.5" cy="178" r="5"/><circle cx="135.7" cy="132" r="5"/><circle cx="166.9" cy="122" r="5"/><circle cx="196.5" cy="82" r="5"/><circle cx="226.2" cy="66" r="5"/><circle cx="257.4" cy="40" r="5"/><circle cx="290.1" cy="62" r="5"/><circle cx="318.2" cy="58" r="5"/><circle class="test" cx="88.9" cy="188" r="5"/><circle class="test" cx="151.3" cy="116" r="5"/><circle class="test" cx="241.8" cy="58" r="5"/><circle class="test" cx="305.7" cy="46" r="5"/></svg></div>
+      </article>
+      <article class="tile rise t-lang" id="languages">
+        <div class="flip">
+          <span class="face f1"><small>Arabic and English</small><b>Hello</b></span>
+          <span class="face f2"><small aria-hidden="true">Arabic and English</small><b lang="ar">أهلًا</b></span>
+        </div>
+      </article>
+      <article class="tile rise t-use" id="uses" style="--d:70ms">
+        <h3>I use what I build</h3>
+        <div class="uses">
+          <a class="use" href="#mizan"><span class="mini bars" aria-hidden="true"><i></i><i></i><i></i></span><span><b>Mizan</b><small>the budget app I use every day</small></span></a>
+          <a class="use" href="#diwan"><span class="mini q" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span><b>Diwan</b><small>my own task manager</small></span></a>
+        </div>
+      </article>
+      <article class="tile rise t-how" id="how">
+        <h3>How I work</h3>
+        <p class="big">I test what I build, starting with <mark>the ways it could break.</mark> What AI writes, I <mark>read like a tester</mark> and fix before it reaches you. Then I hand over a guide, demo data and a clean repository, so you can <mark>run it without me.</mark></p>
+      </article>
+      <article class="tile rise t-count" id="fields" style="--d:70ms">
+        <h3>Fields I’ve built in</h3>
+        <div class="fields" role="group" aria-label="Fields"><div class="field" data-field="healthcare"><span>Healthcare</span><span class="pips" aria-hidden="true"><i data-cat="web"></i><i data-cat="web"></i><i data-cat="mobile"></i><i data-cat="mobile"></i></span></div><div class="field" data-field="education"><span>Education</span><span class="pips" aria-hidden="true"><i data-cat="web"></i><i data-cat="web"></i><i data-cat="tools"></i><i data-cat="tools"></i><i data-cat="tools"></i></span></div><div class="field" data-field="small-business"><span>Small business</span><span class="pips" aria-hidden="true"><i data-cat="web"></i></span></div><div class="field" data-field="b2b-sales"><span>B2B sales</span><span class="pips" aria-hidden="true"><i data-cat="web"></i></span></div><div class="field" data-field="personal-finance"><span>Personal finance</span><span class="pips" aria-hidden="true"><i data-cat="tools"></i></span></div><div class="field" data-field="productivity"><span>Productivity</span><span class="pips" aria-hidden="true"><i data-cat="tools"></i><i data-cat="tools"></i><i data-cat="tools"></i></span></div><div class="field" data-field="research"><span>Research</span><span class="pips" aria-hidden="true"><i data-cat="web"></i><i data-cat="mobile"></i></span></div></div>
+        <div class="named" aria-live="polite"><p class="quiet js-only" data-field="">Pick a field to see what I built there, and with what.</p><p data-field="healthcare"><span class="no-js">Healthcare: </span><a href="#mashwary-nour">Mashwary Nour</a>, <a href="#ihea">IHEA</a>, <a href="#motab3a">Motab3a</a>, <a href="#dosemate">DoseMate</a></p><p data-field="education"><span class="no-js">Education: </span><a href="#tadarus-academy">Tadarus Academy</a>, <a href="#quran-academy">LearnQuran-Arabic Academy</a>, <a href="#tadarus-auto-editor">Tadarus Auto Editor</a>, <a href="#grant-board">Grant board</a>, <a href="#learning-plan-tracker">Learning Plan Tracker</a></p><p data-field="small-business"><span class="no-js">Small business: </span><a href="#cafe-pos">Cafe-POS</a></p><p data-field="b2b-sales"><span class="no-js">B2B sales: </span><a href="#ihea">IHEA</a></p><p data-field="personal-finance"><span class="no-js">Personal finance: </span><a href="#mizan">Mizan</a></p><p data-field="productivity"><span class="no-js">Productivity: </span><a href="#diwan">Diwan</a>, <a href="#grant-board">Grant board</a>, <a href="#learning-plan-tracker">Learning Plan Tracker</a></p><p data-field="research"><span class="no-js">Research: </span><a href="#mashwary-nour">Mashwary Nour</a>, <a href="#motab3a">Motab3a</a></p></div>
+        <p class="with">With</p>
+        <ul class="techs" aria-label="Technologies" dir="ltr"><li data-fields="healthcare research">Next.js</li><li data-fields="healthcare research">React</li><li data-fields="healthcare research">TypeScript</li><li data-fields="healthcare research">PostgreSQL</li><li data-fields="healthcare research">Vitest</li><li data-fields="healthcare research">Playwright</li><li data-fields="healthcare b2b-sales education">WordPress</li><li data-fields="education small-business">Laravel</li><li data-fields="education small-business">Livewire</li><li data-fields="education small-business">Filament</li><li data-fields="education small-business">Tailwind CSS</li><li data-fields="education small-business">Pest</li><li data-fields="small-business">SQLite</li><li data-fields="education">Node.js</li><li data-fields="education">FFmpeg</li><li data-fields="education">Whisper</li><li data-fields="education">llama.cpp</li><li data-fields="education">Poppler</li><li data-fields="healthcare research">Flutter</li><li data-fields="healthcare research">Firebase Auth</li><li data-fields="healthcare research">Cloud Firestore</li><li data-fields="personal-finance">Electron</li><li data-fields="personal-finance productivity education">JavaScript</li><li data-fields="personal-finance">Cloudflare Workers</li><li data-fields="personal-finance">Durable Objects</li></ul>
+      </article>
+    </div>
+    <section class="edge" id="edge" aria-labelledby="edge-h">
+      <h2 class="rise" id="edge-h">What I bring</h2>
+      <ul><li class="rise" style="--d:0ms"><h3>A tester’s eye</h3><p>I’m an ISTQB-certified tester (Foundation Level), so I go looking for what breaks before your customers find it.</p></li><li class="rise" style="--d:70ms"><h3>AI, checked by me</h3><p>I work in AI full time. It makes me fast, and I’m technical enough to catch and fix its mistakes.</p></li><li class="rise" style="--d:0ms"><h3>More than one field</h3><p>I’ve built for healthcare, ed-tech and small business, so the everyday problems an owner describes are often ones I recognise.</p></li><li class="rise" style="--d:70ms"><h3>Listening comes first</h3><p>I take my time with the details of what’s bothering you, small annoyances included, before I build anything.</p></li></ul>
+    </section>
+  </div>
+</section>
+<section class="work" id="projects" aria-labelledby="work-h">
+  <div class="page">
+    <h2 class="rise" id="work-h">Projects</h2>
+    <p class="note rise" style="--d:70ms">Each one started from a different need. Open one and see how I answered it.</p>
+    <div class="filters rise js-only" role="group" aria-label="Filter projects"><span class="slide" aria-hidden="true"></span><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="web" aria-pressed="false">Websites and platforms</button><button type="button" data-filter="mobile" aria-pressed="false">Mobile apps</button><button type="button" data-filter="tools" aria-pressed="false">Tools</button></div>
+    <div class="group g-web" id="web" data-cat="web">
+      <div class="group-head rise"><h2><span class="dot"></span>Websites and platforms</h2><p>A company site, a learning platform, booking, back offices and a till that runs offline.</p></div>
+      <div class="rows rise"><details class="row" name="projects" id="mashwary-nour" style="--tint-d:#E0608F;--tint-l:#BE185D">
+  <summary>
+    <h3>Mashwary Nour</h3>
+    <span class="line">Walks couples through IVF stage by stage, and collects a nurse’s research data</span>
+    <span class="meta">Live · 2026</span>
+    <span class="pane" aria-hidden="true"><img src="/img/mashwary-nour/window.webp" width="862" height="403" alt="" loading="lazy" decoding="async"></span>
+    <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+  </summary>
+  <div class="open">
+  <div class="detail">
+    <div class="body">
+      <p class="story">A nurse researcher needed to counsel couples through IVF and measure what changed for her PhD. I built one place where they read each stage in Arabic and answer her questionnaires, while she follows every couple from her own panel.</p>
+      <ul class="feats"><li><b>Data ready for SPSS</b><span>One CSV per study tool, plus a codebook. Arabic opens correctly in Excel.</span></li><li><b>Each partner answers separately</b><span>One account per couple, with separate questionnaires for wife and husband, before and after treatment.</span></li><li><b>Couples who need follow-up</b><span>The researcher’s panel lists couples by who needs attention and shows which questionnaires are missing.</span></li><li><b>Seven stages, plainly explained</b><span>Medicines, nutrition, emotional support and warning signs, with a place for a video on each page.</span></li><li><b>Works on a phone</b><span>Couples read and answer from a phone, and the researcher checks her study from hers.</span></li></ul>
+    </div>
+    <div class="side">
+      <h4>Built with</h4>
+      <ul class="chips"><li dir="ltr">Next.js 16</li><li dir="ltr">React 19</li><li dir="ltr">TypeScript</li><li dir="ltr">PostgreSQL (Neon)</li><li>Plain CSS</li><li dir="ltr">Vitest</li><li dir="ltr">Playwright</li></ul>
+      <div class="acts"><a class="btn small" href="https://mashwary-nour.vercel.app" target="_blank" rel="noopener">Live site</a></div>
+      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    </div>
+  </div>
+  <div class="gal" tabindex="0" role="region" aria-label="Mashwary Nour: Screens"><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mashwary-nour/01-home-l.webp"><img src="/img/mashwary-nour/01-home-l.webp" width="1440" height="900" alt="The couple’s home page: the seven stages of the journey and each partner’s questionnaires, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 7">The couple’s home page: the seven stages of the journey and each partner’s questionnaires, in Arabic</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mashwary-nour/02-medicines-l.webp"><img src="/img/mashwary-nour/02-medicines-l.webp" width="1440" height="900" alt="A guide page listing the medicines used at each stage, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 7">A guide page listing the medicines used at each stage, in Arabic</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mashwary-nour/03-questionnaire-l.webp"><img src="/img/mashwary-nour/03-questionnaire-l.webp" width="1440" height="900" alt="A treatment-adherence questionnaire with five answer choices per statement, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 7">A treatment-adherence questionnaire with five answer choices per statement, in Arabic</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mashwary-nour/04-admin-export-l.webp"><img src="/img/mashwary-nour/04-admin-export-l.webp" width="1440" height="900" alt="The researcher’s download page, with one CSV file per study tool, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 7">The researcher’s download page, with one CSV file per study tool, in Arabic</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/mashwary-nour/05-admin-phone-l.webp"><img src="/img/mashwary-nour/05-admin-phone-l.webp" width="739" height="1600" alt="The researcher’s study overview on a phone, with a sample couple, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="5 / 7">The researcher’s study overview on a phone, with a sample couple, in Arabic</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/mashwary-nour/06-landing-phone-l.webp"><img src="/img/mashwary-nour/06-landing-phone-l.webp" width="739" height="1600" alt="The welcome page on a phone, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="6 / 7">The welcome page on a phone, in Arabic</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/mashwary-nour/07-questionnaires-phone-l.webp"><img src="/img/mashwary-nour/07-questionnaires-phone-l.webp" width="739" height="1600" alt="The wife’s list of questionnaires on a phone, before and after treatment, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="7 / 7">The wife’s list of questionnaires on a phone, before and after treatment, in Arabic</figcaption></figure></div>
+  <button class="btn small shut js-only" type="button">Close</button>
+  </div>
+</details><details class="row" name="projects" id="ihea" style="--tint-d:#F0575D;--tint-l:#D42027">
+  <summary>
+    <h3>IHEA</h3>
+    <span class="line">Introduces Italian hospital equipment to buyers across Africa, in a language they read</span>
+    <span class="meta">Live · 2026</span>
+    <span class="pane" aria-hidden="true"><img src="/img/ihea/window.webp" width="1064" height="498" alt="" loading="lazy" decoding="async"></span>
+    <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+  </summary>
+  <div class="open">
+  <div class="detail">
+    <div class="body">
+      <p class="story">An Italian agency equips hospitals across Africa, and its buyers read different languages. I built a site that shows what it supplies, who makes it and how it is installed and maintained, then leads the visitor to an enquiry.</p>
+      <ul class="feats"><li><b>Equipment grouped by need</b><span>Medical gases, operating rooms, X-ray and MRI rooms, dental practices: each area has its own section.</span></li><li><b>The makers on show</b><span>Italian manufacturers’ logos sit beside the equipment they supply, so buyers see who makes it.</span></li><li><b>Enquiries that say enough</b><span>The contact form asks for the hospital and country, with a WhatsApp link on the same page.</span></li><li><b>Language switch keeps your page</b><span>Move between Italian, French, English and Arabic without being sent back to the home page.</span></li><li><b>Arabic reads right to left</b><span>The Arabic pages are arranged for Arabic readers, down to the labels on the form.</span></li></ul>
+    </div>
+    <div class="side">
+      <h4>Built with</h4>
+      <ul class="chips"><li dir="ltr">WordPress</li><li dir="ltr">Kadence</li><li dir="ltr">Polylang</li><li dir="ltr">WPForms</li><li>Four languages (English, Italian, French, Arabic)</li></ul>
+      <div class="acts"><a class="btn small" href="https://ihea.it" target="_blank" rel="noopener">Live site</a><a class="btn small" href="https://github.com/saifeldein0/ihea-website" target="_blank" rel="noopener">Source</a></div>
+      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    </div>
+  </div>
+  <div class="gal" tabindex="0" role="region" aria-label="IHEA: Screens"><figure class="shot desktop" style="--r:1.8059"><a class="frame" href="/img/ihea/02-home-l.webp"><img src="/img/ihea/02-home-l.webp" width="1600" height="886" alt="The home page over a map of Africa, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 5">The home page over a map of Africa, in English</figcaption></figure><figure class="shot desktop" style="--r:1.7877"><a class="frame" href="/img/ihea/03-partners-l.webp"><img src="/img/ihea/03-partners-l.webp" width="1600" height="895" alt="The logos of the Italian manufacturing partners and a contact banner, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 5">The logos of the Italian manufacturing partners and a contact banner, in English</figcaption></figure><figure class="shot desktop" style="--r:1.7957"><a class="frame" href="/img/ihea/04-expertise-l.webp"><img src="/img/ihea/04-expertise-l.webp" width="1600" height="891" alt="A section on local installation and support, beside a photo of a hospital ward, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 5">A section on local installation and support, beside a photo of a hospital ward, in English</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/ihea/06-structural-equipment-l.webp"><img src="/img/ihea/06-structural-equipment-l.webp" width="1600" height="1000" alt="The services page: hospital doors, ceilings and lighting, with partner logos, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 5">The services page: hospital doors, ceilings and lighting, with partner logos, in English</figcaption></figure><figure class="shot desktop" style="--r:2.2346"><a class="frame" href="/img/ihea/01-languages-l.webp"><img src="/img/ihea/01-languages-l.webp" width="1600" height="716" alt="The entry page, where visitors choose Italian, French, English or Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="5 / 5">The entry page, where visitors choose Italian, French, English or Arabic</figcaption></figure></div>
+  <button class="btn small shut js-only" type="button">Close</button>
+  </div>
+</details><details class="row" name="projects" id="tadarus-academy" style="--tint-d:#C8AA6E;--tint-l:#A8803F">
+  <summary>
+    <h3>Tadarus Academy</h3>
+    <span class="line">Shows students the path through Islamic studies, stage by stage, and where to begin</span>
+    <span class="meta">Complete · 2026</span>
+    <span class="pane" aria-hidden="true"><img src="/img/tadarus-academy/window.webp" width="948" height="443" alt="" loading="lazy" decoding="async"></span>
+    <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+  </summary>
+  <div class="open">
+  <div class="detail">
+    <div class="body">
+      <p class="story">Tadarus is a volunteer-run platform that teaches the Islamic sciences over several years, and a newcomer needs to see the road before setting out. I designed and built its Arabic site as a volunteer for the academy: it lays out the stages, gathers the courses in one place and takes applications step by step. Students used it.</p>
+      <ul class="feats"><li><b>The road in stages</b><span>One year of foundations, then three of deeper study, each with its subjects, hours and lectures. A third stage is announced.</span></li><li><b>Free courses, easy to find</b><span>A searchable catalogue where each study course card carries its stage, its term and a button to start.</span></li><li><b>A test to find your level</b><span>An Arabic placement test sits among the courses, one click away like any of them.</span></li><li><b>An application in three steps</b><span>The account, the person, then what they have already studied, with all three steps named from the start.</span></li><li><b>The academy’s own character</b><span>Its calligraphy, olive, gold and cream carry from the home page to the application form.</span></li></ul>
+    </div>
+    <div class="side">
+      <h4>Built with</h4>
+      <ul class="chips"><li dir="ltr">WordPress</li><li dir="ltr">Masteriyo</li><li dir="ltr">User Registration</li><li dir="ltr">LiteSpeed Cache</li><li>Custom PHP and JavaScript</li></ul>
+      
+      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    </div>
+  </div>
+  <div class="gal" tabindex="0" role="region" aria-label="Tadarus Academy: Screens"><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/tadarus-academy/01-home-l.webp"><img src="/img/tadarus-academy/01-home-l.webp" width="1600" height="1000" alt="The home page: the academy’s name in calligraphy over an old library, with a button to register, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 8">The home page: the academy’s name in calligraphy over an old library, with a button to register, in Arabic</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/tadarus-academy/02-tracks-l.webp"><img src="/img/tadarus-academy/02-tracks-l.webp" width="1600" height="1000" alt="The study tracks page, with a numbered card for each of the three stages, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 8">The study tracks page, with a numbered card for each of the three stages, in Arabic</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/tadarus-academy/03-courses-l.webp"><img src="/img/tadarus-academy/03-courses-l.webp" width="1600" height="1000" alt="The course catalogue: a search box, two free courses and an Arabic placement test, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 8">The course catalogue: a search box, two free courses and an Arabic placement test, in Arabic</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/tadarus-academy/04-about-l.webp"><img src="/img/tadarus-academy/04-about-l.webp" width="1600" height="1000" alt="The about page, with the platform’s mission in five numbered cards, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 8">The about page, with the platform’s mission in five numbered cards, in Arabic</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/tadarus-academy/05-apply-l.webp"><img src="/img/tadarus-academy/05-apply-l.webp" width="1600" height="1000" alt="The application form at the first of its three steps, account details, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="5 / 8">The application form at the first of its three steps, account details, in Arabic</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/tadarus-academy/06-home-phone-l.webp"><img src="/img/tadarus-academy/06-home-phone-l.webp" width="739" height="1600" alt="The home page on a phone, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="6 / 8">The home page on a phone, in Arabic</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/tadarus-academy/07-tracks-phone-l.webp"><img src="/img/tadarus-academy/07-tracks-phone-l.webp" width="739" height="1600" alt="The second stage on a phone, with its hours and lectures, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="7 / 8">The second stage on a phone, with its hours and lectures, in Arabic</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/tadarus-academy/08-courses-phone-l.webp"><img src="/img/tadarus-academy/08-courses-phone-l.webp" width="739" height="1600" alt="The course catalogue on a phone, showing a free course, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="8 / 8">The course catalogue on a phone, showing a free course, in Arabic</figcaption></figure></div>
+  <button class="btn small shut js-only" type="button">Close</button>
+  </div>
+</details><details class="row" name="projects" id="quran-academy" style="--tint-d:#4FB894;--tint-l:#176B52">
+  <summary>
+    <h3>LearnQuran-Arabic Academy</h3>
+    <span class="line">Families book Quran and Arabic lessons and follow each child’s progress</span>
+    <span class="meta">In progress · 2026</span>
+    <span class="pane" aria-hidden="true"><img src="/img/quran-academy/window.webp" width="1064" height="498" alt="" loading="lazy" decoding="async"></span>
+    <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+  </summary>
+  <div class="open">
+  <div class="detail">
+    <div class="body">
+      <p class="story">An online academy teaches families in different countries, each with its own hours, levels and rules. I am building the place where parents book and follow lessons, teachers report on them, and the office runs subscriptions, absences and payments.</p>
+      <ul class="feats"><li><b>Booking in your own time</b><span>Every slot shows Cairo time and the family’s local time, so nobody has to convert.</span></li><li><b>The right teacher offered</b><span>Families see teachers who fit the student’s programme, level, teaching language, free hours, age and gender.</span></li><li><b>A report on the lesson</b><span>Parents read what was studied, the homework, the child’s participation and the teacher’s note.</span></li><li><b>Level tests and exams</b><span>A free test places new students, and end-of-level exams are taken from the family’s account.</span></li><li><b>One office for everything</b><span>Registrations, subscriptions, absences, payments and courses in one place, with reports to download.</span></li></ul>
+    </div>
+    <div class="side">
+      <h4>Built with</h4>
+      <ul class="chips"><li dir="ltr">Laravel 13</li><li dir="ltr">Livewire 4</li><li dir="ltr">Filament 5</li><li dir="ltr">Tailwind CSS 4</li><li dir="ltr">Pest 4</li><li>Three languages (Arabic, English, French)</li></ul>
+      
+      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    </div>
+  </div>
+  <div class="gal" tabindex="0" role="region" aria-label="LearnQuran-Arabic Academy: Screens"><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/quran-academy/01-public-site-en-l.webp"><img src="/img/quran-academy/01-public-site-en-l.webp" width="1440" height="900" alt="The public home page, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 8">The public home page, in English</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/quran-academy/08-registrations-en-l.webp"><img src="/img/quran-academy/08-registrations-en-l.webp" width="1440" height="900" alt="The back office report on registrations by programme, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 8">The back office report on registrations by programme, in English</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/quran-academy/06-report-fr-phone-l.webp"><img src="/img/quran-academy/06-report-fr-phone-l.webp" width="739" height="1600" alt="A teacher’s report on a child’s lesson, on a phone, in French" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 8">A teacher’s report on a child’s lesson, on a phone, in French</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/quran-academy/02-courses-ar-l.webp"><img src="/img/quran-academy/02-courses-ar-l.webp" width="1440" height="900" alt="The intensive courses with their dates and prices, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 8">The intensive courses with their dates and prices, in Arabic</figcaption></figure><figure class="shot phone" style="--r:0.5019"><a class="frame" href="/img/quran-academy/03-booking-ar-phone-l.webp"><img src="/img/quran-academy/03-booking-ar-phone-l.webp" width="803" height="1600" alt="A family picking a lesson time on a phone, in Cairo time and their own, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="5 / 8">A family picking a lesson time on a phone, in Cairo time and their own, in Arabic</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/quran-academy/04-attendance-ar-phone-l.webp"><img src="/img/quran-academy/04-attendance-ar-phone-l.webp" width="739" height="1600" alt="The family’s weekly lessons and attendance on a phone, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="6 / 8">The family’s weekly lessons and attendance on a phone, in Arabic</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/quran-academy/05-exam-ar-phone-l.webp"><img src="/img/quran-academy/05-exam-ar-phone-l.webp" width="739" height="1600" alt="A multiple-choice exam question on a phone, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="7 / 8">A multiple-choice exam question on a phone, in Arabic</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/quran-academy/07-teacher-home-ar-l.webp"><img src="/img/quran-academy/07-teacher-home-ar-l.webp" width="1440" height="900" alt="The teacher’s home page, asking for available hours, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="8 / 8">The teacher’s home page, asking for available hours, in Arabic</figcaption></figure></div>
+  <button class="btn small shut js-only" type="button">Close</button>
+  </div>
+</details><details class="row" name="projects" id="cafe-pos" style="--tint-d:#D48A56;--tint-l:#904A1D">
+  <summary>
+    <h3>Cafe-POS</h3>
+    <span class="line">Tells a cafe owner what each drink costs and earns, even with no internet</span>
+    <span class="meta">Complete · 2026</span>
+    <span class="pane" aria-hidden="true"><img src="/img/cafe-pos/window.webp" width="1026" height="480" alt="" loading="lazy" decoding="async"></span>
+    <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+  </summary>
+  <div class="open">
+  <div class="detail">
+    <div class="body">
+      <p class="story">Gamgoum Cafe ran on pen and paper, and the owner wanted to know what sold, what each drink cost and whether the month paid. I built a till for the counter and a dashboard he opens on his phone.</p>
+      <ul class="feats"><li><b>Works without internet</b><span>Everything runs on one Windows laptop; the owner’s phone connects over the cafe Wi-Fi.</span></li><li><b>Cost and margin per drink</b><span>Each product has a recipe, so every sale lowers ingredient stock and shows its estimated cost.</span></li><li><b>Monthly net profit</b><span>Sales minus purchases and fixed expenses, then quantity, cost and margin for every product.</span></li><li><b>Shifts that add up</b><span>Ending a shift locks the till and shows a receipt: items, orders, cancellations and total.</span></li><li><b>Backed up every night</b><span>The laptop saves a copy nightly and keeps the newest 30. Setup is one script.</span></li></ul>
+    </div>
+    <div class="side">
+      <h4>Built with</h4>
+      <ul class="chips"><li dir="ltr">Laravel 13</li><li dir="ltr">Filament 5</li><li dir="ltr">Livewire 4</li><li dir="ltr">Tailwind CSS 4</li><li dir="ltr">SQLite</li><li dir="ltr">Pest 4</li><li>Two languages (French, English)</li></ul>
+      <div class="acts"><a class="btn small" href="https://github.com/saifeldein0/Cafe-POS" target="_blank" rel="noopener">Source</a></div>
+      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    </div>
+  </div>
+  <div class="gal" tabindex="0" role="region" aria-label="Cafe-POS: Screens"><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/cafe-pos/02-till-en-l.webp"><img src="/img/cafe-pos/02-till-en-l.webp" width="1600" height="1000" alt="The till with an order in progress, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 8">The till with an order in progress, in English</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/cafe-pos/08-dashboard-phone-en-l.webp"><img src="/img/cafe-pos/08-dashboard-phone-en-l.webp" width="739" height="1600" alt="The owner’s dashboard on a phone, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 8">The owner’s dashboard on a phone, in English</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/cafe-pos/01-till-fr-l.webp"><img src="/img/cafe-pos/01-till-fr-l.webp" width="1600" height="1000" alt="The till with an order in progress, in French" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 8">The till with an order in progress, in French</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/cafe-pos/03-shift-receipt-l.webp"><img src="/img/cafe-pos/03-shift-receipt-l.webp" width="1600" height="1000" alt="The receipt that closes a shift, listing the items sold and the total, in French" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 8">The receipt that closes a shift, listing the items sold and the total, in French</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/cafe-pos/04-shift-l.webp"><img src="/img/cafe-pos/04-shift-l.webp" width="1600" height="1000" alt="A past shift opened from the shift history, in French" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="5 / 8">A past shift opened from the shift history, in French</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/cafe-pos/05-dashboard-l.webp"><img src="/img/cafe-pos/05-dashboard-l.webp" width="1600" height="1000" alt="The owner’s dashboard: sales, estimated profit and the latest shifts, in French" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="6 / 8">The owner’s dashboard: sales, estimated profit and the latest shifts, in French</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/cafe-pos/06-monthly-report-l.webp"><img src="/img/cafe-pos/06-monthly-report-l.webp" width="1600" height="1000" alt="The monthly profit report with sales, cost and margin per product, in French" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="7 / 8">The monthly profit report with sales, cost and margin per product, in French</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/cafe-pos/07-recipe-l.webp"><img src="/img/cafe-pos/07-recipe-l.webp" width="1600" height="1000" alt="A product’s recipe with the quantity and cost of each ingredient, in French" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="8 / 8">A product’s recipe with the quantity and cost of each ingredient, in French</figcaption></figure></div>
+  <button class="btn small shut js-only" type="button">Close</button>
+  </div>
+</details></div>
+    </div><div class="group g-mobile" id="mobile" data-cat="mobile">
+      <div class="group-head rise"><h2><span class="dot"></span>Mobile apps</h2><p>Flutter apps for health follow-up and medication.</p></div>
+      <div class="rows rise"><details class="row" name="projects" id="motab3a" style="--tint-d:#ECA1C0;--tint-l:#DE98BD">
+  <summary>
+    <h3>Motab3a</h3>
+    <span class="line">Helps pregnant women, especially in low-income and rural areas, follow all their tests</span>
+    <span class="meta">Complete · 2023</span>
+    <span class="pane" aria-hidden="true"><img src="/img/motab3a/window.webp" width="701" height="328" alt="" loading="lazy" decoding="async"></span>
+    <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+  </summary>
+  <div class="open">
+  <div class="detail">
+    <div class="body">
+      <p class="story">This app was made for pregnant women, especially in low-income and rural areas. A woman records and uploads all her tests, and her doctor sees the same record, to help catch the warning signs of pre-eclampsia (pregnancy toxaemia) early. It was built for a PhD dissertation.</p>
+      <ul class="feats"><li><b>All her tests in one place</b><span>Blood and liver tests, measurements and fetal movement, with photos of lab and ultrasound results to upload.</span></li><li><b>Her doctor sees the same record</b><span>The measurements and lab results she enters are the ones her doctor follows.</span></li><li><b>Warning signs listed</b><span>A page of serious symptoms, such as blurred vision or swollen hands, that she can check at home.</span></li><li><b>Hospitals on a map</b><span>In an emergency, the app shows the hospitals closest to her.</span></li><li><b>Everyday guidance</b><span>Food, rest, exercise, medicines and stress, each on its own page.</span></li></ul>
+    </div>
+    <div class="side">
+      <h4>Built with</h4>
+      <ul class="chips"><li dir="ltr">Flutter</li><li dir="ltr">Firebase Auth</li><li dir="ltr">Cloud Firestore</li><li>Maps</li><li>Arabic and English</li></ul>
+      <div class="acts"><a class="btn small" href="https://github.com/saifeldein0/Motab3a" target="_blank" rel="noopener">Source</a></div>
+      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    </div>
+  </div>
+  <div class="gal" tabindex="0" role="region" aria-label="Motab3a: Screens"><figure class="shot phone" style="--r:0.4694"><a class="frame" href="/img/motab3a/01-home-l.webp"><img src="/img/motab3a/01-home-l.webp" width="406" height="865" alt="The home screen with its eight sections, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 8">The home screen with its eight sections, in English</figcaption></figure><figure class="shot phone" style="--r:0.4694"><a class="frame" href="/img/motab3a/02-login-l.webp"><img src="/img/motab3a/02-login-l.webp" width="406" height="865" alt="The login screen, with buttons for Arabic and English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 8">The login screen, with buttons for Arabic and English</figcaption></figure><figure class="shot phone" style="--r:0.4694"><a class="frame" href="/img/motab3a/03-profile-l.webp"><img src="/img/motab3a/03-profile-l.webp" width="406" height="865" alt="The mother’s profile form, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 8">The mother’s profile form, in English</figcaption></figure><figure class="shot phone" style="--r:0.4694"><a class="frame" href="/img/motab3a/04-nutrition-l.webp"><img src="/img/motab3a/04-nutrition-l.webp" width="406" height="865" alt="Advice on recommended foods in pregnancy, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 8">Advice on recommended foods in pregnancy, in English</figcaption></figure><figure class="shot phone" style="--r:0.4694"><a class="frame" href="/img/motab3a/05-rest-l.webp"><img src="/img/motab3a/05-rest-l.webp" width="406" height="865" alt="Advice on rest and exercise, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="5 / 8">Advice on rest and exercise, in English</figcaption></figure><figure class="shot phone" style="--r:0.4694"><a class="frame" href="/img/motab3a/06-symptoms-l.webp"><img src="/img/motab3a/06-symptoms-l.webp" width="406" height="865" alt="The list of serious symptoms to watch for, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="6 / 8">The list of serious symptoms to watch for, in English</figcaption></figure><figure class="shot phone" style="--r:0.4694"><a class="frame" href="/img/motab3a/07-test-input-l.webp"><img src="/img/motab3a/07-test-input-l.webp" width="406" height="865" alt="The form for measurements, fetal movement and ultrasound, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="7 / 8">The form for measurements, fetal movement and ultrasound, in English</figcaption></figure><figure class="shot phone" style="--r:0.4694"><a class="frame" href="/img/motab3a/08-lab-results-l.webp"><img src="/img/motab3a/08-lab-results-l.webp" width="406" height="865" alt="The form for lab results, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="8 / 8">The form for lab results, in English</figcaption></figure></div>
+  <button class="btn small shut js-only" type="button">Close</button>
+  </div>
+</details><details class="row" name="projects" id="dosemate" style="--tint-d:#7C7BEA;--tint-l:#3B2FA0">
+  <summary>
+    <h3>DoseMate</h3>
+    <span class="line">Look up what a medicine treats, its side effects and its active substance</span>
+    <span class="meta">Complete · 2023</span>
+    <span class="pane" aria-hidden="true"><img src="/img/dosemate/window.webp" width="718" height="336" alt="" loading="lazy" decoding="async"></span>
+    <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+  </summary>
+  <div class="open">
+  <div class="detail">
+    <div class="body">
+      <p class="story">People managing a long-term condition keep medicines, lab results and diet advice in separate places. In a student team, we built a phone app that holds them together.</p>
+      <ul class="feats"><li><b>A readable drug list</b><span>Each medicine shows its active substance, side effects, the conditions it treats and a price level.</span></li><li><b>Diets by condition</b><span>Separate diet pages for diabetes, hypertension, high cholesterol, anaemia, lactose intolerance and more.</span></li><li><b>Illnesses explained simply</b><span>Each illness, such as the common cold, has its own page: symptoms, a treatment and an alternative.</span></li></ul>
+    </div>
+    <div class="side">
+      <h4>Built with</h4>
+      <ul class="chips"><li dir="ltr">Flutter</li><li dir="ltr">Firebase Auth</li><li dir="ltr">Cloud Firestore</li></ul>
+      <div class="acts"><a class="btn small" href="https://github.com/saifeldein0/DoseMate" target="_blank" rel="noopener">Source</a></div>
+      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    </div>
+  </div>
+  <div class="gal" tabindex="0" role="region" aria-label="DoseMate: Screens"><figure class="shot phone" style="--r:0.4767"><a class="frame" href="/img/dosemate/01-home-l.webp"><img src="/img/dosemate/01-home-l.webp" width="717" height="1504" alt="The home screen: drug search, drug list, diet, emergency and lab results, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 4">The home screen: drug search, drug list, diet, emergency and lab results, in English</figcaption></figure><figure class="shot phone" style="--r:0.4767"><a class="frame" href="/img/dosemate/02-drug-list-l.webp"><img src="/img/dosemate/02-drug-list-l.webp" width="717" height="1504" alt="The drug list with active substances, side effects and uses, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 4">The drug list with active substances, side effects and uses, in English</figcaption></figure><figure class="shot phone" style="--r:0.4767"><a class="frame" href="/img/dosemate/03-diet-l.webp"><img src="/img/dosemate/03-diet-l.webp" width="717" height="1504" alt="The list of diets by condition, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 4">The list of diets by condition, in English</figcaption></figure><figure class="shot phone" style="--r:0.4767"><a class="frame" href="/img/dosemate/04-disease-l.webp"><img src="/img/dosemate/04-disease-l.webp" width="717" height="1504" alt="A page on the common cold with its symptoms and treatment, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 4">A page on the common cold with its symptoms and treatment, in English</figcaption></figure></div>
+  <button class="btn small shut js-only" type="button">Close</button>
+  </div>
+</details></div>
+    </div><div class="group g-tools" id="tools" data-cat="tools">
+      <div class="group-head rise"><h2><span class="dot"></span>Tools</h2><p>Desktop and offline tools: budgets, tasks, trackers and a lecture video editor.</p></div>
+      <div class="rows rise"><details class="row" name="projects" id="tadarus-auto-editor" style="--tint-d:#A9BC8E;--tint-l:#576448">
+  <summary>
+    <h3>Tadarus Auto Editor</h3>
+    <span class="line">Turns a recorded lecture and its slides into an edited video or short clips</span>
+    <span class="meta">Complete · 2026</span>
+    <span class="pane" aria-hidden="true"><img src="/img/tadarus-auto-editor/window.webp" width="950" height="444" alt="" loading="lazy" decoding="async"></span>
+    <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+  </summary>
+  <div class="open">
+  <div class="detail">
+    <div class="body">
+      <p class="story">An Islamic-studies academy records long lectures, and each needs slides, zooms and short clips without touching the scholar’s words. I built a tool that proposes the whole edit on the editor’s own PC and waits for his approval.</p>
+      <ul class="feats"><li><b>The words stay untouched</b><span>It never cuts or reorders speech on its own, and slides appear exactly as they were written.</span></li><li><b>Review before export</b><span>Every proposed scene has a reason and a confidence score; weak ones are marked for checking.</span></li><li><b>Vertical clips from lectures</b><span>Pick the times yourself or let it suggest parts. Clips get a title and captions.</span></li><li><b>Runs offline after setup</b><span>Transcription, editing and export happen on one Windows PC, so lectures are never uploaded.</span></li><li><b>Your colours and logo</b><span>Use the academy’s identity, or define a new one with four colours and a logo.</span></li></ul>
+    </div>
+    <div class="side">
+      <h4>Built with</h4>
+      <ul class="chips"><li dir="ltr">Node.js 22</li><li dir="ltr">FFmpeg</li><li dir="ltr">Whisper (large-v3, whisper.cpp)</li><li dir="ltr">llama.cpp</li><li dir="ltr">Poppler</li></ul>
+      
+      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    </div>
+  </div>
+  <div class="gal" tabindex="0" role="region" aria-label="Tadarus Auto Editor: Screens"><figure class="shot desktop" style="--r:1.6006"><a class="frame" href="/img/tadarus-auto-editor/01-files-l.webp"><img src="/img/tadarus-auto-editor/01-files-l.webp" width="1018" height="636" alt="Step one: adding the lecture video and its slides, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 8">Step one: adding the lecture video and its slides, in Arabic</figcaption></figure><figure class="shot desktop" style="--r:1.6006"><a class="frame" href="/img/tadarus-auto-editor/02-what-you-want-l.webp"><img src="/img/tadarus-auto-editor/02-what-you-want-l.webp" width="1018" height="636" alt="Step two: choosing a full lecture, short clips or one vertical clip, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 8">Step two: choosing a full lecture, short clips or one vertical clip, in Arabic</figcaption></figure><figure class="shot desktop" style="--r:1.6006"><a class="frame" href="/img/tadarus-auto-editor/03-look-l.webp"><img src="/img/tadarus-auto-editor/03-look-l.webp" width="1018" height="636" alt="Step three: placing the speaker and the slide on screen, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 8">Step three: placing the speaker and the slide on screen, in Arabic</figcaption></figure><figure class="shot desktop" style="--r:2.2472"><a class="frame" href="/img/tadarus-auto-editor/04-brand-l.webp"><img src="/img/tadarus-auto-editor/04-brand-l.webp" width="1018" height="453" alt="Step four: choosing the colours and the logo, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 8">Step four: choosing the colours and the logo, in Arabic</figcaption></figure><figure class="shot desktop" style="--r:1.6006"><a class="frame" href="/img/tadarus-auto-editor/05-editor-l.webp"><img src="/img/tadarus-auto-editor/05-editor-l.webp" width="1010" height="631" alt="The editing timeline, with each scene type in its own colour, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="5 / 8">The editing timeline, with each scene type in its own colour, in Arabic</figcaption></figure><figure class="shot desktop" style="--r:1.6006"><a class="frame" href="/img/tadarus-auto-editor/06-review-l.webp"><img src="/img/tadarus-auto-editor/06-review-l.webp" width="1010" height="631" alt="The review page: scene count and what needs checking before export, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="6 / 8">The review page: scene count and what needs checking before export, in Arabic</figcaption></figure><figure class="shot desktop" style="--r:1.5990"><a class="frame" href="/img/tadarus-auto-editor/07-reel-l.webp"><img src="/img/tadarus-auto-editor/07-reel-l.webp" width="953" height="596" alt="Setting the start, end and title of a vertical clip, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="7 / 8">Setting the start, end and title of a vertical clip, in Arabic</figcaption></figure><figure class="shot desktop" style="--r:1.5990"><a class="frame" href="/img/tadarus-auto-editor/08-short-clips-l.webp"><img src="/img/tadarus-auto-editor/08-short-clips-l.webp" width="953" height="596" alt="Choosing the number and length of short clips, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="8 / 8">Choosing the number and length of short clips, in Arabic</figcaption></figure></div>
+  <button class="btn small shut js-only" type="button">Close</button>
+  </div>
+</details><details class="row" name="projects" id="mizan" style="--tint-d:#7FA6E0;--tint-l:#2B4C7E">
+  <summary>
+    <h3>Mizan</h3>
+    <span class="line">Paste your spending notes and see what is safe to spend each day</span>
+    <span class="meta">Complete · 2026</span>
+    <span class="pane" aria-hidden="true"><img src="/img/mizan/window.webp" width="1064" height="498" alt="" loading="lazy" decoding="async"></span>
+    <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+  </summary>
+  <div class="open">
+  <div class="detail">
+    <div class="body">
+      <p class="story">I kept my spending as quick phone notes in Arabic and English, and a spreadsheet to make sense of them. I built Mizan to read those notes, sort them and show where the month stands, and I use it every day.</p>
+      <ul class="feats"><li><b>Notes become entries</b><span>Paste a list in Arabic or English; each line is dated, read and sorted for your review.</span></li><li><b>Safe to spend today</b><span>A daily amount worked out from what is left, with alerts as a budget nears its limit.</span></li><li><b>Only you can read it</b><span>Every change is encrypted on the device first, so the sync server stores data it cannot read.</span></li><li><b>Laptop and phone together</b><span>Both update live, keep working offline and catch up when the connection returns.</span></li><li><b>Savings, gold and zakat</b><span>Accounts, gold at today’s price, installments and an emergency fund measured in months.</span></li></ul>
+    </div>
+    <div class="side">
+      <h4>Built with</h4>
+      <ul class="chips"><li dir="ltr">Electron</li><li dir="ltr">JavaScript</li><li dir="ltr">Cloudflare Workers</li><li dir="ltr">Durable Objects</li><li>AES-GCM encryption</li><li>Installable web app</li><li>Arabic and English</li></ul>
+      
+      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    </div>
+  </div>
+  <div class="gal" tabindex="0" role="region" aria-label="Mizan: Screens"><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mizan/01-overview-l.webp"><img src="/img/mizan/01-overview-l.webp" width="1600" height="1000" alt="The dashboard: current balance, safe amount to spend each day and progress on monthly goals" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 8">The dashboard: current balance, safe amount to spend each day and progress on monthly goals</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mizan/02-entry-l.webp"><img src="/img/mizan/02-entry-l.webp" width="1600" height="1000" alt="Notes pasted from the phone, read into dated entries and sorted into budget lines" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 8">Notes pasted from the phone, read into dated entries and sorted into budget lines</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mizan/03-budgets-l.webp"><img src="/img/mizan/03-budgets-l.webp" width="1600" height="1000" alt="Monthly goals and spending limits for each budget line" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 8">Monthly goals and spending limits for each budget line</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mizan/04-savings-l.webp"><img src="/img/mizan/04-savings-l.webp" width="1600" height="1000" alt="Savings accounts and gold, with the emergency fund and today’s gold price" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 8">Savings accounts and gold, with the emergency fund and today’s gold price</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mizan/05-charts-l.webp"><img src="/img/mizan/05-charts-l.webp" width="1600" height="1000" alt="A money flow chart from salary to groups, budget lines and what was kept" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="5 / 8">A money flow chart from salary to groups, budget lines and what was kept</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/mizan/07-phone-month-l.webp"><img src="/img/mizan/07-phone-month-l.webp" width="739" height="1600" alt="The month on the phone: income, goals against actual spending and key insights" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="6 / 8">The month on the phone: income, goals against actual spending and key insights</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mizan/06-overview-ar-l.webp"><img src="/img/mizan/06-overview-ar-l.webp" width="1600" height="1000" alt="The dashboard in Arabic, laid out right to left" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="7 / 8">The dashboard in Arabic, laid out right to left</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/mizan/08-phone-overview-ar-l.webp"><img src="/img/mizan/08-phone-overview-ar-l.webp" width="739" height="1600" alt="The dashboard on the phone, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="8 / 8">The dashboard on the phone, in Arabic</figcaption></figure></div>
+  <button class="btn small shut js-only" type="button">Close</button>
+  </div>
+</details><details class="row" name="projects" id="diwan" style="--tint-d:#E9BC4F;--tint-l:#BA8A0A">
+  <summary>
+    <h3>Diwan</h3>
+    <span class="line">Shows what to do first, what to schedule and what can wait</span>
+    <span class="meta">Complete · 2026</span>
+    <span class="pane" aria-hidden="true"><img src="/img/diwan/window.webp" width="753" height="352" alt="" loading="lazy" decoding="async"></span>
+    <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+  </summary>
+  <div class="open">
+  <div class="detail">
+    <div class="body">
+      <p class="story">I wanted my tasks ranked by what matters, in Arabic or English, in a place I would enjoy opening. I built Diwan around the Eisenhower matrix and drew it as an Andalusian courtyard, with water channels between the beds.</p>
+      <ul class="feats"><li><b>Tasks place themselves</b><span>Score urgency and importance from 1 to 5, and each task lands in its bed.</span></li><li><b>Drag to change priority</b><span>Moving a card to another bed updates its scores.</span></li><li><b>Missed days handled</b><span>Repeating tasks can roll forward after a missed day and carry a “Missed before” mark.</span></li><li><b>Opens by double-click</b><span>No account, server or installation. Tasks stay in your browser, with a backup file to export.</span></li><li><b>Day and night courtyards</b><span>An ivory day theme and a black night theme, each complete in Arabic and English.</span></li></ul>
+    </div>
+    <div class="side">
+      <h4>Built with</h4>
+      <ul class="chips"><li dir="ltr">JavaScript</li><li>Plain HTML and CSS</li><li>Saved in the browser (localStorage)</li><li>No build step</li><li>Arabic and English</li></ul>
+      <div class="acts"><a class="btn small" href="https://github.com/saifeldein0/Diwan" target="_blank" rel="noopener">Source</a></div>
+      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    </div>
+  </div>
+  <div class="gal" tabindex="0" role="region" aria-label="Diwan: Screens"><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/diwan/02-matrix-night-en-l.webp"><img src="/img/diwan/02-matrix-night-en-l.webp" width="1440" height="900" alt="The task matrix in the night theme, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 4">The task matrix in the night theme, in English</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/diwan/03-today-night-en-l.webp"><img src="/img/diwan/03-today-night-en-l.webp" width="1440" height="900" alt="Today’s tasks: overdue, due and done, in the night theme, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 4">Today’s tasks: overdue, due and done, in the night theme, in English</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/diwan/04-completed-en-l.webp"><img src="/img/diwan/04-completed-en-l.webp" width="1440" height="900" alt="Completed tasks with counts by week, category and quadrant, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 4">Completed tasks with counts by week, category and quadrant, in English</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/diwan/01-matrix-ar-l.webp"><img src="/img/diwan/01-matrix-ar-l.webp" width="1440" height="900" alt="The task matrix in the day theme, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 4">The task matrix in the day theme, in Arabic</figcaption></figure></div>
+  <button class="btn small shut js-only" type="button">Close</button>
+  </div>
+</details><details class="row" name="projects" id="grant-board" style="--tint-d:#5AC2AB;--tint-l:#0F6E5F">
+  <summary>
+    <h3>Grant board</h3>
+    <span class="line">Puts the next scholarship deadline first and tracks every application</span>
+    <span class="meta">Complete · 2026</span>
+    <span class="pane" aria-hidden="true"><img src="/img/grant-board/window.webp" width="990" height="463" alt="" loading="lazy" decoding="async"></span>
+    <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+  </summary>
+  <div class="open">
+  <div class="detail">
+    <div class="body">
+      <p class="story">Scholarships are scattered over many sites, and each has its own deadline, funding and conditions. I built one board that orders them by date, tracks how far each application has gone, and searches for new ones in my field.</p>
+      <ul class="feats"><li><b>Deadlines in order</b><span>A month-by-month timeline with days left, and a tab for everything due in 30 days.</span></li><li><b>Search eighteen sites</b><span>Type your field; it scans opportunity sites and reads the deadline from the text where it can.</span></li><li><b>Filters for real constraints</b><span>Narrow by funding, region, length, or whether family can join.</span></li><li><b>Progress on each application</b><span>Every entry has a status, a checklist and notes, and a star pins it to your plan.</span></li><li><b>Your list stays yours</b><span>One file that works offline and saves in your browser, with a backup to download.</span></li></ul>
+    </div>
+    <div class="side">
+      <h4>Built with</h4>
+      <ul class="chips"><li dir="ltr">JavaScript</li><li>Single HTML file</li><li>Saved in the browser (localStorage)</li></ul>
+      <div class="acts"><a class="btn small" href="https://github.com/saifeldein0/Grants" target="_blank" rel="noopener">Source</a></div>
+      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    </div>
+  </div>
+  <div class="gal" tabindex="0" role="region" aria-label="Grant board: Screens"><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/grant-board/01-board-light-l.webp"><img src="/img/grant-board/01-board-light-l.webp" width="1280" height="800" alt="The board in the light theme, with the next deadline at the top, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 4">The board in the light theme, with the next deadline at the top, in English</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/grant-board/02-board-dark-l.webp"><img src="/img/grant-board/02-board-dark-l.webp" width="1280" height="800" alt="The same board in the dark theme, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 4">The same board in the dark theme, in English</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/grant-board/03-board-l.webp"><img src="/img/grant-board/03-board-l.webp" width="1280" height="800" alt="The filters opened: type, region, funding, length and status, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 4">The filters opened: type, region, funding, length and status, in English</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/grant-board/04-discover-l.webp"><img src="/img/grant-board/04-discover-l.webp" width="1280" height="800" alt="The Discover panel with results for health data science, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 4">The Discover panel with results for health data science, in English</figcaption></figure></div>
+  <button class="btn small shut js-only" type="button">Close</button>
+  </div>
+</details><details class="row" name="projects" id="learning-plan-tracker" style="--tint-d:#A685FA;--tint-l:#7C3AED">
+  <summary>
+    <h3>Learning Plan Tracker</h3>
+    <span class="line">Shows your current study step and when you should finish the whole plan</span>
+    <span class="meta">Complete · 2026</span>
+    <span class="pane" aria-hidden="true"><img src="/img/learning-plan-tracker/window.webp" width="1064" height="498" alt="" loading="lazy" decoding="async"></span>
+    <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+  </summary>
+  <div class="open">
+  <div class="detail">
+    <div class="body">
+      <p class="story">A study plan that runs for months is easy to start and hard to keep in view. I built a page that puts the current step on top, counts the hours left, and says plainly whether I am on track.</p>
+      <ul class="feats"><li><b>One step at a time</b><span>The current step sits on top with its checklist, due date and a link to the resource.</span></li><li><b>A projected finish date</b><span>Steps done, hours left, projected finish and whether you are behind, in one row.</span></li><li><b>The whole plan below</b><span>Phases open into dated steps with estimated hours, and finished ones can be hidden.</span></li><li><b>Undo a wrong tick</b><span>Recent changes can be undone, and progress is saved as you go.</span></li><li><b>Installs on your phone</b><span>The same plan fits a phone screen and can be installed as an app.</span></li></ul>
+    </div>
+    <div class="side">
+      <h4>Built with</h4>
+      <ul class="chips"><li dir="ltr">JavaScript</li><li>Single HTML file</li><li>Saved in the browser (localStorage)</li><li>Claude artifact database</li></ul>
+      
+      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    </div>
+  </div>
+  <div class="gal" tabindex="0" role="region" aria-label="Learning Plan Tracker: Screens"><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/learning-plan-tracker/01-current-step-l.webp"><img src="/img/learning-plan-tracker/01-current-step-l.webp" width="1600" height="1000" alt="Progress, hours left and projected finish above the current step and its checklist" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 4">Progress, hours left and projected finish above the current step and its checklist</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/learning-plan-tracker/02-outline-l.webp"><img src="/img/learning-plan-tracker/02-outline-l.webp" width="1600" height="1000" alt="The plan outline, with phases, dates, hours and the current step highlighted" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 4">The plan outline, with phases, dates, hours and the current step highlighted</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/learning-plan-tracker/03-phone-current-step-l.webp"><img src="/img/learning-plan-tracker/03-phone-current-step-l.webp" width="739" height="1600" alt="The progress summary and the current step on a phone" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 4">The progress summary and the current step on a phone</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/learning-plan-tracker/04-phone-outline-l.webp"><img src="/img/learning-plan-tracker/04-phone-outline-l.webp" width="739" height="1600" alt="The plan outline on a phone, open at the current step" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 4">The plan outline on a phone, open at the current step</figcaption></figure></div>
+  <button class="btn small shut js-only" type="button">Close</button>
+  </div>
+</details></div>
+    </div>
+  </div>
+</section>
+<section class="hi" id="say-hi" aria-labelledby="hi-h">
+  <div class="glow" aria-hidden="true"><div class="orb p"><i></i></div><div class="orb b"><i></i></div></div>
+  <div class="page">
+    <h2 class="rise" id="hi-h">What’s getting in your way?</h2>
+    <p class="say rise js-only" style="--d:70ms">Fill in the sentence and send it. I’ll reply with questions first, then a plan.</p>
+    <p class="say no-js">Tell me what you need built and who will use it, and I’ll reply with a plan.</p>
+    <div class="builder rise" style="--d:140ms">
+      <div class="sentence js-only">
+        <div class="slot p-need" role="radiogroup" aria-label="What you need"><span aria-hidden="true">I need</span><label><input type="radio" name="need" value="website" data-say="a website" checked><span>a website</span></label><label><input type="radio" name="need" value="app" data-say="an app"><span>an app</span></label><label><input type="radio" name="need" value="tool" data-say="a small tool"><span>a small tool</span></label><label><input type="radio" name="need" value="not_sure" data-say="something I’m still working out,"><span>something, not sure what</span></label></div>
+        <div class="slot p-lang" role="radiogroup" aria-label="Language"><span aria-hidden="true">in</span><label><input type="radio" name="lang" value="ar" data-say="Arabic"><span>Arabic</span></label><label><input type="radio" name="lang" value="en" data-say="English" checked><span>English</span></label><label><input type="radio" name="lang" value="both" data-say="Arabic and English"><span>both</span></label></div>
+        <div class="slot p-when" role="radiogroup" aria-label="When"><span aria-hidden="true">When?</span><label><input type="radio" name="when" value="soon" data-say="as soon as possible" checked><span>as soon as possible</span></label><label><input type="radio" name="when" value="this_quarter" data-say="by the end of this quarter"><span>the end of this quarter</span></label><label><input type="radio" name="when" value="no_rush" data-say="and there’s no rush"><span>whenever it’s ready</span></label></div>
+      </div>
+      <div class="out">
+        <p class="bubble js-only" aria-live="polite">Hi Saif, I need <span class="p-need">a website</span> in <span class="p-lang">English</span>, <span class="p-when">as soon as possible</span>. Can I tell you about the idea?</p>
+        <div class="acts"><a class="btn main magnet" id="by-whatsapp" href="https://wa.me/201013903878" target="_blank" rel="noopener">Send on WhatsApp</a><a class="btn" id="by-mail" href="mailto:saifeldein72@gmail.com" data-subject="A project I’d like to tell you about">Send by email</a></div>
+      </div>
+    </div>
+    <div class="also rise" style="--d:200ms">
+      <div><a id="mail" dir="ltr" href="mailto:saifeldein72@gmail.com">saifeldein72@gmail.com</a><button class="js-only" id="copy" type="button" aria-live="polite" data-done="Copied"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 9h11v11H9zM15 9V4H4v11h5"/></svg><span>Copy email</span></button></div>
+      <div><a href="https://www.linkedin.com/in/saifeldein-ayman" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/saifeldein0" target="_blank" rel="noopener">GitHub</a></div>
+    </div>
+  </div>
+</section>
+</main>
+<dialog class="viewer" aria-label="Screens">
+  <button class="btn small" type="button" data-shut>Close</button>
+  <div class="stage"></div>
+  <div class="bar"><button class="round" type="button" data-dir="-1" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><p aria-hidden="true"></p><button class="round" type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+</dialog>
+<footer id="foot"><div class="page">
+  <div class="ends">
+    <p class="closing">You’ve seen my work. I’d like to hear about yours.</p>
+    <nav aria-label="Sections"><a href="#me">Me</a><a href="#projects">Projects</a><a href="#say-hi">Say hi</a></nav>
+    <nav aria-label="Contact"><a href="https://wa.me/201013903878" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:saifeldein72@gmail.com">Email</a><a href="https://www.linkedin.com/in/saifeldein-ayman" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/saifeldein0" target="_blank" rel="noopener">GitHub</a></nav>
+  </div>
+  <p class="sign"><span>Saif Eldein</span> <span class="alt" lang="ar" dir="rtl">سيف الدين</span></p>
+  <div class="ends">
+    <p>Designed and built in Cairo.</p>
+    <div class="tail"><a href="/ar/" lang="ar" hreflang="ar">العربية</a><a class="up" href="#top">Back to top <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></div>
+  </div>
+</div></footer></body>
+</html>
