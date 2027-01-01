@@ -1,5 +1,9 @@
 import { lineAt, linePath } from './fit.js';
+import { regreet, stretch } from './greeting.js';
 import { fly, land, prepare } from './letters.js';
+import { plane } from './plane.js';
+import { visit } from './visit.js';
+import { withName, yours } from './yours.js';
 import { minutesInCairo, timesFor } from './zones.js';
 
 const root = document.documentElement;
@@ -7,6 +11,7 @@ root.classList.add('js');
 const $ = (s, e = document) => e.querySelector(s);
 const $$ = (s, e = document) => [...e.querySelectorAll(s)];
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fine = matchMedia('(pointer: fine)').matches;
 const mouse = matchMedia('(hover: hover) and (pointer: fine)').matches;
 const rtl = root.dir === 'rtl';
 const jump = calm ? 'instant' : 'smooth';
@@ -459,9 +464,16 @@ const sentence = $('.sentence'), bubble = $('.bubble'), again = $('.edit button'
 const whatsapp = byWhatsapp.href, mailto = byMail.href;
 const template = [...bubble.childNodes].map((n) => n.cloneNode(true));
 const isPart = (n) => n.matches?.('[class^="p-"]');
-const around = () => [...bubble.childNodes].map((n) => (isPart(n) ? `{${n.className}}` : n.outerHTML ?? n.data)).join('');
-const untouched = around();
+const around = (nodes = [...bubble.childNodes]) => nodes.map((n) => (isPart(n) ? `{${n.className}}` : n.outerHTML ?? n.data)).join('');
 const written = {}, LIMIT = 1000;
+const { before, after } = $('.yours input').dataset;
+let letters = 0, called = '', untouched; // letters: added to the greeting; called: the name of the visitor's project
+const fresh = () => {
+  const nodes = template.map((n) => n.cloneNode(true));
+  nodes[0].data = regreet(nodes[0].data, root.lang, letters);
+  nodes.at(-1).data = withName(nodes.at(-1).data, [before, after], called);
+  return nodes;
+};
 const address = () => {
   const text = [...bubble.innerText.trim()].slice(0, LIMIT).join(''); // longer only while an input method is composing
   byWhatsapp.href = whatsapp + (text && `?text=${encodeURIComponent(text)}`);
@@ -473,13 +485,58 @@ const write = (input) => {
   return part;
 };
 const rebuild = () => {
-  bubble.replaceChildren(...template.map((n) => n.cloneNode(true)));
+  bubble.replaceChildren(...fresh());
+  untouched = around();
   $$('input:checked', sentence).forEach(write);
   again.hidden = true;
   bubble.classList.remove('typed');
   address();
 };
 rebuild();
+const pulse = () => bubble.animate(calm ? { opacity: [1, 0.6, 1] } : { scale: [1, 1.02, 1] }, { duration: 450, easing: 'ease-in-out' });
+const greet = (n) => {
+  bubble.normalize();
+  const start = bubble.firstChild?.nodeType === Node.TEXT_NODE ? bubble.firstChild.data : '';
+  const size = (text) => [...text].length, room = LIMIT - size(bubble.innerText.trim()) + size(start);
+  let fits = n;
+  while (fits >= 0 && size(regreet(start, root.lang, fits)) > room) fits--;
+  if (fits < 0) return false;
+  if (start) bubble.firstChild.data = regreet(start, root.lang, fits);
+  else bubble.prepend(regreet('', root.lang, fits));
+  letters = n;
+  untouched = around(fresh());
+  address();
+  pulse();
+  return true;
+};
+const showLetters = stretch($('.stretch'), root.lang, greet);
+const nameIt = (name) => {
+  if (name === called) return;
+  const own = around() !== untouched, next = (called = name, fresh());
+  untouched = around(next);
+  if (own) return again.hidden = false;
+  bubble.normalize();
+  bubble.lastChild.data = next.at(-1).data;
+  address();
+};
+// Brings the message to the middle of the screen, and says when it is there
+const scrollToMessage = () => new Promise((done) => {
+  const from = scrollY;
+  bubble.scrollIntoView({ block: 'center', behavior: jump });
+  if (calm) return done();
+  addEventListener('scrollend', done, { once: true });
+  setTimeout(() => { if (scrollY === from) done(); }, 200); // it was there already
+  setTimeout(done, 2000);
+});
+const arrive = (caret) => {
+  pulse();
+  if (!caret) return;
+  bubble.focus({ preventScroll: true });
+  const at = getSelection();
+  at.selectAllChildren(bubble);
+  at.collapseToEnd();
+};
+const ownRow = yours($('.yours'), { fine, start: (name, caret) => { nameIt(name); scrollToMessage().then(() => arrive(caret)); } });
 let picked;
 sentence.addEventListener('change', (e) => {
   picked = e.target;
@@ -491,6 +548,8 @@ sentence.addEventListener('change', (e) => {
   if (!calm) part.animate([{ offset: 0, opacity: 0.3, backgroundSize: `0% ${getComputedStyle(part).backgroundSize.split(' ')[1]}` }], { duration: 700, easing: 'cubic-bezier(.22,.8,.26,1)' });
   address();
 });
+visit($('.stay'), calm);
+plane($('.stay'), { calm, fine, rtl, target: bubble, scroll: scrollToMessage, arrive });
 again.addEventListener('click', () => { rebuild(); (picked ?? $('input:checked', sentence)).focus({ preventScroll: true }); });
 let commanding = false;
 const command = (name, value) => { commanding = true; document.execCommand(name, false, value); commanding = false; };
@@ -599,7 +658,7 @@ for (const a of $$('a[hreflang]')) a.addEventListener('click', async (e) => {
   }
   const say = $$('input:checked', sentence);
   const rewritten = around() !== untouched || say.some((input) => $(`.p-${input.name}`, bubble).textContent !== written[input.name]);
-  try { sessionStorage.setItem('spot', JSON.stringify({ ...best, end: scrollY + innerHeight > root.scrollHeight - 2, row: $('.row[open]')?.id, filter, say: $$('input:checked').map((input) => input.value), words: rewritten ? bubble.innerText.trim() : null })); } catch {}
+  try { sessionStorage.setItem('spot', JSON.stringify({ ...best, end: scrollY + innerHeight > root.scrollHeight - 2, row: $('.row[open]')?.id, filter, letters, called, named: ownRow.typed(), say: $$('input:checked').map((input) => input.value), words: rewritten ? bubble.innerText.trim() : null })); } catch {}
   if (calm) return waiting = setTimeout(restore, 4000);
   e.preventDefault();
   leaving = held = true;
@@ -615,6 +674,9 @@ for (const a of $$('a[hreflang]')) a.addEventListener('click', async (e) => {
 const spot = root.dataset.place && JSON.parse(root.dataset.place);
 if (spot?.say) {
   for (const input of $$('input')) input.checked = spot.say.includes(input.value);
+  ({ letters, called } = spot);
+  ownRow.set(spot.named);
+  showLetters(letters);
   rebuild();
   if (spot.words !== null) {
     bubble.textContent = spot.words;
