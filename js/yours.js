@@ -9,7 +9,7 @@ export function yours(form, { fine, start }) {
   const draw = () => {
     sign.textContent = tidy(field.value) || empty;
     sign.style.overflowWrap = '';
-    for (let size = 60; size >= 20; size -= 2) {
+    for (let size = 44; size >= 20; size -= 2) {
       sign.style.fontSize = `${size}px`;
       if (sign.scrollWidth <= sign.clientWidth && sign.offsetHeight <= pane.clientHeight - 28) return;
     }

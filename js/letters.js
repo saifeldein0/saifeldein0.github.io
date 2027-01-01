@@ -1,7 +1,7 @@
 // The letters on the screen lift off, or float down into place, as one wave in reading order. Copies fly over the real text,
 // which keeps its place and is only made transparent (data-flown), so nothing in the page is split or moved
 const root = document.documentElement;
-const STILL = 'script, style, svg, .bubble, .viewer, .row:not([open]) > .open, .group[hidden], #name:not(.on) > .alt, #name.on > :not(.alt), .flip:not(.on) .f2, .flip.on .f1';
+const STILL = 'script, style, svg, .sr, .bubble, .viewer, .row:not([open]) > .open, .group[hidden], #name:not(.on) > .alt, #name.on > :not(.alt), .flip:not(.on) .f2, .flip.on .f1';
 let layer;
 let fades = [];
 

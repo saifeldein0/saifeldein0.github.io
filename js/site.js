@@ -286,7 +286,7 @@ const showField = (id) => {
   fields.classList.toggle('picked', !!id);
   for (const b of fieldButtons) b.classList.toggle('on', b.dataset.field === id);
   for (const p of $$('.named > p')) p.classList.toggle('on', p.dataset.field === id);
-  for (const t of $$('.techs li')) t.classList.toggle('on', t.dataset.fields.split(' ').includes(id));
+  for (const t of $$('.techs li')) t.classList.toggle('on', !!id && t.dataset.fields.split(' ').includes(id));
 };
 const keepField = (id) => {
   kept = id;
@@ -465,7 +465,7 @@ const whatsapp = byWhatsapp.href, mailto = byMail.href;
 const template = [...bubble.childNodes].map((n) => n.cloneNode(true));
 const isPart = (n) => n.matches?.('[class^="p-"]');
 const around = (nodes = [...bubble.childNodes]) => nodes.map((n) => (isPart(n) ? `{${n.className}}` : n.outerHTML ?? n.data)).join('');
-const written = {}, LIMIT = 1000;
+const written = {}, LIMIT = 1000, size = (text) => [...text].length;
 const { before, after } = $('.yours input').dataset;
 let letters = 0, called = '', untouched; // letters: added to the greeting; called: the name of the visitor's project
 const fresh = () => {
@@ -478,6 +478,8 @@ const address = () => {
   const text = [...bubble.innerText.trim()].slice(0, LIMIT).join(''); // longer only while an input method is composing
   byWhatsapp.href = whatsapp + (text && `?text=${encodeURIComponent(text)}`);
   byMail.href = `${mailto}?subject=${encodeURIComponent(byMail.dataset.subject)}${text && `&body=${encodeURIComponent(text.replaceAll('\n', '\r\n'))}`}`;
+  // Nothing to start again from when the message is what the choices write
+  if (around() === untouched && $$('input:checked', sentence).every((input) => $(`.p-${input.name}`, bubble).textContent === input.dataset.say)) again.hidden = true;
 };
 const write = (input) => {
   const part = $(`.p-${input.name}`, bubble);
@@ -497,7 +499,7 @@ const pulse = () => bubble.animate(calm ? { opacity: [1, 0.6, 1] } : { scale: [1
 const greet = (n) => {
   bubble.normalize();
   const start = bubble.firstChild?.nodeType === Node.TEXT_NODE ? bubble.firstChild.data : '';
-  const size = (text) => [...text].length, room = LIMIT - size(bubble.innerText.trim()) + size(start);
+  const room = LIMIT - size(bubble.innerText.trim()) + size(start);
   let fits = n;
   while (fits >= 0 && size(regreet(start, root.lang, fits)) > room) fits--;
   if (fits < 0) return false;
@@ -509,22 +511,26 @@ const greet = (n) => {
   pulse();
   return true;
 };
-const showLetters = stretch($('.stretch'), root.lang, greet);
+const showLetters = stretch($('.stretch'), root.lang, greet, calm);
 const nameIt = (name) => {
   if (name === called) return;
   const own = around() !== untouched, next = (called = name, fresh());
   untouched = around(next);
-  if (own) return again.hidden = false;
   bubble.normalize();
-  bubble.lastChild.data = next.at(-1).data;
+  const ending = bubble.lastChild, { data } = next.at(-1);
+  if (own || size(bubble.innerText.trim()) - size(ending.data) + size(data) > LIMIT) return again.hidden = false;
+  ending.data = data;
   address();
 };
 // Brings the message to the middle of the screen, and says when it is there
-const scrollToMessage = () => new Promise((done) => {
-  const from = scrollY;
+const scrollToMessage = () => new Promise((resolve) => {
+  const from = scrollY, listening = new AbortController(), { signal } = listening;
+  const done = () => { listening.abort(); resolve(); };
+  let resting;
   bubble.scrollIntoView({ block: 'center', behavior: jump });
   if (calm) return done();
-  addEventListener('scrollend', done, { once: true });
+  if ('onscrollend' in window) addEventListener('scrollend', () => { if (scrollY !== from) done(); }, { signal }); // not the end of an earlier scroll
+  else addEventListener('scroll', () => { clearTimeout(resting); resting = setTimeout(done, 120); }, { signal });
   setTimeout(() => { if (scrollY === from) done(); }, 200); // it was there already
   setTimeout(done, 2000);
 });
@@ -548,8 +554,8 @@ sentence.addEventListener('change', (e) => {
   if (!calm) part.animate([{ offset: 0, opacity: 0.3, backgroundSize: `0% ${getComputedStyle(part).backgroundSize.split(' ')[1]}` }], { duration: 700, easing: 'cubic-bezier(.22,.8,.26,1)' });
   address();
 });
+plane($('.stay'), { calm, fine, rtl, target: bubble, scroll: scrollToMessage, arrive }); // first, so that its hint is right when the line appears
 visit($('.stay'), calm);
-plane($('.stay'), { calm, fine, rtl, target: bubble, scroll: scrollToMessage, arrive });
 again.addEventListener('click', () => { rebuild(); (picked ?? $('input:checked', sentence)).focus({ preventScroll: true }); });
 let commanding = false;
 const command = (name, value) => { commanding = true; document.execCommand(name, false, value); commanding = false; };
@@ -674,8 +680,8 @@ for (const a of $$('a[hreflang]')) a.addEventListener('click', async (e) => {
 const spot = root.dataset.place && JSON.parse(root.dataset.place);
 if (spot?.say) {
   for (const input of $$('input')) input.checked = spot.say.includes(input.value);
-  ({ letters, called } = spot);
-  ownRow.set(spot.named);
+  ({ letters = 0, called = '' } = spot); // a page from before these were there may still be open
+  ownRow.set(spot.named ?? '');
   showLetters(letters);
   rebuild();
   if (spot.words !== null) {
