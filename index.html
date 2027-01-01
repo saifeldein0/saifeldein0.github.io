@@ -2,8 +2,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Saif Eldein · websites and mobile apps</title>
-<meta name="description" content="I’m Saif Eldein, from Cairo. I build websites, apps and tools in Arabic and English, using AI to work fast and a tester’s eye to catch what breaks.">
+<title>Saif eldein · websites and mobile apps</title>
+<meta name="description" content="I’m Saif eldein, from Cairo. I build websites, apps and tools in Arabic and English, using AI to work fast and a tester’s eye to catch what breaks.">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#0e0e11">
 <script>(function (root) {
@@ -13,7 +13,13 @@
     document.querySelector('[name=theme-color]').content = '#ffffff';
   } catch (e) {}
 })(document.documentElement);</script>
+<style>@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }</style>
 <script>(function (root) {
+  addEventListener('pagereveal', function (e) {
+    if (!e.viewTransition) return;
+    if (root.dataset.place) e.viewTransition.types.add('lang');
+    else e.viewTransition.skipTransition();
+  });
   try {
     var spot = sessionStorage.getItem('spot');
     if (!spot) return;
@@ -27,8 +33,8 @@
 <link rel="alternate" hreflang="en" href="https://saifeldein0.github.io/">
 <link rel="alternate" hreflang="ar" href="https://saifeldein0.github.io/ar/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Saif Eldein · websites and mobile apps">
-<meta property="og:description" content="I’m Saif Eldein, from Cairo. I build websites, apps and tools in Arabic and English, using AI to work fast and a tester’s eye to catch what breaks.">
+<meta property="og:title" content="Saif eldein · websites and mobile apps">
+<meta property="og:description" content="I’m Saif eldein, from Cairo. I build websites, apps and tools in Arabic and English, using AI to work fast and a tester’s eye to catch what breaks.">
 <meta property="og:url" content="https://saifeldein0.github.io/">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="ar_EG">
@@ -43,6 +49,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&amp;family=Fraunces:opsz,wght,SOFT@9..144,700,100&amp;text=Saif%20eldn%D8%B3%D9%8A%D9%81%D8%A7%D9%84%D8%AF%D9%86&amp;display=swap">
 <link rel="stylesheet" href="/css/site.css">
 <script type="module" src="/js/site.js"></script>
 </head>
@@ -67,7 +74,7 @@
   <div class="glow" aria-hidden="true"><div class="orb b"><i></i></div><div class="orb p"><i></i></div></div>
   <div class="page">
     <p class="hello rise">Hi, I’m</p>
-    <h1 class="name rise" style="--d:60ms"><span class="both" id="name"><span>Saif Eldein</span> <span class="alt" lang="ar" dir="auto">سيف الدين</span></span></h1>
+    <h1 class="name rise" style="--d:60ms"><span class="both" id="name"><span>Saif eldein</span> <span class="alt" lang="ar" dir="auto">سيف الدين</span></span></h1>
     <p class="intro rise" style="--d:130ms">I like using AI and technology to bring out the identity of a person, a business or a project, and make changes that genuinely help people in their daily lives.</p>
     <div class="acts rise" style="--d:200ms">
       <a class="btn main magnet" href="#projects">See what I’ve built</a>
@@ -89,7 +96,10 @@
         <div class="dial">
         <svg class="arc" viewBox="0 0 428 184" aria-hidden="true"><defs><linearGradient id="ag" gradientUnits="userSpaceOnUse" x1="10" x2="418"><stop offset=".1" style="stop-color:var(--blue)"/><stop offset=".9" style="stop-color:var(--pink)"/></linearGradient><radialGradient id="hg"><stop offset="0" style="stop-color:var(--pink);stop-opacity:.75"/><stop offset=".5" style="stop-color:var(--blue);stop-opacity:.28"/><stop offset="1" style="stop-color:var(--blue);stop-opacity:0"/></radialGradient></defs><path class="track" d="M14 146A200 134 0 0 1 414 146"/><g class="ticks"><circle cx="14" cy="146" r="2"/><circle cx="72.6" cy="51.2" r="2"/><circle cx="214" cy="12" r="2"/><circle cx="355.4" cy="51.2" r="2"/><circle cx="414" cy="146" r="2"/></g><path class="gone"/><g class="js-only" id="now"><circle class="halo" r="34"/><circle r="11"/></g><text x="14" y="180">00</text><text x="93" y="76">06</text><text x="214" y="42">12</text><text x="335" y="76">18</text><text x="414" y="180">24</text></svg>
         <div class="clock js-only" lang="en"><span id="time"></span><small id="sec" aria-hidden="true"></small></div>
+        <div class="readings js-only"><p><span>Cairo</span><b></b></p><p><span>You</span><b></b></p></div>
+        <span class="handle js-only" role="slider" tabindex="0" aria-label="Time in Cairo" aria-valuemin="0" aria-valuemax="1439" aria-valuenow="0" data-incairo="in Cairo" data-foryou="for you" data-you="You" data-tomorrow="tomorrow" data-yesterday="yesterday" data-same="Same time as yours"></span>
         </div>
+        <div class="invite js-only"><p>Drag the sun to find a time to talk.</p><button type="button">Back to now</button></div>
       </article>
       <article class="tile rise t-day" id="day" style="--d:70ms">
         <div class="words">
@@ -125,7 +135,8 @@
     </div>
     <section class="edge" id="edge" aria-labelledby="edge-h">
       <h2 class="rise" id="edge-h">What I bring</h2>
-      <ul><li class="rise" style="--d:0ms"><h3>A tester’s eye</h3><p>I’m an ISTQB-certified tester (Foundation Level), so I go looking for what breaks before your customers find it.</p></li><li class="rise" style="--d:70ms"><h3>AI, checked by me</h3><p>I work in AI full time. It makes me fast, and I’m technical enough to catch and fix its mistakes.</p></li><li class="rise" style="--d:0ms"><h3>More than one field</h3><p>I’ve built for healthcare, ed-tech and small business, so the everyday problems an owner describes are often ones I recognise.</p></li><li class="rise" style="--d:70ms"><h3>Listening comes first</h3><p>I take my time with the details of what’s bothering you, small annoyances included, before I build anything.</p></li></ul>
+      <ul><li class="rise" style="--d:0ms"><h3>A tester’s eye</h3><p>I’m an ISTQB-certified tester (Foundation Level), so I go looking for what breaks before your customers find it.</p>
+        <div class="try js-only"><label for="try">Go on, try to break this field.</label><input id="try" type="text" dir="auto" maxlength="2000" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" placeholder="Type anything"><div class="reply" aria-live="polite" data-replies="{&quot;empty&quot;:&quot;Empty. That’s the first thing I test.&quot;,&quot;spaces&quot;:&quot;Only spaces. That’s the second.&quot;,&quot;markup&quot;:&quot;That’s markup. In here it stays plain text.&quot;,&quot;database&quot;:&quot;No database behind this one. Good instinct, though.&quot;,&quot;long&quot;:&quot;That’s a long one. Still standing.&quot;,&quot;emoji&quot;:&quot;Emoji are welcome.&quot;,&quot;script&quot;:&quot;Arabic works too, right to left.&quot;,&quot;number&quot;:&quot;A number I wasn’t expecting. Noted, and handled.&quot;,&quot;polite&quot;:&quot;Too polite. Try something nastier.&quot;}"></div></div></li><li class="rise" style="--d:70ms"><h3>AI, checked by me</h3><p>I work in AI full time. It makes me fast, and I’m technical enough to catch and fix its mistakes.</p></li><li class="rise" style="--d:0ms"><h3>More than one field</h3><p>I’ve built for healthcare, ed-tech and small business, so the everyday problems an owner describes are often ones I recognise.</p></li><li class="rise" style="--d:70ms"><h3>Listening comes first</h3><p>I take my time with the details of what’s bothering you, small annoyances included, before I build anything.</p></li></ul>
     </section>
   </div>
 </section>
@@ -141,7 +152,7 @@
     <h3>Mashwary Nour</h3>
     <span class="line">Walks couples through IVF stage by stage, and collects a nurse’s research data</span>
     <span class="meta">Live · 2026</span>
-    <span class="pane" aria-hidden="true"><img src="/img/mashwary-nour/window.webp" width="862" height="403" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img src="/img/mashwary-nour/window.webp" width="631" height="295" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -154,10 +165,12 @@
       <h4>Built with</h4>
       <ul class="chips"><li dir="ltr">Next.js 16</li><li dir="ltr">React 19</li><li dir="ltr">TypeScript</li><li dir="ltr">PostgreSQL (Neon)</li><li>Plain CSS</li><li dir="ltr">Vitest</li><li dir="ltr">Playwright</li></ul>
       <div class="acts"><a class="btn small" href="https://mashwary-nour.vercel.app" target="_blank" rel="noopener">Live site</a></div>
-      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
     </div>
   </div>
+  <div class="gal-box">
   <div class="gal" tabindex="0" role="region" aria-label="Mashwary Nour: Screens"><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mashwary-nour/01-home-l.webp"><img src="/img/mashwary-nour/01-home-l.webp" width="1440" height="900" alt="The couple’s home page: the seven stages of the journey and each partner’s questionnaires, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 7">The couple’s home page: the seven stages of the journey and each partner’s questionnaires, in Arabic</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mashwary-nour/02-medicines-l.webp"><img src="/img/mashwary-nour/02-medicines-l.webp" width="1440" height="900" alt="A guide page listing the medicines used at each stage, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 7">A guide page listing the medicines used at each stage, in Arabic</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mashwary-nour/03-questionnaire-l.webp"><img src="/img/mashwary-nour/03-questionnaire-l.webp" width="1440" height="900" alt="A treatment-adherence questionnaire with five answer choices per statement, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 7">A treatment-adherence questionnaire with five answer choices per statement, in Arabic</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mashwary-nour/04-admin-export-l.webp"><img src="/img/mashwary-nour/04-admin-export-l.webp" width="1440" height="900" alt="The researcher’s download page, with one CSV file per study tool, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 7">The researcher’s download page, with one CSV file per study tool, in Arabic</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/mashwary-nour/05-admin-phone-l.webp"><img src="/img/mashwary-nour/05-admin-phone-l.webp" width="739" height="1600" alt="The researcher’s study overview on a phone, with a sample couple, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="5 / 7">The researcher’s study overview on a phone, with a sample couple, in Arabic</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/mashwary-nour/06-landing-phone-l.webp"><img src="/img/mashwary-nour/06-landing-phone-l.webp" width="739" height="1600" alt="The welcome page on a phone, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="6 / 7">The welcome page on a phone, in Arabic</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/mashwary-nour/07-questionnaires-phone-l.webp"><img src="/img/mashwary-nour/07-questionnaires-phone-l.webp" width="739" height="1600" alt="The wife’s list of questionnaires on a phone, before and after treatment, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="7 / 7">The wife’s list of questionnaires on a phone, before and after treatment, in Arabic</figcaption></figure></div>
+  <div class="gal-nav js-only"><button type="button" data-dir="-1" disabled aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  </div>
   <button class="btn small shut js-only" type="button">Close</button>
   </div>
 </details><details class="row" name="projects" id="ihea" style="--tint-d:#F0575D;--tint-l:#D42027">
@@ -178,10 +191,12 @@
       <h4>Built with</h4>
       <ul class="chips"><li dir="ltr">WordPress</li><li dir="ltr">Kadence</li><li dir="ltr">Polylang</li><li dir="ltr">WPForms</li><li>Four languages (English, Italian, French, Arabic)</li></ul>
       <div class="acts"><a class="btn small" href="https://ihea.it" target="_blank" rel="noopener">Live site</a><a class="btn small" href="https://github.com/saifeldein0/ihea-website" target="_blank" rel="noopener">Source</a></div>
-      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
     </div>
   </div>
+  <div class="gal-box">
   <div class="gal" tabindex="0" role="region" aria-label="IHEA: Screens"><figure class="shot desktop" style="--r:1.8059"><a class="frame" href="/img/ihea/02-home-l.webp"><img src="/img/ihea/02-home-l.webp" width="1600" height="886" alt="The home page over a map of Africa, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 5">The home page over a map of Africa, in English</figcaption></figure><figure class="shot desktop" style="--r:1.7877"><a class="frame" href="/img/ihea/03-partners-l.webp"><img src="/img/ihea/03-partners-l.webp" width="1600" height="895" alt="The logos of the Italian manufacturing partners and a contact banner, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 5">The logos of the Italian manufacturing partners and a contact banner, in English</figcaption></figure><figure class="shot desktop" style="--r:1.7957"><a class="frame" href="/img/ihea/04-expertise-l.webp"><img src="/img/ihea/04-expertise-l.webp" width="1600" height="891" alt="A section on local installation and support, beside a photo of a hospital ward, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 5">A section on local installation and support, beside a photo of a hospital ward, in English</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/ihea/06-structural-equipment-l.webp"><img src="/img/ihea/06-structural-equipment-l.webp" width="1600" height="1000" alt="The services page: hospital doors, ceilings and lighting, with partner logos, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 5">The services page: hospital doors, ceilings and lighting, with partner logos, in English</figcaption></figure><figure class="shot desktop" style="--r:2.2346"><a class="frame" href="/img/ihea/01-languages-l.webp"><img src="/img/ihea/01-languages-l.webp" width="1600" height="716" alt="The entry page, where visitors choose Italian, French, English or Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="5 / 5">The entry page, where visitors choose Italian, French, English or Arabic</figcaption></figure></div>
+  <div class="gal-nav js-only"><button type="button" data-dir="-1" disabled aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  </div>
   <button class="btn small shut js-only" type="button">Close</button>
   </div>
 </details><details class="row" name="projects" id="tadarus-academy" style="--tint-d:#C8AA6E;--tint-l:#A8803F">
@@ -189,7 +204,7 @@
     <h3>Tadarus Academy</h3>
     <span class="line">Shows students the path through Islamic studies, stage by stage, and where to begin</span>
     <span class="meta">Complete · 2026</span>
-    <span class="pane" aria-hidden="true"><img src="/img/tadarus-academy/window.webp" width="948" height="443" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img src="/img/tadarus-academy/window.webp" width="653" height="305" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -202,10 +217,12 @@
       <h4>Built with</h4>
       <ul class="chips"><li dir="ltr">WordPress</li><li dir="ltr">Masteriyo</li><li dir="ltr">User Registration</li><li dir="ltr">LiteSpeed Cache</li><li>Custom PHP and JavaScript</li></ul>
       
-      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
     </div>
   </div>
+  <div class="gal-box">
   <div class="gal" tabindex="0" role="region" aria-label="Tadarus Academy: Screens"><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/tadarus-academy/01-home-l.webp"><img src="/img/tadarus-academy/01-home-l.webp" width="1600" height="1000" alt="The home page: the academy’s name in calligraphy over an old library, with a button to register, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 8">The home page: the academy’s name in calligraphy over an old library, with a button to register, in Arabic</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/tadarus-academy/02-tracks-l.webp"><img src="/img/tadarus-academy/02-tracks-l.webp" width="1600" height="1000" alt="The study tracks page, with a numbered card for each of the three stages, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 8">The study tracks page, with a numbered card for each of the three stages, in Arabic</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/tadarus-academy/03-courses-l.webp"><img src="/img/tadarus-academy/03-courses-l.webp" width="1600" height="1000" alt="The course catalogue: a search box, two free courses and an Arabic placement test, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 8">The course catalogue: a search box, two free courses and an Arabic placement test, in Arabic</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/tadarus-academy/04-about-l.webp"><img src="/img/tadarus-academy/04-about-l.webp" width="1600" height="1000" alt="The about page, with the platform’s mission in five numbered cards, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 8">The about page, with the platform’s mission in five numbered cards, in Arabic</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/tadarus-academy/05-apply-l.webp"><img src="/img/tadarus-academy/05-apply-l.webp" width="1600" height="1000" alt="The application form at the first of its three steps, account details, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="5 / 8">The application form at the first of its three steps, account details, in Arabic</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/tadarus-academy/06-home-phone-l.webp"><img src="/img/tadarus-academy/06-home-phone-l.webp" width="739" height="1600" alt="The home page on a phone, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="6 / 8">The home page on a phone, in Arabic</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/tadarus-academy/07-tracks-phone-l.webp"><img src="/img/tadarus-academy/07-tracks-phone-l.webp" width="739" height="1600" alt="The second stage on a phone, with its hours and lectures, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="7 / 8">The second stage on a phone, with its hours and lectures, in Arabic</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/tadarus-academy/08-courses-phone-l.webp"><img src="/img/tadarus-academy/08-courses-phone-l.webp" width="739" height="1600" alt="The course catalogue on a phone, showing a free course, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="8 / 8">The course catalogue on a phone, showing a free course, in Arabic</figcaption></figure></div>
+  <div class="gal-nav js-only"><button type="button" data-dir="-1" disabled aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  </div>
   <button class="btn small shut js-only" type="button">Close</button>
   </div>
 </details><details class="row" name="projects" id="quran-academy" style="--tint-d:#4FB894;--tint-l:#176B52">
@@ -213,7 +230,7 @@
     <h3>LearnQuran-Arabic Academy</h3>
     <span class="line">Families book Quran and Arabic lessons and follow each child’s progress</span>
     <span class="meta">In progress · 2026</span>
-    <span class="pane" aria-hidden="true"><img src="/img/quran-academy/window.webp" width="1064" height="498" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img src="/img/quran-academy/window.webp" width="497" height="232" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -226,10 +243,12 @@
       <h4>Built with</h4>
       <ul class="chips"><li dir="ltr">Laravel 13</li><li dir="ltr">Livewire 4</li><li dir="ltr">Filament 5</li><li dir="ltr">Tailwind CSS 4</li><li dir="ltr">Pest 4</li><li>Three languages (Arabic, English, French)</li></ul>
       
-      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
     </div>
   </div>
+  <div class="gal-box">
   <div class="gal" tabindex="0" role="region" aria-label="LearnQuran-Arabic Academy: Screens"><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/quran-academy/01-public-site-en-l.webp"><img src="/img/quran-academy/01-public-site-en-l.webp" width="1440" height="900" alt="The public home page, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 8">The public home page, in English</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/quran-academy/08-registrations-en-l.webp"><img src="/img/quran-academy/08-registrations-en-l.webp" width="1440" height="900" alt="The back office report on registrations by programme, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 8">The back office report on registrations by programme, in English</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/quran-academy/06-report-fr-phone-l.webp"><img src="/img/quran-academy/06-report-fr-phone-l.webp" width="739" height="1600" alt="A teacher’s report on a child’s lesson, on a phone, in French" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 8">A teacher’s report on a child’s lesson, on a phone, in French</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/quran-academy/02-courses-ar-l.webp"><img src="/img/quran-academy/02-courses-ar-l.webp" width="1440" height="900" alt="The intensive courses with their dates and prices, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 8">The intensive courses with their dates and prices, in Arabic</figcaption></figure><figure class="shot phone" style="--r:0.5019"><a class="frame" href="/img/quran-academy/03-booking-ar-phone-l.webp"><img src="/img/quran-academy/03-booking-ar-phone-l.webp" width="803" height="1600" alt="A family picking a lesson time on a phone, in Cairo time and their own, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="5 / 8">A family picking a lesson time on a phone, in Cairo time and their own, in Arabic</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/quran-academy/04-attendance-ar-phone-l.webp"><img src="/img/quran-academy/04-attendance-ar-phone-l.webp" width="739" height="1600" alt="The family’s weekly lessons and attendance on a phone, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="6 / 8">The family’s weekly lessons and attendance on a phone, in Arabic</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/quran-academy/05-exam-ar-phone-l.webp"><img src="/img/quran-academy/05-exam-ar-phone-l.webp" width="739" height="1600" alt="A multiple-choice exam question on a phone, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="7 / 8">A multiple-choice exam question on a phone, in Arabic</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/quran-academy/07-teacher-home-ar-l.webp"><img src="/img/quran-academy/07-teacher-home-ar-l.webp" width="1440" height="900" alt="The teacher’s home page, asking for available hours, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="8 / 8">The teacher’s home page, asking for available hours, in Arabic</figcaption></figure></div>
+  <div class="gal-nav js-only"><button type="button" data-dir="-1" disabled aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  </div>
   <button class="btn small shut js-only" type="button">Close</button>
   </div>
 </details><details class="row" name="projects" id="cafe-pos" style="--tint-d:#D48A56;--tint-l:#904A1D">
@@ -237,7 +256,7 @@
     <h3>Cafe-POS</h3>
     <span class="line">Tells a cafe owner what each drink costs and earns, even with no internet</span>
     <span class="meta">Complete · 2026</span>
-    <span class="pane" aria-hidden="true"><img src="/img/cafe-pos/window.webp" width="1026" height="480" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img src="/img/cafe-pos/window.webp" width="859" height="402" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -250,10 +269,12 @@
       <h4>Built with</h4>
       <ul class="chips"><li dir="ltr">Laravel 13</li><li dir="ltr">Filament 5</li><li dir="ltr">Livewire 4</li><li dir="ltr">Tailwind CSS 4</li><li dir="ltr">SQLite</li><li dir="ltr">Pest 4</li><li>Two languages (French, English)</li></ul>
       <div class="acts"><a class="btn small" href="https://github.com/saifeldein0/Cafe-POS" target="_blank" rel="noopener">Source</a></div>
-      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
     </div>
   </div>
+  <div class="gal-box">
   <div class="gal" tabindex="0" role="region" aria-label="Cafe-POS: Screens"><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/cafe-pos/02-till-en-l.webp"><img src="/img/cafe-pos/02-till-en-l.webp" width="1600" height="1000" alt="The till with an order in progress, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 8">The till with an order in progress, in English</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/cafe-pos/08-dashboard-phone-en-l.webp"><img src="/img/cafe-pos/08-dashboard-phone-en-l.webp" width="739" height="1600" alt="The owner’s dashboard on a phone, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 8">The owner’s dashboard on a phone, in English</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/cafe-pos/01-till-fr-l.webp"><img src="/img/cafe-pos/01-till-fr-l.webp" width="1600" height="1000" alt="The till with an order in progress, in French" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 8">The till with an order in progress, in French</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/cafe-pos/03-shift-receipt-l.webp"><img src="/img/cafe-pos/03-shift-receipt-l.webp" width="1600" height="1000" alt="The receipt that closes a shift, listing the items sold and the total, in French" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 8">The receipt that closes a shift, listing the items sold and the total, in French</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/cafe-pos/04-shift-l.webp"><img src="/img/cafe-pos/04-shift-l.webp" width="1600" height="1000" alt="A past shift opened from the shift history, in French" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="5 / 8">A past shift opened from the shift history, in French</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/cafe-pos/05-dashboard-l.webp"><img src="/img/cafe-pos/05-dashboard-l.webp" width="1600" height="1000" alt="The owner’s dashboard: sales, estimated profit and the latest shifts, in French" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="6 / 8">The owner’s dashboard: sales, estimated profit and the latest shifts, in French</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/cafe-pos/06-monthly-report-l.webp"><img src="/img/cafe-pos/06-monthly-report-l.webp" width="1600" height="1000" alt="The monthly profit report with sales, cost and margin per product, in French" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="7 / 8">The monthly profit report with sales, cost and margin per product, in French</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/cafe-pos/07-recipe-l.webp"><img src="/img/cafe-pos/07-recipe-l.webp" width="1600" height="1000" alt="A product’s recipe with the quantity and cost of each ingredient, in French" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="8 / 8">A product’s recipe with the quantity and cost of each ingredient, in French</figcaption></figure></div>
+  <div class="gal-nav js-only"><button type="button" data-dir="-1" disabled aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  </div>
   <button class="btn small shut js-only" type="button">Close</button>
   </div>
 </details></div>
@@ -264,7 +285,7 @@
     <h3>Motab3a</h3>
     <span class="line">Helps pregnant women, especially in low-income and rural areas, follow all their tests</span>
     <span class="meta">Complete · 2023</span>
-    <span class="pane" aria-hidden="true"><img src="/img/motab3a/window.webp" width="701" height="328" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img class="screens" src="/img/motab3a/window.webp" width="848" height="397" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -277,10 +298,12 @@
       <h4>Built with</h4>
       <ul class="chips"><li dir="ltr">Flutter</li><li dir="ltr">Firebase Auth</li><li dir="ltr">Cloud Firestore</li><li>Maps</li><li>Arabic and English</li></ul>
       <div class="acts"><a class="btn small" href="https://github.com/saifeldein0/Motab3a" target="_blank" rel="noopener">Source</a></div>
-      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
     </div>
   </div>
+  <div class="gal-box">
   <div class="gal" tabindex="0" role="region" aria-label="Motab3a: Screens"><figure class="shot phone" style="--r:0.4694"><a class="frame" href="/img/motab3a/01-home-l.webp"><img src="/img/motab3a/01-home-l.webp" width="406" height="865" alt="The home screen with its eight sections, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 8">The home screen with its eight sections, in English</figcaption></figure><figure class="shot phone" style="--r:0.4694"><a class="frame" href="/img/motab3a/02-login-l.webp"><img src="/img/motab3a/02-login-l.webp" width="406" height="865" alt="The login screen, with buttons for Arabic and English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 8">The login screen, with buttons for Arabic and English</figcaption></figure><figure class="shot phone" style="--r:0.4694"><a class="frame" href="/img/motab3a/03-profile-l.webp"><img src="/img/motab3a/03-profile-l.webp" width="406" height="865" alt="The mother’s profile form, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 8">The mother’s profile form, in English</figcaption></figure><figure class="shot phone" style="--r:0.4694"><a class="frame" href="/img/motab3a/04-nutrition-l.webp"><img src="/img/motab3a/04-nutrition-l.webp" width="406" height="865" alt="Advice on recommended foods in pregnancy, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 8">Advice on recommended foods in pregnancy, in English</figcaption></figure><figure class="shot phone" style="--r:0.4694"><a class="frame" href="/img/motab3a/05-rest-l.webp"><img src="/img/motab3a/05-rest-l.webp" width="406" height="865" alt="Advice on rest and exercise, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="5 / 8">Advice on rest and exercise, in English</figcaption></figure><figure class="shot phone" style="--r:0.4694"><a class="frame" href="/img/motab3a/06-symptoms-l.webp"><img src="/img/motab3a/06-symptoms-l.webp" width="406" height="865" alt="The list of serious symptoms to watch for, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="6 / 8">The list of serious symptoms to watch for, in English</figcaption></figure><figure class="shot phone" style="--r:0.4694"><a class="frame" href="/img/motab3a/07-test-input-l.webp"><img src="/img/motab3a/07-test-input-l.webp" width="406" height="865" alt="The form for measurements, fetal movement and ultrasound, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="7 / 8">The form for measurements, fetal movement and ultrasound, in English</figcaption></figure><figure class="shot phone" style="--r:0.4694"><a class="frame" href="/img/motab3a/08-lab-results-l.webp"><img src="/img/motab3a/08-lab-results-l.webp" width="406" height="865" alt="The form for lab results, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="8 / 8">The form for lab results, in English</figcaption></figure></div>
+  <div class="gal-nav js-only"><button type="button" data-dir="-1" disabled aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  </div>
   <button class="btn small shut js-only" type="button">Close</button>
   </div>
 </details><details class="row" name="projects" id="dosemate" style="--tint-d:#7C7BEA;--tint-l:#3B2FA0">
@@ -288,7 +311,7 @@
     <h3>DoseMate</h3>
     <span class="line">Look up what a medicine treats, its side effects and its active substance</span>
     <span class="meta">Complete · 2023</span>
-    <span class="pane" aria-hidden="true"><img src="/img/dosemate/window.webp" width="718" height="336" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img class="screens" src="/img/dosemate/window.webp" width="1064" height="498" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -301,10 +324,12 @@
       <h4>Built with</h4>
       <ul class="chips"><li dir="ltr">Flutter</li><li dir="ltr">Firebase Auth</li><li dir="ltr">Cloud Firestore</li></ul>
       <div class="acts"><a class="btn small" href="https://github.com/saifeldein0/DoseMate" target="_blank" rel="noopener">Source</a></div>
-      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
     </div>
   </div>
+  <div class="gal-box">
   <div class="gal" tabindex="0" role="region" aria-label="DoseMate: Screens"><figure class="shot phone" style="--r:0.4767"><a class="frame" href="/img/dosemate/01-home-l.webp"><img src="/img/dosemate/01-home-l.webp" width="717" height="1504" alt="The home screen: drug search, drug list, diet, emergency and lab results, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 4">The home screen: drug search, drug list, diet, emergency and lab results, in English</figcaption></figure><figure class="shot phone" style="--r:0.4767"><a class="frame" href="/img/dosemate/02-drug-list-l.webp"><img src="/img/dosemate/02-drug-list-l.webp" width="717" height="1504" alt="The drug list with active substances, side effects and uses, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 4">The drug list with active substances, side effects and uses, in English</figcaption></figure><figure class="shot phone" style="--r:0.4767"><a class="frame" href="/img/dosemate/03-diet-l.webp"><img src="/img/dosemate/03-diet-l.webp" width="717" height="1504" alt="The list of diets by condition, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 4">The list of diets by condition, in English</figcaption></figure><figure class="shot phone" style="--r:0.4767"><a class="frame" href="/img/dosemate/04-disease-l.webp"><img src="/img/dosemate/04-disease-l.webp" width="717" height="1504" alt="A page on the common cold with its symptoms and treatment, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 4">A page on the common cold with its symptoms and treatment, in English</figcaption></figure></div>
+  <div class="gal-nav js-only"><button type="button" data-dir="-1" disabled aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  </div>
   <button class="btn small shut js-only" type="button">Close</button>
   </div>
 </details></div>
@@ -315,7 +340,7 @@
     <h3>Tadarus Auto Editor</h3>
     <span class="line">Turns a recorded lecture and its slides into an edited video or short clips</span>
     <span class="meta">Complete · 2026</span>
-    <span class="pane" aria-hidden="true"><img src="/img/tadarus-auto-editor/window.webp" width="950" height="444" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img src="/img/tadarus-auto-editor/window.webp" width="600" height="281" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -328,10 +353,12 @@
       <h4>Built with</h4>
       <ul class="chips"><li dir="ltr">Node.js 22</li><li dir="ltr">FFmpeg</li><li dir="ltr">Whisper (large-v3, whisper.cpp)</li><li dir="ltr">llama.cpp</li><li dir="ltr">Poppler</li></ul>
       
-      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
     </div>
   </div>
+  <div class="gal-box">
   <div class="gal" tabindex="0" role="region" aria-label="Tadarus Auto Editor: Screens"><figure class="shot desktop" style="--r:1.6006"><a class="frame" href="/img/tadarus-auto-editor/01-files-l.webp"><img src="/img/tadarus-auto-editor/01-files-l.webp" width="1018" height="636" alt="Step one: adding the lecture video and its slides, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 8">Step one: adding the lecture video and its slides, in Arabic</figcaption></figure><figure class="shot desktop" style="--r:1.6006"><a class="frame" href="/img/tadarus-auto-editor/02-what-you-want-l.webp"><img src="/img/tadarus-auto-editor/02-what-you-want-l.webp" width="1018" height="636" alt="Step two: choosing a full lecture, short clips or one vertical clip, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 8">Step two: choosing a full lecture, short clips or one vertical clip, in Arabic</figcaption></figure><figure class="shot desktop" style="--r:1.6006"><a class="frame" href="/img/tadarus-auto-editor/03-look-l.webp"><img src="/img/tadarus-auto-editor/03-look-l.webp" width="1018" height="636" alt="Step three: placing the speaker and the slide on screen, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 8">Step three: placing the speaker and the slide on screen, in Arabic</figcaption></figure><figure class="shot desktop" style="--r:2.2472"><a class="frame" href="/img/tadarus-auto-editor/04-brand-l.webp"><img src="/img/tadarus-auto-editor/04-brand-l.webp" width="1018" height="453" alt="Step four: choosing the colours and the logo, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 8">Step four: choosing the colours and the logo, in Arabic</figcaption></figure><figure class="shot desktop" style="--r:1.6006"><a class="frame" href="/img/tadarus-auto-editor/05-editor-l.webp"><img src="/img/tadarus-auto-editor/05-editor-l.webp" width="1010" height="631" alt="The editing timeline, with each scene type in its own colour, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="5 / 8">The editing timeline, with each scene type in its own colour, in Arabic</figcaption></figure><figure class="shot desktop" style="--r:1.6006"><a class="frame" href="/img/tadarus-auto-editor/06-review-l.webp"><img src="/img/tadarus-auto-editor/06-review-l.webp" width="1010" height="631" alt="The review page: scene count and what needs checking before export, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="6 / 8">The review page: scene count and what needs checking before export, in Arabic</figcaption></figure><figure class="shot desktop" style="--r:1.5990"><a class="frame" href="/img/tadarus-auto-editor/07-reel-l.webp"><img src="/img/tadarus-auto-editor/07-reel-l.webp" width="953" height="596" alt="Setting the start, end and title of a vertical clip, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="7 / 8">Setting the start, end and title of a vertical clip, in Arabic</figcaption></figure><figure class="shot desktop" style="--r:1.5990"><a class="frame" href="/img/tadarus-auto-editor/08-short-clips-l.webp"><img src="/img/tadarus-auto-editor/08-short-clips-l.webp" width="953" height="596" alt="Choosing the number and length of short clips, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="8 / 8">Choosing the number and length of short clips, in Arabic</figcaption></figure></div>
+  <div class="gal-nav js-only"><button type="button" data-dir="-1" disabled aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  </div>
   <button class="btn small shut js-only" type="button">Close</button>
   </div>
 </details><details class="row" name="projects" id="mizan" style="--tint-d:#7FA6E0;--tint-l:#2B4C7E">
@@ -352,10 +379,12 @@
       <h4>Built with</h4>
       <ul class="chips"><li dir="ltr">Electron</li><li dir="ltr">JavaScript</li><li dir="ltr">Cloudflare Workers</li><li dir="ltr">Durable Objects</li><li>AES-GCM encryption</li><li>Installable web app</li><li>Arabic and English</li></ul>
       
-      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
     </div>
   </div>
+  <div class="gal-box">
   <div class="gal" tabindex="0" role="region" aria-label="Mizan: Screens"><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mizan/01-overview-l.webp"><img src="/img/mizan/01-overview-l.webp" width="1600" height="1000" alt="The dashboard: current balance, safe amount to spend each day and progress on monthly goals" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 8">The dashboard: current balance, safe amount to spend each day and progress on monthly goals</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mizan/02-entry-l.webp"><img src="/img/mizan/02-entry-l.webp" width="1600" height="1000" alt="Notes pasted from the phone, read into dated entries and sorted into budget lines" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 8">Notes pasted from the phone, read into dated entries and sorted into budget lines</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mizan/03-budgets-l.webp"><img src="/img/mizan/03-budgets-l.webp" width="1600" height="1000" alt="Monthly goals and spending limits for each budget line" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 8">Monthly goals and spending limits for each budget line</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mizan/04-savings-l.webp"><img src="/img/mizan/04-savings-l.webp" width="1600" height="1000" alt="Savings accounts and gold, with the emergency fund and today’s gold price" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 8">Savings accounts and gold, with the emergency fund and today’s gold price</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mizan/05-charts-l.webp"><img src="/img/mizan/05-charts-l.webp" width="1600" height="1000" alt="A money flow chart from salary to groups, budget lines and what was kept" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="5 / 8">A money flow chart from salary to groups, budget lines and what was kept</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/mizan/07-phone-month-l.webp"><img src="/img/mizan/07-phone-month-l.webp" width="739" height="1600" alt="The month on the phone: income, goals against actual spending and key insights" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="6 / 8">The month on the phone: income, goals against actual spending and key insights</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mizan/06-overview-ar-l.webp"><img src="/img/mizan/06-overview-ar-l.webp" width="1600" height="1000" alt="The dashboard in Arabic, laid out right to left" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="7 / 8">The dashboard in Arabic, laid out right to left</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/mizan/08-phone-overview-ar-l.webp"><img src="/img/mizan/08-phone-overview-ar-l.webp" width="739" height="1600" alt="The dashboard on the phone, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="8 / 8">The dashboard on the phone, in Arabic</figcaption></figure></div>
+  <div class="gal-nav js-only"><button type="button" data-dir="-1" disabled aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  </div>
   <button class="btn small shut js-only" type="button">Close</button>
   </div>
 </details><details class="row" name="projects" id="diwan" style="--tint-d:#E9BC4F;--tint-l:#BA8A0A">
@@ -363,7 +392,7 @@
     <h3>Diwan</h3>
     <span class="line">Shows what to do first, what to schedule and what can wait</span>
     <span class="meta">Complete · 2026</span>
-    <span class="pane" aria-hidden="true"><img src="/img/diwan/window.webp" width="753" height="352" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img src="/img/diwan/window.webp" width="356" height="167" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -376,10 +405,12 @@
       <h4>Built with</h4>
       <ul class="chips"><li dir="ltr">JavaScript</li><li>Plain HTML and CSS</li><li>Saved in the browser (localStorage)</li><li>No build step</li><li>Arabic and English</li></ul>
       <div class="acts"><a class="btn small" href="https://github.com/saifeldein0/Diwan" target="_blank" rel="noopener">Source</a></div>
-      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
     </div>
   </div>
+  <div class="gal-box">
   <div class="gal" tabindex="0" role="region" aria-label="Diwan: Screens"><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/diwan/02-matrix-night-en-l.webp"><img src="/img/diwan/02-matrix-night-en-l.webp" width="1440" height="900" alt="The task matrix in the night theme, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 4">The task matrix in the night theme, in English</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/diwan/03-today-night-en-l.webp"><img src="/img/diwan/03-today-night-en-l.webp" width="1440" height="900" alt="Today’s tasks: overdue, due and done, in the night theme, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 4">Today’s tasks: overdue, due and done, in the night theme, in English</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/diwan/04-completed-en-l.webp"><img src="/img/diwan/04-completed-en-l.webp" width="1440" height="900" alt="Completed tasks with counts by week, category and quadrant, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 4">Completed tasks with counts by week, category and quadrant, in English</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/diwan/01-matrix-ar-l.webp"><img src="/img/diwan/01-matrix-ar-l.webp" width="1440" height="900" alt="The task matrix in the day theme, in Arabic" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 4">The task matrix in the day theme, in Arabic</figcaption></figure></div>
+  <div class="gal-nav js-only"><button type="button" data-dir="-1" disabled aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  </div>
   <button class="btn small shut js-only" type="button">Close</button>
   </div>
 </details><details class="row" name="projects" id="grant-board" style="--tint-d:#5AC2AB;--tint-l:#0F6E5F">
@@ -387,7 +418,7 @@
     <h3>Grant board</h3>
     <span class="line">Puts the next scholarship deadline first and tracks every application</span>
     <span class="meta">Complete · 2026</span>
-    <span class="pane" aria-hidden="true"><img src="/img/grant-board/window.webp" width="990" height="463" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img src="/img/grant-board/window.webp" width="400" height="187" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -400,10 +431,12 @@
       <h4>Built with</h4>
       <ul class="chips"><li dir="ltr">JavaScript</li><li>Single HTML file</li><li>Saved in the browser (localStorage)</li></ul>
       <div class="acts"><a class="btn small" href="https://github.com/saifeldein0/Grants" target="_blank" rel="noopener">Source</a></div>
-      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
     </div>
   </div>
+  <div class="gal-box">
   <div class="gal" tabindex="0" role="region" aria-label="Grant board: Screens"><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/grant-board/01-board-light-l.webp"><img src="/img/grant-board/01-board-light-l.webp" width="1280" height="800" alt="The board in the light theme, with the next deadline at the top, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 4">The board in the light theme, with the next deadline at the top, in English</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/grant-board/02-board-dark-l.webp"><img src="/img/grant-board/02-board-dark-l.webp" width="1280" height="800" alt="The same board in the dark theme, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 4">The same board in the dark theme, in English</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/grant-board/03-board-l.webp"><img src="/img/grant-board/03-board-l.webp" width="1280" height="800" alt="The filters opened: type, region, funding, length and status, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 4">The filters opened: type, region, funding, length and status, in English</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/grant-board/04-discover-l.webp"><img src="/img/grant-board/04-discover-l.webp" width="1280" height="800" alt="The Discover panel with results for health data science, in English" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 4">The Discover panel with results for health data science, in English</figcaption></figure></div>
+  <div class="gal-nav js-only"><button type="button" data-dir="-1" disabled aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  </div>
   <button class="btn small shut js-only" type="button">Close</button>
   </div>
 </details><details class="row" name="projects" id="learning-plan-tracker" style="--tint-d:#A685FA;--tint-l:#7C3AED">
@@ -411,7 +444,7 @@
     <h3>Learning Plan Tracker</h3>
     <span class="line">Shows your current study step and when you should finish the whole plan</span>
     <span class="meta">Complete · 2026</span>
-    <span class="pane" aria-hidden="true"><img src="/img/learning-plan-tracker/window.webp" width="1064" height="498" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img src="/img/learning-plan-tracker/window.webp" width="780" height="365" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -424,14 +457,27 @@
       <h4>Built with</h4>
       <ul class="chips"><li dir="ltr">JavaScript</li><li>Single HTML file</li><li>Saved in the browser (localStorage)</li><li>Claude artifact database</li></ul>
       
-      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
     </div>
   </div>
+  <div class="gal-box">
   <div class="gal" tabindex="0" role="region" aria-label="Learning Plan Tracker: Screens"><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/learning-plan-tracker/01-current-step-l.webp"><img src="/img/learning-plan-tracker/01-current-step-l.webp" width="1600" height="1000" alt="Progress, hours left and projected finish above the current step and its checklist" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 4">Progress, hours left and projected finish above the current step and its checklist</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/learning-plan-tracker/02-outline-l.webp"><img src="/img/learning-plan-tracker/02-outline-l.webp" width="1600" height="1000" alt="The plan outline, with phases, dates, hours and the current step highlighted" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 4">The plan outline, with phases, dates, hours and the current step highlighted</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/learning-plan-tracker/03-phone-current-step-l.webp"><img src="/img/learning-plan-tracker/03-phone-current-step-l.webp" width="739" height="1600" alt="The progress summary and the current step on a phone" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 4">The progress summary and the current step on a phone</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/learning-plan-tracker/04-phone-outline-l.webp"><img src="/img/learning-plan-tracker/04-phone-outline-l.webp" width="739" height="1600" alt="The plan outline on a phone, open at the current step" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 4">The plan outline on a phone, open at the current step</figcaption></figure></div>
+  <div class="gal-nav js-only"><button type="button" data-dir="-1" disabled aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  </div>
   <button class="btn small shut js-only" type="button">Close</button>
   </div>
 </details></div>
     </div>
+  </div>
+</section>
+<section class="bugs" id="bugs" aria-labelledby="bugs-h">
+  <div class="page">
+    <h2 class="rise" id="bugs-h">Three things are wrong with this booking. Can you find them?</h2>
+    <div class="card rise" role="group" aria-labelledby="bugs-h" style="--d:70ms"><div class="part"><span>Lesson booking</span></div><div class="part"><span>Student: Omar</span></div><div class="part" data-why="February never has 31 days."><span>Monday, 31 February</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12.5l4 4 8-9"/></svg></div><div class="part" data-why="It ends before it starts."><span>16:00 to 15:30</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12.5l4 4 8-9"/></svg></div><div class="part"><span>2 lessons × 150 EGP</span></div><div class="part" data-why="Two lessons at 150 make 300."><span>Total: 350 EGP</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12.5l4 4 8-9"/></svg></div><div class="part"><span>Confirm booking</span></div></div>
+    <div class="verdict rise js-only" style="--d:140ms">
+      <div class="found"><span class="three" role="img" aria-label="0 of 3 found"><i></i><i></i><i></i></span><button type="button">Show me</button><a href="#say-hi" hidden>Tell me what you need</a></div>
+      <div class="reply" aria-live="polite" data-fine="That part is fine." data-done="All three. This is how I read everything I build."></div>
+    </div>
+    <ul class="whys no-js"><li>February never has 31 days.</li><li>It ends before it starts.</li><li>Two lessons at 150 make 300.</li></ul>
   </div>
 </section>
 <section class="hi" id="say-hi" aria-labelledby="hi-h">
@@ -447,13 +493,14 @@
         <div class="slot p-when" role="radiogroup" aria-label="When"><span aria-hidden="true">When?</span><label><input type="radio" name="when" value="soon" data-say="as soon as possible" checked><span>as soon as possible</span></label><label><input type="radio" name="when" value="this_quarter" data-say="by the end of this quarter"><span>the end of this quarter</span></label><label><input type="radio" name="when" value="no_rush" data-say="and there’s no rush"><span>whenever it’s ready</span></label></div>
       </div>
       <div class="out">
-        <p class="bubble js-only" aria-live="polite">Hi Saif, I need <span class="p-need">a website</span> in <span class="p-lang">English</span>, <span class="p-when">as soon as possible</span>. Can I tell you about the idea?</p>
+        <div class="bubble js-only" role="textbox" aria-multiline="true" aria-label="Your message">Hi Saif, I need <span class="p-need">a website</span> in <span class="p-lang">English</span>, <span class="p-when">as soon as possible</span>. Can I tell you about the idea?</div>
+        <div class="edit js-only" aria-live="polite"><span>Edit it, or write your own.</span><button type="button" hidden>Start again from the choices</button></div>
         <div class="acts"><a class="btn main magnet" id="by-whatsapp" href="https://wa.me/201013903878" target="_blank" rel="noopener">Send on WhatsApp</a><a class="btn" id="by-mail" href="mailto:saifeldein72@gmail.com" data-subject="A project I’d like to tell you about">Send by email</a></div>
       </div>
     </div>
     <div class="also rise" style="--d:200ms">
-      <div><a id="mail" dir="ltr" href="mailto:saifeldein72@gmail.com">saifeldein72@gmail.com</a><button class="js-only" id="copy" type="button" aria-live="polite" data-done="Copied"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 9h11v11H9zM15 9V4H4v11h5"/></svg><span>Copy email</span></button></div>
-      <div><a href="https://www.linkedin.com/in/saifeldein-ayman" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/saifeldein0" target="_blank" rel="noopener">GitHub</a></div>
+      <div><a class="btn soft" id="mail" href="mailto:saifeldein72@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 5.5h17v13h-17zM4 6.5l8 6.5 8-6.5"/></svg><span dir="ltr">saifeldein72@gmail.com</span></a><button class="js-only" id="copy" type="button" aria-live="polite" data-done="Copied"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 9h11v11H9zM15 9V4H4v11h5"/></svg><span>Copy email</span></button></div>
+      <div><a class="btn soft" href="https://www.linkedin.com/in/saifeldein-ayman" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 9.5v10M4.5 4.5v.01M10.5 19.5v-10M10.5 14a4.5 4.5 0 0 1 9 0v5.5"/></svg>LinkedIn</a><a class="btn soft" href="https://github.com/saifeldein0" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21v-3.2c0-.9.2-1.6.7-2.1C6.7 15.3 4.5 13.7 4.5 10c0-1.3.4-2.4 1.2-3.3-.3-1-.3-2.1.1-3.2 1.2.1 2.3.6 3.2 1.3a12 12 0 0 1 6 0c.9-.7 2-1.2 3.2-1.3.4 1.1.4 2.2.1 3.2.8.9 1.2 2 1.2 3.3 0 3.7-2.2 5.3-5.2 5.7.5.5.7 1.2.7 2.1V21M9 18.8c-2.5.7-3.7-.4-4.8-2"/></svg>GitHub</a></div>
     </div>
   </div>
 </section>
@@ -464,14 +511,10 @@
   <div class="bar"><button class="round" type="button" data-dir="-1" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><p aria-hidden="true"></p><button class="round" type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
 </dialog>
 <footer id="foot"><div class="page">
+  <p class="closing">That’s what I’ve built so far. <a href="#say-hi">The next one could be yours.</a></p>
+  <p class="sign"><span>Saif eldein</span> <span class="alt" lang="ar" dir="rtl">سيف الدين</span></p>
   <div class="ends">
-    <p class="closing">You’ve seen my work. I’d like to hear about yours.</p>
-    <nav aria-label="Sections"><a href="#me">Me</a><a href="#projects">Projects</a><a href="#say-hi">Say hi</a></nav>
-    <nav aria-label="Contact"><a href="https://wa.me/201013903878" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:saifeldein72@gmail.com">Email</a><a href="https://www.linkedin.com/in/saifeldein-ayman" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/saifeldein0" target="_blank" rel="noopener">GitHub</a></nav>
-  </div>
-  <p class="sign"><span>Saif Eldein</span> <span class="alt" lang="ar" dir="rtl">سيف الدين</span></p>
-  <div class="ends">
-    <p>Designed and built in Cairo.</p>
+    <p>Designed and built in my room.</p>
     <div class="tail"><a href="/ar/" lang="ar" hreflang="ar">العربية</a><a class="up" href="#top">Back to top <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></div>
   </div>
 </div></footer></body>

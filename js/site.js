@@ -1,4 +1,7 @@
 import { lineAt, linePath } from './fit.js';
+import { fly, land, prepare } from './letters.js';
+import { minutesInCairo, timesFor } from './zones.js';
+import { replyTo } from './nasty.js';
 
 const root = document.documentElement;
 root.classList.add('js');
@@ -72,6 +75,17 @@ const toButton = (el) => {
   return b;
 };
 
+// A new reply comes in while the old one leaves
+const answer = (box, text) => {
+  while (box.children.length > 1) box.firstChild.remove();
+  const old = box.firstChild, p = document.createElement('p');
+  p.textContent = text;
+  box.append(p);
+  if (calm) return old?.remove();
+  old?.animate({ opacity: 0 }, { duration: 180, easing: 'ease-out', fill: 'forwards' }).finished.then(() => old.remove(), () => {});
+  p.animate([{ opacity: 0, translate: '0 8px' }, {}], { duration: 260, delay: old ? 60 : 0, easing: 'cubic-bezier(.22,.8,.26,1)', fill: 'backwards' });
+};
+
 // The name changes script on hover, on tap, and by itself now and then
 const name = toButton($('#name'));
 let held = false, back;
@@ -90,7 +104,7 @@ flip.addEventListener('pointerenter', (e) => e.pointerType === 'mouse' && flip.c
 flip.addEventListener('pointerleave', (e) => e.pointerType === 'mouse' && flip.classList.remove('on'));
 flip.addEventListener('click', () => flip.classList.toggle('on'));
 
-// Cairo clock: the arc runs from midnight to midnight
+// Cairo clock: the arc runs from midnight to midnight. The sun can be dragged to another time, and goes back by itself
 const cairo = (locale, options) => new Intl.DateTimeFormat(locale, { timeZone: 'Africa/Cairo', ...options });
 const time = cairo('en-GB', { hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23' });
 const day = cairo(rtl ? 'ar-EG-u-nu-latn' : 'en-GB', { weekday: 'long', day: 'numeric', month: 'long' });
@@ -100,13 +114,97 @@ const tick = () => {
   $('#time').textContent = `${h}:${m}`;
   $('#sec').textContent = s;
   $('#date').textContent = day.format(now);
-  const a = (Math.PI * (h * 60 + +m)) / 1440;
-  const at = `${(214 - 200 * Math.cos(a)).toFixed(1)} ${(146 - 134 * Math.sin(a)).toFixed(1)}`;
+  if (chosen === null && !gliding && sun.minutes !== h * 60 + +m) { moveSun(h * 60 + +m); saySun(); }
+};
+const cairoTile = $('#cairo'), arc = $('.arc'), handle = $('.handle'), readings = $$('.readings p'), toNow = $('.invite button');
+const sun = {};
+let chosen = null, gliding = false, returning, grab;
+const moveSun = (minutes) => {
+  const a = (Math.PI * minutes) / 1440;
+  sun.minutes = minutes;
+  sun.x = 214 - 200 * Math.cos(a);
+  sun.y = 146 - 134 * Math.sin(a);
+  const at = `${sun.x.toFixed(1)} ${sun.y.toFixed(1)}`;
   $('#now').setAttribute('transform', `translate(${at})`);
   $('.gone').setAttribute('d', `M14 146A200 134 0 0 1 ${at}`);
+  handle.style.left = `${(sun.x / 4.28).toFixed(2)}cqi`;
+  handle.style.bottom = `${((184 - sun.y) / 4.28).toFixed(2)}cqi`;
+};
+const saySun = () => {
+  const { incairo, foryou, you, tomorrow, yesterday, same } = handle.dataset;
+  const { cairo: there, yours, days } = timesFor(new Date(), sun.minutes);
+  const alike = there === yours && !days, comma = rtl ? '، ' : ', ';
+  const otherDay = days && (days > 0 ? tomorrow : yesterday);
+  handle.setAttribute('aria-valuenow', sun.minutes);
+  handle.setAttribute('aria-valuetext', `${there} ${incairo}${comma}${alike ? same : `${yours} ${otherDay ? `${otherDay} ` : ''}${foryou}`}`);
+  if (chosen === null) return;
+  readings[0].hidden = alike;
+  $('b', readings[0]).textContent = there;
+  $('b', readings[1]).textContent = yours;
+  $('span', readings[1]).textContent = alike ? same : you + (otherDay ? comma + otherDay : '');
+};
+const backToNow = () => {
+  clearTimeout(returning);
+  if (chosen === null) return;
+  if (document.activeElement === toNow) handle.focus({ preventScroll: true });
+  chosen = null;
+  cairoTile.classList.remove('chosen');
+  const from = sun.minutes;
+  let start;
+  const step = (t) => {
+    if (chosen !== null) return gliding = false;
+    start ??= t;
+    const left = calm ? 0 : (1 - Math.min(1, (t - start) / 600)) ** 3, to = minutesInCairo(new Date());
+    gliding = left > 0;
+    moveSun(gliding ? to + (from - to) * left : to);
+    if (gliding) return requestAnimationFrame(step);
+    saySun();
+  };
+  gliding = true;
+  requestAnimationFrame(step);
+};
+// Six seconds after the sun is let go, and not while the keyboard is on it
+const returnLater = () => {
+  clearTimeout(returning);
+  if (chosen !== null && !grab && !handle.matches(':focus-visible')) returning = setTimeout(backToNow, 6000);
+};
+const choose = (minutes) => {
+  chosen = Math.min(1425, Math.max(0, Math.round(minutes / 15) * 15));
+  cairoTile.classList.add('chosen');
+  moveSun(chosen);
+  saySun();
+  returnLater();
 };
 tick();
 setInterval(tick, 1000);
+handle.addEventListener('pointerdown', (e) => {
+  if (e.button) return;
+  handle.setPointerCapture(e.pointerId);
+  const { left, top, width } = arc.getBoundingClientRect(), k = 428 / width;
+  grab = { x: sun.x - (e.clientX - left) * k, y: sun.y - (e.clientY - top) * k, from: [e.clientX, e.clientY] };
+  clearTimeout(returning);
+});
+handle.addEventListener('pointermove', (e) => {
+  if (!grab) return;
+  e.stopPropagation(); // the tile does not tilt while the sun is held
+  if (grab.from && Math.hypot(e.clientX - grab.from[0], e.clientY - grab.from[1]) < 4) return;
+  grab.from = null;
+  const { left, top, width } = arc.getBoundingClientRect(), k = 428 / width;
+  const x = 214 - (e.clientX - left) * k - grab.x, y = 146 - (e.clientY - top) * k - grab.y;
+  choose(y > 0 ? (Math.atan2(y / 134, x / 200) / Math.PI) * 1440 : x > 0 ? 0 : 1440);
+});
+handle.addEventListener('lostpointercapture', () => {
+  grab = null;
+  returnLater();
+});
+for (const type of ['focus', 'blur']) handle.addEventListener(type, returnLater);
+handle.addEventListener('keydown', (e) => {
+  const step = { ArrowRight: 30, ArrowUp: 30, ArrowLeft: -30, ArrowDown: -30, Home: -1440, End: 1440 }[e.key]; // the arc runs left to right in both languages
+  if (!step || e.ctrlKey || e.metaKey || e.altKey) return;
+  e.preventDefault();
+  choose(sun.minutes + step);
+});
+toNow.addEventListener('click', backToNow);
 
 // By day: a line that settles onto its points
 const fitBox = $('.fit'), fitLine = $('path', fitBox), dots = $$('circle', fitBox), sticks = $$('line', fitBox);
@@ -168,6 +266,51 @@ for (const b of fieldButtons) {
   b.addEventListener('click', () => keepField(kept === b.dataset.field ? '' : b.dataset.field));
 }
 
+// Try to break this field: what is typed is looked at and never used
+const field = $('#try'), fieldReply = $('.try .reply'), replies = JSON.parse(fieldReply.dataset.replies);
+let replied, thinking;
+const react = () => {
+  clearTimeout(thinking);
+  const key = replyTo(field.value, root.lang);
+  if (key !== replied) answer(fieldReply, replies[replied = key]);
+};
+field.addEventListener('input', () => { clearTimeout(thinking); thinking = setTimeout(react, 250); });
+field.addEventListener('keydown', (e) => {
+  if (e.key !== 'Enter' || e.isComposing) return;
+  e.preventDefault();
+  react();
+});
+
+// Spot the bugs: every part of the booking can be tapped, three of them are wrong
+const verdict = $('.verdict'), three = $('.three', verdict), verdictReply = $('.reply', verdict);
+const showBugs = $('button', verdict), afterBugs = $('a', verdict);
+const parts = $$('.part').map(toButton);
+const wrong = parts.filter((b) => b.dataset.why);
+const mark = (b) => {
+  b.setAttribute('aria-pressed', 'true');
+  const n = wrong.filter((w) => w.ariaPressed === 'true').length;
+  three.setAttribute('aria-label', three.ariaLabel.replace(/\d/, n));
+  $$('i', three).forEach((dot, i) => dot.classList.toggle('on', i < n));
+  if (n < 3) return false;
+  const focused = document.activeElement === showBugs;
+  showBugs.hidden = true;
+  afterBugs.hidden = false;
+  if (focused) afterBugs.focus({ preventScroll: true });
+  return true;
+};
+for (const b of parts) {
+  b.setAttribute('aria-pressed', 'false');
+  b.addEventListener('click', () => {
+    if (!b.dataset.why) { b.classList.add('ruled-out'); return answer(verdictReply, verdictReply.dataset.fine); }
+    const last = b.ariaPressed === 'false' && mark(b);
+    answer(verdictReply, last ? `${b.dataset.why} ${verdictReply.dataset.done}` : b.dataset.why);
+  });
+}
+showBugs.addEventListener('click', () => {
+  wrong.forEach(mark);
+  answer(verdictReply, verdictReply.dataset.done);
+});
+
 // Filter
 const show = (el) => el.classList.remove('wait');
 let filter = 'all';
@@ -220,25 +363,31 @@ const reveal = (r) => {
   requestAnimationFrame(() => r.scrollIntoView({ behavior: jump }));
   settle(r);
 };
+// On phones the gallery is as tall as the slide in view
+const middle = (el) => { const { left, width } = el.getBoundingClientRect(); return left + width / 2; };
+const fit = (gal) => {
+  const slides = $$('.shot', gal), centre = middle(gal), off = slides.map((s) => Math.abs(middle(s) - centre));
+  const tall = slides[off.indexOf(Math.min(...off))].offsetHeight;
+  if (tall) gal.style.setProperty('--tall', `${tall}px`);
+  gal.scrollTop = 0;
+};
 for (const r of rows) {
-  const gal = $('.gal', r);
+  const gal = $('.gal', r), slides = $$('.shot', gal);
   const [prev, next] = $$('.gal-nav button', r);
   const ends = () => {
     const at = Math.abs(gal.scrollLeft);
-    prev.ariaDisabled = at < 8;
-    next.ariaDisabled = at + gal.clientWidth > gal.scrollWidth - 8;
+    const spent = [at < 8, at + gal.clientWidth > gal.scrollWidth - 8];
+    [prev, next].forEach((b, i) => {
+      if (spent[i] && b === document.activeElement) gal.focus({ preventScroll: true });
+      b.disabled = spent[i];
+    });
   };
-  // On phones the gallery is as tall as the slide in view
-  const slides = $$('.shot', gal);
-  const middle = (el) => { const { left, width } = el.getBoundingClientRect(); return left + width / 2; };
-  const fit = () => {
-    const centre = middle(gal), off = slides.map((s) => Math.abs(middle(s) - centre));
-    const tall = slides[off.indexOf(Math.min(...off))].offsetHeight;
-    if (tall) gal.style.setProperty('--tall', `${tall}px`);
-    gal.scrollTop = 0;
+  // The arrows are centred on the pictures, without their captions
+  const centre = () => {
+    const tallest = slides.map((s) => s.firstElementChild).reduce((a, b) => (b.offsetHeight > a.offsetHeight ? b : a));
+    gal.parentElement.style.setProperty('--mid', `${tallest.offsetTop + tallest.offsetHeight / 2}px`);
   };
-  fit();
-  const swiped = () => { gal.classList.add('swiped'); fit(); };
+  const swiped = () => { gal.classList.add('swiped'); fit(gal); };
   let resting;
   gal.addEventListener('scroll', () => {
     ends();
@@ -247,11 +396,12 @@ for (const r of rows) {
     resting = setTimeout(swiped, 120);
   }, { passive: true });
   gal.addEventListener('scrollend', swiped);
-  const sized = new ResizeObserver(() => { ends(); fit(); });
+  // Not measured while the row is closed, which would lay it out: the observer first calls when it opens, before that frame is painted
+  const sized = new ResizeObserver(() => { ends(); centre(); fit(gal); });
   for (const el of [gal, ...slides]) sized.observe(el);
   for (const b of [prev, next]) {
     b.addEventListener('click', () => {
-      if (b.ariaDisabled !== 'true') gal.scrollBy({ left: b.dataset.dir * (rtl ? -1 : 1) * gal.clientWidth * 0.7, behavior: jump });
+      gal.scrollBy({ left: b.dataset.dir * (rtl ? -1 : 1) * gal.clientWidth * 0.7, behavior: jump });
     });
   }
   const summary = $('summary', r);
@@ -320,21 +470,82 @@ viewer.addEventListener('close', () => {
   last.focus({ preventScroll: true });
 });
 
-// The message writes itself from the choices
-const sentence = $('.sentence'), bubble = $('.bubble'), byWhatsapp = $('#by-whatsapp'), byMail = $('#by-mail');
+// The message writes itself from the choices, until the visitor changes its words
+const sentence = $('.sentence'), bubble = $('.bubble'), again = $('.edit button'), byWhatsapp = $('#by-whatsapp'), byMail = $('#by-mail');
 const whatsapp = byWhatsapp.href, mailto = byMail.href;
-const compose = (changed) => {
-  for (const input of $$('input:checked', sentence)) {
-    const part = $(`.p-${input.name}`, bubble);
-    part.textContent = input.dataset.say;
-    if (input === changed && !calm) part.animate([{ offset: 0, opacity: 0.3, backgroundSize: `0% ${getComputedStyle(part).backgroundSize.split(' ')[1]}` }], { duration: 700, easing: 'cubic-bezier(.22,.8,.26,1)' });
-  }
-  const text = encodeURIComponent(bubble.textContent);
-  byWhatsapp.href = `${whatsapp}?text=${text}`;
-  byMail.href = `${mailto}?subject=${encodeURIComponent(byMail.dataset.subject)}&body=${text}`;
+const template = [...bubble.childNodes].map((n) => n.cloneNode(true));
+const isPart = (n) => n.matches?.('[class^="p-"]');
+const around = () => [...bubble.childNodes].map((n) => (isPart(n) ? `{${n.className}}` : n.outerHTML ?? n.data)).join('');
+const untouched = around();
+const written = {}, LIMIT = 1000;
+const address = () => {
+  const text = [...bubble.innerText.trim()].slice(0, LIMIT).join(''); // longer only while an input method is composing
+  byWhatsapp.href = whatsapp + (text && `?text=${encodeURIComponent(text)}`);
+  byMail.href = `${mailto}?subject=${encodeURIComponent(byMail.dataset.subject)}${text && `&body=${encodeURIComponent(text.replaceAll('\n', '\r\n'))}`}`;
 };
-sentence.addEventListener('change', (e) => compose(e.target));
-compose();
+const write = (input) => {
+  const part = $(`.p-${input.name}`, bubble);
+  part.textContent = written[input.name] = input.dataset.say;
+  return part;
+};
+const rebuild = () => {
+  bubble.replaceChildren(...template.map((n) => n.cloneNode(true)));
+  $$('input:checked', sentence).forEach(write);
+  again.hidden = true;
+  bubble.classList.remove('typed');
+  address();
+};
+rebuild();
+let picked;
+sentence.addEventListener('change', (e) => {
+  picked = e.target;
+  const own = (input) => $(`.p-${input.name}`, bubble).textContent !== written[input.name];
+  if (around() !== untouched || own(picked)) return again.hidden = false;
+  for (const input of $$('input:checked', sentence)) if (!own(input)) write(input);
+  again.hidden = true;
+  const part = $(`.p-${picked.name}`, bubble);
+  if (!calm) part.animate([{ offset: 0, opacity: 0.3, backgroundSize: `0% ${getComputedStyle(part).backgroundSize.split(' ')[1]}` }], { duration: 700, easing: 'cubic-bezier(.22,.8,.26,1)' });
+  address();
+});
+again.addEventListener('click', () => { rebuild(); (picked ?? $('input:checked', sentence)).focus({ preventScroll: true }); });
+let commanding = false;
+const command = (name, value) => { commanding = true; document.execCommand(name, false, value); commanding = false; };
+// As maxlength does: what does not fit is taken off the end of what was just typed or pasted
+const keepToLimit = () => {
+  const over = [...bubble.innerText.trim()].length - LIMIT, caret = getSelection();
+  if (over <= 0) return;
+  caret.collapseToEnd();
+  for (let i = 0; i < over; i++) caret.modify('extend', 'backward', 'character');
+  command('delete');
+};
+bubble.addEventListener('input', (e) => {
+  if (!commanding && !e.isComposing) keepToLimit();
+  bubble.classList.add('typed');
+  address();
+});
+bubble.addEventListener('compositionend', keepToLimit);
+let plain = true;
+// Older browsers only have rich editing: keep it to plain text
+try { bubble.contentEditable = 'plaintext-only'; } catch { plain = false; bubble.contentEditable = 'true'; }
+bubble.addEventListener('beforeinput', (e) => {
+  if (/^insertFrom(Paste|Drop|Yank)/.test(e.inputType)) {
+    const all = [...(e.dataTransfer?.getData('text/plain') || e.data || '').replaceAll('\r\n', '\n')], at = getSelection(), [range] = e.getTargetRanges();
+    if (plain && all.length <= LIMIT - [...bubble.innerText].length) return;
+    // Cut before it goes in: taking a long paste back out letter by letter would freeze the page
+    e.preventDefault();
+    if (range) at.setBaseAndExtent(range.startContainer, range.startOffset, range.endContainer, range.endOffset);
+    const text = all.slice(0, Math.max(0, LIMIT - [...bubble.innerText.trim()].length + [...at.toString()].length)).join('');
+    if (plain) command('insertText', text);
+    else text.split('\n').forEach((line, i) => {
+      if (i) command('insertLineBreak');
+      if (line) command('insertText', line);
+    });
+    keepToLimit();
+  } else if (!plain && /^format|^insert(Paragraph|.*List|HorizontalRule|Link)/.test(e.inputType)) {
+    e.preventDefault();
+    if (e.inputType === 'insertParagraph') { command('insertLineBreak'); keepToLimit(); }
+  }
+});
 
 // Copy the address
 const copy = $('#copy'), copyText = $('span', copy);
@@ -378,28 +589,61 @@ if (mouse && !calm) {
 }
 
 // Changing the language keeps the place: the last block that starts above the top of the screen, how far into it the screen is,
-// the open row and the filter; at the end of the page it stays at the end. The other page has the same blocks at other heights; layout.mjs hides it until it is in place
+// the open row, the filter and the message; at the end of the page it stays at the end. The other page has the same blocks at other heights;
+// layout.mjs hides it until it is in place, and its letters float into place after the old ones lifted off
 const blocks = () => $$('section[id], .tile, .group, .row, footer, .row[open] :is(.story, .gal, .feats li, .side)')
   .filter((el) => el.getClientRects().length)
   .map((el) => {
     const owner = el.closest('[id]');
     return { el, key: el === owner ? el.id : `${owner.id} ${$$('.story, .gal, .feats li, .side', owner).indexOf(el)}` };
   });
-for (const a of $$('a[hreflang]')) a.addEventListener('click', (e) => {
-  if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+let leaving = false, waiting;
+const restore = () => {
+  clearTimeout(waiting);
+  leaving = held = false;
+  try { sessionStorage.removeItem('spot'); } catch {}
+  land();
+};
+addEventListener('pageshow', (e) => { if (e.persisted) restore(); });
+if (!calm) for (const a of $$('a[hreflang]')) a.addEventListener('pointerdown', prepare);
+for (const a of $$('a[hreflang]')) a.addEventListener('click', async (e) => {
+  if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || leaving) return;
   let best;
   for (const { el, key } of blocks()) {
     const { top, height } = el.getBoundingClientRect();
     if (top <= 1 && (!best || top >= best.top)) best = { key, top, part: Math.min(1, -top / height), past: Math.max(0, -top - height) };
   }
-  try { sessionStorage.setItem('spot', JSON.stringify({ ...best, end: scrollY + innerHeight > root.scrollHeight - 2, row: $('.row[open]')?.id, filter })); } catch {}
+  const say = $$('input:checked', sentence);
+  const rewritten = around() !== untouched || say.some((input) => $(`.p-${input.name}`, bubble).textContent !== written[input.name]);
+  try { sessionStorage.setItem('spot', JSON.stringify({ ...best, end: scrollY + innerHeight > root.scrollHeight - 2, row: $('.row[open]')?.id, filter, say: say.map((input) => input.value), words: rewritten ? bubble.innerText.trim() : null })); } catch {}
+  if (calm) return waiting = setTimeout(restore, 4000);
+  e.preventDefault();
+  leaving = held = true;
+  clearTimeout(back);
+  const after = (ms) => new Promise((r) => setTimeout(r, ms));
+  const loaded = fetch(a.href).catch(() => {});
+  fly(true).catch(() => {});
+  await Promise.all([after(420), Promise.race([loaded, after(600)])]); // the last letters still fade while the other page comes
+  location.assign(a.href);
+  waiting = setTimeout(restore, 4000); // still here: the other page did not come
 });
 // data-spot hides the page and goes after 2 s; data-place stays for a script that comes later, unless the reader has scrolled by then
-if (root.dataset.place && (root.dataset.spot || scrollY < 2)) {
-  const spot = JSON.parse(root.dataset.place);
+const spot = root.dataset.place && JSON.parse(root.dataset.place);
+if (spot?.say) {
+  for (const input of $$('input', sentence)) input.checked = spot.say.includes(input.value);
+  rebuild();
+  if (spot.words !== null) {
+    bubble.textContent = spot.words;
+    bubble.classList.add('typed');
+    again.hidden = false;
+    address();
+  }
+}
+if (spot && !root.dataset.spot && scrollY >= 2) delete root.dataset.place;
+else if (spot) {
   const row = rowFor(`#${spot.row}`);
   if (spot.filter !== 'all') applyFilter(spot.filter);
-  if (row) { row.classList.add('still'); row.open = true; }
+  if (row) { row.classList.add('still'); row.open = true; fit($('.gal', row)); }
   const place = () => {
     if (spot.end) return scrollTo({ top: root.scrollHeight, behavior: 'instant' });
     const el = blocks().find((b) => b.key === spot.key)?.el;
@@ -411,9 +655,14 @@ if (root.dataset.place && (root.dataset.spot || scrollY < 2)) {
   const placed = scrollY;
   const fonts = document.fonts.ready.then(() => { if (Math.abs(scrollY - placed) < 2) place(); });
   Promise.race([fonts, new Promise((r) => setTimeout(r, 600))]).then(() => {
+    const unseen = root.dataset.spot;
     delete root.dataset.spot;
-    delete root.dataset.place;
     row?.classList.remove('still');
+    const settled = () => { land(); delete root.dataset.place; };
+    if (calm || !unseen || document.hidden) return settled();
+    for (const a of document.getAnimations()) if (a.animationName === 'rise' || a.transitionProperty) a.finish();
+    for (const type of ['wheel', 'touchmove', 'keydown']) addEventListener(type, land, { once: true, passive: true });
+    fly(false).catch(() => {}).then(settled);
   });
 }
 

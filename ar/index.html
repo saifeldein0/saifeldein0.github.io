@@ -13,7 +13,13 @@
     document.querySelector('[name=theme-color]').content = '#ffffff';
   } catch (e) {}
 })(document.documentElement);</script>
+<style>@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }</style>
 <script>(function (root) {
+  addEventListener('pagereveal', function (e) {
+    if (!e.viewTransition) return;
+    if (root.dataset.place) e.viewTransition.types.add('lang');
+    else e.viewTransition.skipTransition();
+  });
   try {
     var spot = sessionStorage.getItem('spot');
     if (!spot) return;
@@ -43,6 +49,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&amp;family=Fraunces:opsz,wght,SOFT@9..144,700,100&amp;text=Saif%20eldn%D8%B3%D9%8A%D9%81%D8%A7%D9%84%D8%AF%D9%86&amp;display=swap">
 <link rel="stylesheet" href="/css/site.css">
 <script type="module" src="/js/site.js"></script>
 </head>
@@ -67,7 +74,7 @@
   <div class="glow" aria-hidden="true"><div class="orb b"><i></i></div><div class="orb p"><i></i></div></div>
   <div class="page">
     <p class="hello rise">أهلًا، أنا</p>
-    <h1 class="name rise" style="--d:60ms"><span class="both" id="name"><span>سيف الدين</span> <span class="alt" lang="en" dir="auto">Saif Eldein</span></span></h1>
+    <h1 class="name rise" style="--d:60ms"><span class="both" id="name"><span>سيف الدين</span> <span class="alt" lang="en" dir="auto">Saif eldein</span></span></h1>
     <p class="intro rise" style="--d:130ms">أحب أن أستعمل الذكاء الاصطناعي والتقنية لأُبرز هوية كل إنسان أو نشاط تجاري أو مشروع، ولأُحدث تغييرًا ينفع الناس حقًا في حياتهم اليومية.</p>
     <div class="acts rise" style="--d:200ms">
       <a class="btn main magnet" href="#projects">شاهد ما بنيته</a>
@@ -89,7 +96,10 @@
         <div class="dial">
         <svg class="arc" viewBox="0 0 428 184" aria-hidden="true"><defs><linearGradient id="ag" gradientUnits="userSpaceOnUse" x1="10" x2="418"><stop offset=".1" style="stop-color:var(--blue)"/><stop offset=".9" style="stop-color:var(--pink)"/></linearGradient><radialGradient id="hg"><stop offset="0" style="stop-color:var(--pink);stop-opacity:.75"/><stop offset=".5" style="stop-color:var(--blue);stop-opacity:.28"/><stop offset="1" style="stop-color:var(--blue);stop-opacity:0"/></radialGradient></defs><path class="track" d="M14 146A200 134 0 0 1 414 146"/><g class="ticks"><circle cx="14" cy="146" r="2"/><circle cx="72.6" cy="51.2" r="2"/><circle cx="214" cy="12" r="2"/><circle cx="355.4" cy="51.2" r="2"/><circle cx="414" cy="146" r="2"/></g><path class="gone"/><g class="js-only" id="now"><circle class="halo" r="34"/><circle r="11"/></g><text x="14" y="180">00</text><text x="93" y="76">06</text><text x="214" y="42">12</text><text x="335" y="76">18</text><text x="414" y="180">24</text></svg>
         <div class="clock js-only" lang="en"><span id="time"></span><small id="sec" aria-hidden="true"></small></div>
+        <div class="readings js-only"><p><span>القاهرة</span><b></b></p><p><span>عندك</span><b></b></p></div>
+        <span class="handle js-only" role="slider" tabindex="0" aria-label="الوقت في القاهرة" aria-valuemin="0" aria-valuemax="1439" aria-valuenow="0" data-incairo="في القاهرة" data-foryou="عندك" data-you="عندك" data-tomorrow="غدًا" data-yesterday="أمس" data-same="التوقيت نفسه عندك"></span>
         </div>
+        <div class="invite js-only"><p>اسحب الشمس لتجد وقتًا نتحدث فيه.</p><button type="button">العودة إلى الآن</button></div>
       </article>
       <article class="tile rise t-day" id="day" style="--d:70ms">
         <div class="words">
@@ -125,7 +135,8 @@
     </div>
     <section class="edge" id="edge" aria-labelledby="edge-h">
       <h2 class="rise" id="edge-h">ما أضيفه إلى مشروعك</h2>
-      <ul><li class="rise" style="--d:0ms"><h3>عين المختبِر</h3><p>أحمل شهادة ISTQB لاختبار البرمجيات (المستوى التأسيسي)، فأبحث عمّا قد يتعطّل قبل أن يكتشفه عملاؤك.</p></li><li class="rise" style="--d:70ms"><h3>ذكاء اصطناعي أراجعه بنفسي</h3><p>الذكاء الاصطناعي عملي بدوام كامل. أنجز به بسرعة، ولديّ من الخبرة التقنية ما يكفي لألتقط أخطاءه وأصحّحها.</p></li><li class="rise" style="--d:0ms"><h3>أكثر من مجال</h3><p>بنيت للرعاية الصحية وتقنيات التعليم والأعمال الصغيرة، فكثيرًا ما أعرف المشكلات اليومية التي يصفها لي صاحب العمل.</p></li><li class="rise" style="--d:70ms"><h3>أستمع أولًا</h3><p>آخذ وقتي في فهم تفاصيل ما يزعجك، حتى الصغيرة منها، قبل أن أبني أي شيء.</p></li></ul>
+      <ul><li class="rise" style="--d:0ms"><h3>عين المختبِر</h3><p>أحمل شهادة ISTQB لاختبار البرمجيات (المستوى التأسيسي)، فأبحث عمّا قد يتعطّل قبل أن يكتشفه عملاؤك.</p>
+        <div class="try js-only"><label for="try">هيا، حاول أن تُعطّل هذا الحقل.</label><input id="try" type="text" dir="auto" maxlength="2000" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" placeholder="اكتب أي شيء"><div class="reply" aria-live="polite" data-replies="{&quot;empty&quot;:&quot;فارغ. هذا أول ما أختبره.&quot;,&quot;spaces&quot;:&quot;مسافات فقط. وهذا ثاني ما أختبره.&quot;,&quot;markup&quot;:&quot;هذه وسوم برمجية، وتبقى هنا نصًا عاديًا.&quot;,&quot;database&quot;:&quot;لا قاعدة بيانات خلف هذا الحقل. لكنها محاولة ذكية.&quot;,&quot;long&quot;:&quot;هذا نص طويل. وما زال الحقل صامدًا.&quot;,&quot;emoji&quot;:&quot;الرموز التعبيرية مرحّب بها.&quot;,&quot;script&quot;:&quot;والإنجليزية تعمل أيضًا، من اليسار إلى اليمين.&quot;,&quot;number&quot;:&quot;رقم لم أتوقعه. سجّلته وتعاملت معه.&quot;,&quot;polite&quot;:&quot;مهذّب أكثر من اللازم. جرّب شيئًا أدهى.&quot;}"></div></div></li><li class="rise" style="--d:70ms"><h3>ذكاء اصطناعي أراجعه بنفسي</h3><p>الذكاء الاصطناعي عملي بدوام كامل. أنجز به بسرعة، ولديّ من الخبرة التقنية ما يكفي لألتقط أخطاءه وأصحّحها.</p></li><li class="rise" style="--d:0ms"><h3>أكثر من مجال</h3><p>بنيت للرعاية الصحية وتقنيات التعليم والأعمال الصغيرة، فكثيرًا ما أعرف المشكلات اليومية التي يصفها لي صاحب العمل.</p></li><li class="rise" style="--d:70ms"><h3>أستمع أولًا</h3><p>آخذ وقتي في فهم تفاصيل ما يزعجك، حتى الصغيرة منها، قبل أن أبني أي شيء.</p></li></ul>
     </section>
   </div>
 </section>
@@ -141,7 +152,7 @@
     <h3>مشواري نور</h3>
     <span class="line">ترافق الزوجين في رحلة أطفال الأنابيب مرحلةً مرحلة، وتجمع بيانات بحث تمريضي</span>
     <span class="meta">يعمل الآن · 2026</span>
-    <span class="pane" aria-hidden="true"><img src="/img/mashwary-nour/window.webp" width="862" height="403" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img src="/img/mashwary-nour/window.webp" width="631" height="295" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -154,10 +165,12 @@
       <h4>بُني باستعمال</h4>
       <ul class="chips"><li dir="ltr">Next.js 16</li><li dir="ltr">React 19</li><li dir="ltr">TypeScript</li><li dir="ltr">PostgreSQL (Neon)</li><li>CSS من دون إطار عمل</li><li dir="ltr">Vitest</li><li dir="ltr">Playwright</li></ul>
       <div class="acts"><a class="btn small" href="https://mashwary-nour.vercel.app" target="_blank" rel="noopener">الموقع</a></div>
-      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
     </div>
   </div>
+  <div class="gal-box">
   <div class="gal" tabindex="0" role="region" aria-label="مشواري نور: الشاشات"><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mashwary-nour/01-home-l.webp"><img src="/img/mashwary-nour/01-home-l.webp" width="1440" height="900" alt="الصفحة الرئيسية للزوجين: مراحل الرحلة السبع واستبيانات كل منهما، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 7">الصفحة الرئيسية للزوجين: مراحل الرحلة السبع واستبيانات كل منهما، بالعربية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mashwary-nour/02-medicines-l.webp"><img src="/img/mashwary-nour/02-medicines-l.webp" width="1440" height="900" alt="صفحة إرشادية تعرض الأدوية المستخدمة في كل مرحلة، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 7">صفحة إرشادية تعرض الأدوية المستخدمة في كل مرحلة، بالعربية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mashwary-nour/03-questionnaire-l.webp"><img src="/img/mashwary-nour/03-questionnaire-l.webp" width="1440" height="900" alt="استبيان الالتزام بالعلاج بخمسة خيارات لكل عبارة، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 7">استبيان الالتزام بالعلاج بخمسة خيارات لكل عبارة، بالعربية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mashwary-nour/04-admin-export-l.webp"><img src="/img/mashwary-nour/04-admin-export-l.webp" width="1440" height="900" alt="صفحة تنزيل البيانات للباحثة، بملف CSV لكل أداة من أدوات الدراسة، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 7">صفحة تنزيل البيانات للباحثة، بملف CSV لكل أداة من أدوات الدراسة، بالعربية</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/mashwary-nour/05-admin-phone-l.webp"><img src="/img/mashwary-nour/05-admin-phone-l.webp" width="739" height="1600" alt="متابعة الدراسة في لوحة الباحثة على الهاتف، ببيانات زوجين تجريبية، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="5 / 7">متابعة الدراسة في لوحة الباحثة على الهاتف، ببيانات زوجين تجريبية، بالعربية</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/mashwary-nour/06-landing-phone-l.webp"><img src="/img/mashwary-nour/06-landing-phone-l.webp" width="739" height="1600" alt="صفحة الترحيب على الهاتف، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="6 / 7">صفحة الترحيب على الهاتف، بالعربية</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/mashwary-nour/07-questionnaires-phone-l.webp"><img src="/img/mashwary-nour/07-questionnaires-phone-l.webp" width="739" height="1600" alt="قائمة استبيانات الزوجة على الهاتف، قبل العلاج وبعده، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="7 / 7">قائمة استبيانات الزوجة على الهاتف، قبل العلاج وبعده، بالعربية</figcaption></figure></div>
+  <div class="gal-nav js-only"><button type="button" data-dir="-1" disabled aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  </div>
   <button class="btn small shut js-only" type="button">إغلاق</button>
   </div>
 </details><details class="row" name="projects" id="ihea" style="--tint-d:#F0575D;--tint-l:#D42027">
@@ -178,10 +191,12 @@
       <h4>بُني باستعمال</h4>
       <ul class="chips"><li dir="ltr">WordPress</li><li dir="ltr">Kadence</li><li dir="ltr">Polylang</li><li dir="ltr">WPForms</li><li>أربع لغات (الإنجليزية والإيطالية والفرنسية والعربية)</li></ul>
       <div class="acts"><a class="btn small" href="https://ihea.it" target="_blank" rel="noopener">الموقع</a><a class="btn small" href="https://github.com/saifeldein0/ihea-website" target="_blank" rel="noopener">الكود المصدري</a></div>
-      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
     </div>
   </div>
+  <div class="gal-box">
   <div class="gal" tabindex="0" role="region" aria-label="IHEA: الشاشات"><figure class="shot desktop" style="--r:2.2346"><a class="frame" href="/img/ihea/01-languages-l.webp"><img src="/img/ihea/01-languages-l.webp" width="1600" height="716" alt="صفحة الدخول، يختار منها الزائر الإيطالية أو الفرنسية أو الإنجليزية أو العربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 5">صفحة الدخول، يختار منها الزائر الإيطالية أو الفرنسية أو الإنجليزية أو العربية</figcaption></figure><figure class="shot desktop" style="--r:1.8059"><a class="frame" href="/img/ihea/02-home-l.webp"><img src="/img/ihea/02-home-l.webp" width="1600" height="886" alt="الصفحة الرئيسية فوق خريطة أفريقيا، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 5">الصفحة الرئيسية فوق خريطة أفريقيا، بالإنجليزية</figcaption></figure><figure class="shot desktop" style="--r:1.7877"><a class="frame" href="/img/ihea/03-partners-l.webp"><img src="/img/ihea/03-partners-l.webp" width="1600" height="895" alt="شعارات الشركاء الإيطاليين المصنّعين ودعوة إلى التواصل، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 5">شعارات الشركاء الإيطاليين المصنّعين ودعوة إلى التواصل، بالإنجليزية</figcaption></figure><figure class="shot desktop" style="--r:1.7957"><a class="frame" href="/img/ihea/04-expertise-l.webp"><img src="/img/ihea/04-expertise-l.webp" width="1600" height="891" alt="قسم عن التركيب والدعم المحلي بجانب صورة لجناح في مستشفى، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 5">قسم عن التركيب والدعم المحلي بجانب صورة لجناح في مستشفى، بالإنجليزية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/ihea/06-structural-equipment-l.webp"><img src="/img/ihea/06-structural-equipment-l.webp" width="1600" height="1000" alt="صفحة الخدمات: أبواب المستشفيات وأسقفها وإضاءتها، مع شعارات الشركاء، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="5 / 5">صفحة الخدمات: أبواب المستشفيات وأسقفها وإضاءتها، مع شعارات الشركاء، بالإنجليزية</figcaption></figure></div>
+  <div class="gal-nav js-only"><button type="button" data-dir="-1" disabled aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  </div>
   <button class="btn small shut js-only" type="button">إغلاق</button>
   </div>
 </details><details class="row" name="projects" id="tadarus-academy" style="--tint-d:#C8AA6E;--tint-l:#A8803F">
@@ -189,7 +204,7 @@
     <h3>تدارس للعلوم الشرعية</h3>
     <span class="line">يبيّن لطالب العلم الشرعي مراحل الطريق، ومن أين يبدأ</span>
     <span class="meta">مكتمل · 2026</span>
-    <span class="pane" aria-hidden="true"><img src="/img/tadarus-academy/window.webp" width="948" height="443" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img src="/img/tadarus-academy/window.webp" width="653" height="305" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -202,10 +217,12 @@
       <h4>بُني باستعمال</h4>
       <ul class="chips"><li dir="ltr">WordPress</li><li dir="ltr">Masteriyo</li><li dir="ltr">User Registration</li><li dir="ltr">LiteSpeed Cache</li><li>PHP وJavaScript مكتوبة خصيصًا</li></ul>
       
-      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
     </div>
   </div>
+  <div class="gal-box">
   <div class="gal" tabindex="0" role="region" aria-label="تدارس للعلوم الشرعية: الشاشات"><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/tadarus-academy/01-home-l.webp"><img src="/img/tadarus-academy/01-home-l.webp" width="1600" height="1000" alt="الصفحة الرئيسية: اسم المعهد بالخط العربي فوق مكتبة قديمة، وتحته زر التسجيل" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 8">الصفحة الرئيسية: اسم المعهد بالخط العربي فوق مكتبة قديمة، وتحته زر التسجيل</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/tadarus-academy/02-tracks-l.webp"><img src="/img/tadarus-academy/02-tracks-l.webp" width="1600" height="1000" alt="صفحة المسارات الدراسية، وفيها بطاقة مرقّمة لكل مرحلة من المراحل الثلاث" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 8">صفحة المسارات الدراسية، وفيها بطاقة مرقّمة لكل مرحلة من المراحل الثلاث</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/tadarus-academy/03-courses-l.webp"><img src="/img/tadarus-academy/03-courses-l.webp" width="1600" height="1000" alt="صفحة المقررات: خانة بحث ومقرران مجانيان واختبار لتحديد مستوى اللغة العربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 8">صفحة المقررات: خانة بحث ومقرران مجانيان واختبار لتحديد مستوى اللغة العربية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/tadarus-academy/04-about-l.webp"><img src="/img/tadarus-academy/04-about-l.webp" width="1600" height="1000" alt="صفحة «عن المعهد»، وفيها رسالة المنصة في خمس بطاقات مرقّمة" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 8">صفحة «عن المعهد»، وفيها رسالة المنصة في خمس بطاقات مرقّمة</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/tadarus-academy/05-apply-l.webp"><img src="/img/tadarus-academy/05-apply-l.webp" width="1600" height="1000" alt="نموذج التقديم في أولى خطواته الثلاث: بيانات الحساب" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="5 / 8">نموذج التقديم في أولى خطواته الثلاث: بيانات الحساب</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/tadarus-academy/06-home-phone-l.webp"><img src="/img/tadarus-academy/06-home-phone-l.webp" width="739" height="1600" alt="الصفحة الرئيسية على الهاتف" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="6 / 8">الصفحة الرئيسية على الهاتف</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/tadarus-academy/07-tracks-phone-l.webp"><img src="/img/tadarus-academy/07-tracks-phone-l.webp" width="739" height="1600" alt="المرحلة الثانية على الهاتف، بعدد ساعاتها ومحاضراتها" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="7 / 8">المرحلة الثانية على الهاتف، بعدد ساعاتها ومحاضراتها</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/tadarus-academy/08-courses-phone-l.webp"><img src="/img/tadarus-academy/08-courses-phone-l.webp" width="739" height="1600" alt="صفحة المقررات على الهاتف، ويظهر فيها مقرر مجاني" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="8 / 8">صفحة المقررات على الهاتف، ويظهر فيها مقرر مجاني</figcaption></figure></div>
+  <div class="gal-nav js-only"><button type="button" data-dir="-1" disabled aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  </div>
   <button class="btn small shut js-only" type="button">إغلاق</button>
   </div>
 </details><details class="row" name="projects" id="quran-academy" style="--tint-d:#4FB894;--tint-l:#176B52">
@@ -213,7 +230,7 @@
     <h3>أكاديمية تعلّم القرآن والعربية</h3>
     <span class="line">تحجز الأسر حصص القرآن والعربية وتتابع تقدّم كل طفل</span>
     <span class="meta">قيد البناء · 2026</span>
-    <span class="pane" aria-hidden="true"><img src="/img/quran-academy/window-ar.webp" width="950" height="444" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img src="/img/quran-academy/window-ar.webp" width="877" height="410" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -226,10 +243,12 @@
       <h4>بُني باستعمال</h4>
       <ul class="chips"><li dir="ltr">Laravel 13</li><li dir="ltr">Livewire 4</li><li dir="ltr">Filament 5</li><li dir="ltr">Tailwind CSS 4</li><li dir="ltr">Pest 4</li><li>ثلاث لغات (العربية والإنجليزية والفرنسية)</li></ul>
       
-      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
     </div>
   </div>
+  <div class="gal-box">
   <div class="gal" tabindex="0" role="region" aria-label="أكاديمية تعلّم القرآن والعربية: الشاشات"><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/quran-academy/02-courses-ar-l.webp"><img src="/img/quran-academy/02-courses-ar-l.webp" width="1440" height="900" alt="الدورات المكثفة بمواعيدها وأسعارها، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 8">الدورات المكثفة بمواعيدها وأسعارها، بالعربية</figcaption></figure><figure class="shot phone" style="--r:0.5019"><a class="frame" href="/img/quran-academy/03-booking-ar-phone-l.webp"><img src="/img/quran-academy/03-booking-ar-phone-l.webp" width="803" height="1600" alt="اختيار الأسرة موعد الحصة على الهاتف، بتوقيت القاهرة وبتوقيتها، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 8">اختيار الأسرة موعد الحصة على الهاتف، بتوقيت القاهرة وبتوقيتها، بالعربية</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/quran-academy/04-attendance-ar-phone-l.webp"><img src="/img/quran-academy/04-attendance-ar-phone-l.webp" width="739" height="1600" alt="حصص الأسرة وحضورها خلال الأسبوع على الهاتف، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 8">حصص الأسرة وحضورها خلال الأسبوع على الهاتف، بالعربية</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/quran-academy/05-exam-ar-phone-l.webp"><img src="/img/quran-academy/05-exam-ar-phone-l.webp" width="739" height="1600" alt="سؤال اختبار من متعدد على الهاتف، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 8">سؤال اختبار من متعدد على الهاتف، بالعربية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/quran-academy/07-teacher-home-ar-l.webp"><img src="/img/quran-academy/07-teacher-home-ar-l.webp" width="1440" height="900" alt="الصفحة الرئيسية للمعلّمة، وفيها دعوة إلى تحديد الأوقات المتاحة، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="5 / 8">الصفحة الرئيسية للمعلّمة، وفيها دعوة إلى تحديد الأوقات المتاحة، بالعربية</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/quran-academy/06-report-fr-phone-l.webp"><img src="/img/quran-academy/06-report-fr-phone-l.webp" width="739" height="1600" alt="تقرير المعلّم عن حصة أحد الأطفال على الهاتف، بالفرنسية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="6 / 8">تقرير المعلّم عن حصة أحد الأطفال على الهاتف، بالفرنسية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/quran-academy/01-public-site-en-l.webp"><img src="/img/quran-academy/01-public-site-en-l.webp" width="1440" height="900" alt="الصفحة الرئيسية للموقع العام، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="7 / 8">الصفحة الرئيسية للموقع العام، بالإنجليزية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/quran-academy/08-registrations-en-l.webp"><img src="/img/quran-academy/08-registrations-en-l.webp" width="1440" height="900" alt="تقرير التسجيلات بحسب البرنامج في لوحة الإدارة، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="8 / 8">تقرير التسجيلات بحسب البرنامج في لوحة الإدارة، بالإنجليزية</figcaption></figure></div>
+  <div class="gal-nav js-only"><button type="button" data-dir="-1" disabled aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  </div>
   <button class="btn small shut js-only" type="button">إغلاق</button>
   </div>
 </details><details class="row" name="projects" id="cafe-pos" style="--tint-d:#D48A56;--tint-l:#904A1D">
@@ -237,7 +256,7 @@
     <h3>Cafe-POS</h3>
     <span class="line">يبيّن لصاحب المقهى تكلفة كل مشروب وربحه، حتى مع انقطاع الإنترنت</span>
     <span class="meta">مكتمل · 2026</span>
-    <span class="pane" aria-hidden="true"><img src="/img/cafe-pos/window.webp" width="1026" height="480" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img src="/img/cafe-pos/window.webp" width="859" height="402" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -250,10 +269,12 @@
       <h4>بُني باستعمال</h4>
       <ul class="chips"><li dir="ltr">Laravel 13</li><li dir="ltr">Filament 5</li><li dir="ltr">Livewire 4</li><li dir="ltr">Tailwind CSS 4</li><li dir="ltr">SQLite</li><li dir="ltr">Pest 4</li><li>لغتان (الفرنسية والإنجليزية)</li></ul>
       <div class="acts"><a class="btn small" href="https://github.com/saifeldein0/Cafe-POS" target="_blank" rel="noopener">الكود المصدري</a></div>
-      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
     </div>
   </div>
+  <div class="gal-box">
   <div class="gal" tabindex="0" role="region" aria-label="Cafe-POS: الشاشات"><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/cafe-pos/01-till-fr-l.webp"><img src="/img/cafe-pos/01-till-fr-l.webp" width="1600" height="1000" alt="نقطة البيع وفيها طلب جارٍ، بالفرنسية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 8">نقطة البيع وفيها طلب جارٍ، بالفرنسية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/cafe-pos/03-shift-receipt-l.webp"><img src="/img/cafe-pos/03-shift-receipt-l.webp" width="1600" height="1000" alt="إيصال نهاية الوردية بالأصناف المبيعة والإجمالي، بالفرنسية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 8">إيصال نهاية الوردية بالأصناف المبيعة والإجمالي، بالفرنسية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/cafe-pos/04-shift-l.webp"><img src="/img/cafe-pos/04-shift-l.webp" width="1600" height="1000" alt="وردية سابقة مفتوحة من سجل الورديات، بالفرنسية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 8">وردية سابقة مفتوحة من سجل الورديات، بالفرنسية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/cafe-pos/05-dashboard-l.webp"><img src="/img/cafe-pos/05-dashboard-l.webp" width="1600" height="1000" alt="لوحة المالك: المبيعات والربح التقديري وآخر الورديات، بالفرنسية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 8">لوحة المالك: المبيعات والربح التقديري وآخر الورديات، بالفرنسية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/cafe-pos/06-monthly-report-l.webp"><img src="/img/cafe-pos/06-monthly-report-l.webp" width="1600" height="1000" alt="تقرير الأرباح الشهري بمبيعات كل منتج وتكلفته وهامشه، بالفرنسية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="5 / 8">تقرير الأرباح الشهري بمبيعات كل منتج وتكلفته وهامشه، بالفرنسية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/cafe-pos/07-recipe-l.webp"><img src="/img/cafe-pos/07-recipe-l.webp" width="1600" height="1000" alt="وصفة منتج بكمية كل مكوّن وتكلفته، بالفرنسية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="6 / 8">وصفة منتج بكمية كل مكوّن وتكلفته، بالفرنسية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/cafe-pos/02-till-en-l.webp"><img src="/img/cafe-pos/02-till-en-l.webp" width="1600" height="1000" alt="نقطة البيع وفيها طلب جارٍ، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="7 / 8">نقطة البيع وفيها طلب جارٍ، بالإنجليزية</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/cafe-pos/08-dashboard-phone-en-l.webp"><img src="/img/cafe-pos/08-dashboard-phone-en-l.webp" width="739" height="1600" alt="لوحة المالك على الهاتف، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="8 / 8">لوحة المالك على الهاتف، بالإنجليزية</figcaption></figure></div>
+  <div class="gal-nav js-only"><button type="button" data-dir="-1" disabled aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  </div>
   <button class="btn small shut js-only" type="button">إغلاق</button>
   </div>
 </details></div>
@@ -264,7 +285,7 @@
     <h3>متابعة</h3>
     <span class="line">يساعد الحوامل، ولا سيما في المناطق الريفية ومحدودة الدخل، على متابعة كل فحوصهن</span>
     <span class="meta">مكتمل · 2023</span>
-    <span class="pane" aria-hidden="true"><img src="/img/motab3a/window.webp" width="701" height="328" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img class="screens" src="/img/motab3a/window.webp" width="848" height="397" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -277,10 +298,12 @@
       <h4>بُني باستعمال</h4>
       <ul class="chips"><li dir="ltr">Flutter</li><li dir="ltr">Firebase Auth</li><li dir="ltr">Cloud Firestore</li><li>خرائط</li><li>العربية والإنجليزية</li></ul>
       <div class="acts"><a class="btn small" href="https://github.com/saifeldein0/Motab3a" target="_blank" rel="noopener">الكود المصدري</a></div>
-      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
     </div>
   </div>
+  <div class="gal-box">
   <div class="gal" tabindex="0" role="region" aria-label="متابعة: الشاشات"><figure class="shot phone" style="--r:0.4694"><a class="frame" href="/img/motab3a/01-home-l.webp"><img src="/img/motab3a/01-home-l.webp" width="406" height="865" alt="الشاشة الرئيسية بأقسامها الثمانية، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 8">الشاشة الرئيسية بأقسامها الثمانية، بالإنجليزية</figcaption></figure><figure class="shot phone" style="--r:0.4694"><a class="frame" href="/img/motab3a/02-login-l.webp"><img src="/img/motab3a/02-login-l.webp" width="406" height="865" alt="شاشة تسجيل الدخول، وفيها زرّان للعربية والإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 8">شاشة تسجيل الدخول، وفيها زرّان للعربية والإنجليزية</figcaption></figure><figure class="shot phone" style="--r:0.4694"><a class="frame" href="/img/motab3a/03-profile-l.webp"><img src="/img/motab3a/03-profile-l.webp" width="406" height="865" alt="نموذج الملف الشخصي للأم، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 8">نموذج الملف الشخصي للأم، بالإنجليزية</figcaption></figure><figure class="shot phone" style="--r:0.4694"><a class="frame" href="/img/motab3a/04-nutrition-l.webp"><img src="/img/motab3a/04-nutrition-l.webp" width="406" height="865" alt="إرشادات عن الأطعمة المناسبة في الحمل، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 8">إرشادات عن الأطعمة المناسبة في الحمل، بالإنجليزية</figcaption></figure><figure class="shot phone" style="--r:0.4694"><a class="frame" href="/img/motab3a/05-rest-l.webp"><img src="/img/motab3a/05-rest-l.webp" width="406" height="865" alt="إرشادات عن الراحة والرياضة، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="5 / 8">إرشادات عن الراحة والرياضة، بالإنجليزية</figcaption></figure><figure class="shot phone" style="--r:0.4694"><a class="frame" href="/img/motab3a/06-symptoms-l.webp"><img src="/img/motab3a/06-symptoms-l.webp" width="406" height="865" alt="قائمة الأعراض الخطيرة التي يجب الانتباه إليها، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="6 / 8">قائمة الأعراض الخطيرة التي يجب الانتباه إليها، بالإنجليزية</figcaption></figure><figure class="shot phone" style="--r:0.4694"><a class="frame" href="/img/motab3a/07-test-input-l.webp"><img src="/img/motab3a/07-test-input-l.webp" width="406" height="865" alt="نموذج القياسات وحركة الجنين وصورة السونار، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="7 / 8">نموذج القياسات وحركة الجنين وصورة السونار، بالإنجليزية</figcaption></figure><figure class="shot phone" style="--r:0.4694"><a class="frame" href="/img/motab3a/08-lab-results-l.webp"><img src="/img/motab3a/08-lab-results-l.webp" width="406" height="865" alt="نموذج نتائج التحاليل، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="8 / 8">نموذج نتائج التحاليل، بالإنجليزية</figcaption></figure></div>
+  <div class="gal-nav js-only"><button type="button" data-dir="-1" disabled aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  </div>
   <button class="btn small shut js-only" type="button">إغلاق</button>
   </div>
 </details><details class="row" name="projects" id="dosemate" style="--tint-d:#7C7BEA;--tint-l:#3B2FA0">
@@ -288,7 +311,7 @@
     <h3>DoseMate</h3>
     <span class="line">اعرف ما يعالجه الدواء وآثاره الجانبية ومادته الفعالة</span>
     <span class="meta">مكتمل · 2023</span>
-    <span class="pane" aria-hidden="true"><img src="/img/dosemate/window.webp" width="718" height="336" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img class="screens" src="/img/dosemate/window.webp" width="1064" height="498" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -301,10 +324,12 @@
       <h4>بُني باستعمال</h4>
       <ul class="chips"><li dir="ltr">Flutter</li><li dir="ltr">Firebase Auth</li><li dir="ltr">Cloud Firestore</li></ul>
       <div class="acts"><a class="btn small" href="https://github.com/saifeldein0/DoseMate" target="_blank" rel="noopener">الكود المصدري</a></div>
-      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
     </div>
   </div>
+  <div class="gal-box">
   <div class="gal" tabindex="0" role="region" aria-label="DoseMate: الشاشات"><figure class="shot phone" style="--r:0.4767"><a class="frame" href="/img/dosemate/01-home-l.webp"><img src="/img/dosemate/01-home-l.webp" width="717" height="1504" alt="الشاشة الرئيسية: البحث عن دواء وقائمة الأدوية والأنظمة الغذائية والطوارئ والتحاليل، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 4">الشاشة الرئيسية: البحث عن دواء وقائمة الأدوية والأنظمة الغذائية والطوارئ والتحاليل، بالإنجليزية</figcaption></figure><figure class="shot phone" style="--r:0.4767"><a class="frame" href="/img/dosemate/02-drug-list-l.webp"><img src="/img/dosemate/02-drug-list-l.webp" width="717" height="1504" alt="قائمة الأدوية بموادها الفعالة وآثارها الجانبية واستعمالاتها، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 4">قائمة الأدوية بموادها الفعالة وآثارها الجانبية واستعمالاتها، بالإنجليزية</figcaption></figure><figure class="shot phone" style="--r:0.4767"><a class="frame" href="/img/dosemate/03-diet-l.webp"><img src="/img/dosemate/03-diet-l.webp" width="717" height="1504" alt="قائمة الأنظمة الغذائية بحسب الحالة الصحية، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 4">قائمة الأنظمة الغذائية بحسب الحالة الصحية، بالإنجليزية</figcaption></figure><figure class="shot phone" style="--r:0.4767"><a class="frame" href="/img/dosemate/04-disease-l.webp"><img src="/img/dosemate/04-disease-l.webp" width="717" height="1504" alt="صفحة عن نزلة البرد بأعراضها وعلاجها، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 4">صفحة عن نزلة البرد بأعراضها وعلاجها، بالإنجليزية</figcaption></figure></div>
+  <div class="gal-nav js-only"><button type="button" data-dir="-1" disabled aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  </div>
   <button class="btn small shut js-only" type="button">إغلاق</button>
   </div>
 </details></div>
@@ -315,7 +340,7 @@
     <h3>مونتاج تدارس</h3>
     <span class="line">يحوّل المحاضرة المسجّلة وشرائحها إلى فيديو ممنتَج أو مقاطع قصيرة</span>
     <span class="meta">مكتمل · 2026</span>
-    <span class="pane" aria-hidden="true"><img src="/img/tadarus-auto-editor/window.webp" width="950" height="444" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img src="/img/tadarus-auto-editor/window.webp" width="600" height="281" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -328,10 +353,12 @@
       <h4>بُني باستعمال</h4>
       <ul class="chips"><li dir="ltr">Node.js 22</li><li dir="ltr">FFmpeg</li><li dir="ltr">Whisper (large-v3, whisper.cpp)</li><li dir="ltr">llama.cpp</li><li dir="ltr">Poppler</li></ul>
       
-      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
     </div>
   </div>
+  <div class="gal-box">
   <div class="gal" tabindex="0" role="region" aria-label="مونتاج تدارس: الشاشات"><figure class="shot desktop" style="--r:1.6006"><a class="frame" href="/img/tadarus-auto-editor/01-files-l.webp"><img src="/img/tadarus-auto-editor/01-files-l.webp" width="1018" height="636" alt="الخطوة الأولى: إضافة فيديو المحاضرة وشرائحها، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 8">الخطوة الأولى: إضافة فيديو المحاضرة وشرائحها، بالعربية</figcaption></figure><figure class="shot desktop" style="--r:1.6006"><a class="frame" href="/img/tadarus-auto-editor/02-what-you-want-l.webp"><img src="/img/tadarus-auto-editor/02-what-you-want-l.webp" width="1018" height="636" alt="الخطوة الثانية: اختيار محاضرة كاملة أو مقاطع قصيرة أو مقطع عمودي واحد، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 8">الخطوة الثانية: اختيار محاضرة كاملة أو مقاطع قصيرة أو مقطع عمودي واحد، بالعربية</figcaption></figure><figure class="shot desktop" style="--r:1.6006"><a class="frame" href="/img/tadarus-auto-editor/03-look-l.webp"><img src="/img/tadarus-auto-editor/03-look-l.webp" width="1018" height="636" alt="الخطوة الثالثة: توزيع الشيخ والشريحة على الشاشة، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 8">الخطوة الثالثة: توزيع الشيخ والشريحة على الشاشة، بالعربية</figcaption></figure><figure class="shot desktop" style="--r:2.2472"><a class="frame" href="/img/tadarus-auto-editor/04-brand-l.webp"><img src="/img/tadarus-auto-editor/04-brand-l.webp" width="1018" height="453" alt="الخطوة الرابعة: اختيار الألوان والشعار، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 8">الخطوة الرابعة: اختيار الألوان والشعار، بالعربية</figcaption></figure><figure class="shot desktop" style="--r:1.6006"><a class="frame" href="/img/tadarus-auto-editor/05-editor-l.webp"><img src="/img/tadarus-auto-editor/05-editor-l.webp" width="1010" height="631" alt="شريط المونتاج الزمني، ولكل نوع من المشاهد لونه، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="5 / 8">شريط المونتاج الزمني، ولكل نوع من المشاهد لونه، بالعربية</figcaption></figure><figure class="shot desktop" style="--r:1.6006"><a class="frame" href="/img/tadarus-auto-editor/06-review-l.webp"><img src="/img/tadarus-auto-editor/06-review-l.webp" width="1010" height="631" alt="صفحة المراجعة: عدد المشاهد وما يحتاج إلى مراجعة قبل الإخراج، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="6 / 8">صفحة المراجعة: عدد المشاهد وما يحتاج إلى مراجعة قبل الإخراج، بالعربية</figcaption></figure><figure class="shot desktop" style="--r:1.5990"><a class="frame" href="/img/tadarus-auto-editor/07-reel-l.webp"><img src="/img/tadarus-auto-editor/07-reel-l.webp" width="953" height="596" alt="تحديد بداية المقطع العمودي ونهايته وعنوانه، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="7 / 8">تحديد بداية المقطع العمودي ونهايته وعنوانه، بالعربية</figcaption></figure><figure class="shot desktop" style="--r:1.5990"><a class="frame" href="/img/tadarus-auto-editor/08-short-clips-l.webp"><img src="/img/tadarus-auto-editor/08-short-clips-l.webp" width="953" height="596" alt="اختيار عدد المقاطع القصيرة وطولها، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="8 / 8">اختيار عدد المقاطع القصيرة وطولها، بالعربية</figcaption></figure></div>
+  <div class="gal-nav js-only"><button type="button" data-dir="-1" disabled aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  </div>
   <button class="btn small shut js-only" type="button">إغلاق</button>
   </div>
 </details><details class="row" name="projects" id="mizan" style="--tint-d:#7FA6E0;--tint-l:#2B4C7E">
@@ -339,7 +366,7 @@
     <h3>ميزان</h3>
     <span class="line">الصق ملاحظات مصروفك واعرف كم يمكنك أن تنفق كل يوم</span>
     <span class="meta">مكتمل · 2026</span>
-    <span class="pane" aria-hidden="true"><img src="/img/mizan/window-ar.webp" width="1064" height="498" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img src="/img/mizan/window-ar.webp" width="930" height="435" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -352,10 +379,12 @@
       <h4>بُني باستعمال</h4>
       <ul class="chips"><li dir="ltr">Electron</li><li dir="ltr">JavaScript</li><li dir="ltr">Cloudflare Workers</li><li dir="ltr">Durable Objects</li><li>تشفير AES-GCM</li><li>تطبيق ويب قابل للتثبيت</li><li>العربية والإنجليزية</li></ul>
       
-      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
     </div>
   </div>
+  <div class="gal-box">
   <div class="gal" tabindex="0" role="region" aria-label="ميزان: الشاشات"><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mizan/06-overview-ar-l.webp"><img src="/img/mizan/06-overview-ar-l.webp" width="1600" height="1000" alt="اللوحة الرئيسية بالعربية، من اليمين إلى اليسار" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 8">اللوحة الرئيسية بالعربية، من اليمين إلى اليسار</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/mizan/08-phone-overview-ar-l.webp"><img src="/img/mizan/08-phone-overview-ar-l.webp" width="739" height="1600" alt="اللوحة الرئيسية بالعربية على الهاتف" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 8">اللوحة الرئيسية بالعربية على الهاتف</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mizan/01-overview-l.webp"><img src="/img/mizan/01-overview-l.webp" width="1600" height="1000" alt="اللوحة الرئيسية: الرصيد الحالي والمبلغ المتاح للصرف يوميًا والتقدّم نحو أهداف الشهر" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 8">اللوحة الرئيسية: الرصيد الحالي والمبلغ المتاح للصرف يوميًا والتقدّم نحو أهداف الشهر</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mizan/02-entry-l.webp"><img src="/img/mizan/02-entry-l.webp" width="1600" height="1000" alt="ملاحظات منسوخة من الهاتف تحوّلت إلى قيود مؤرّخة وموزّعة على بنود الميزانية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 8">ملاحظات منسوخة من الهاتف تحوّلت إلى قيود مؤرّخة وموزّعة على بنود الميزانية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mizan/03-budgets-l.webp"><img src="/img/mizan/03-budgets-l.webp" width="1600" height="1000" alt="أهداف الشهر وحدود الإنفاق لكل بند من بنود الميزانية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="5 / 8">أهداف الشهر وحدود الإنفاق لكل بند من بنود الميزانية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mizan/04-savings-l.webp"><img src="/img/mizan/04-savings-l.webp" width="1600" height="1000" alt="حسابات الادخار والذهب، مع صندوق الطوارئ وسعر الذهب اليوم" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="6 / 8">حسابات الادخار والذهب، مع صندوق الطوارئ وسعر الذهب اليوم</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/mizan/05-charts-l.webp"><img src="/img/mizan/05-charts-l.webp" width="1600" height="1000" alt="مخطط تدفّق الأموال من الراتب إلى المجموعات والبنود وما تبقّى منه" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="7 / 8">مخطط تدفّق الأموال من الراتب إلى المجموعات والبنود وما تبقّى منه</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/mizan/07-phone-month-l.webp"><img src="/img/mizan/07-phone-month-l.webp" width="739" height="1600" alt="صفحة الشهر على الهاتف: الدخل والأهداف مقابل الإنفاق الفعلي وأهم الملاحظات" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="8 / 8">صفحة الشهر على الهاتف: الدخل والأهداف مقابل الإنفاق الفعلي وأهم الملاحظات</figcaption></figure></div>
+  <div class="gal-nav js-only"><button type="button" data-dir="-1" disabled aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  </div>
   <button class="btn small shut js-only" type="button">إغلاق</button>
   </div>
 </details><details class="row" name="projects" id="diwan" style="--tint-d:#E9BC4F;--tint-l:#BA8A0A">
@@ -363,7 +392,7 @@
     <h3>ديوان</h3>
     <span class="line">يريك ما تبدأ به وما تخطّط له وما يحتمل التأجيل</span>
     <span class="meta">مكتمل · 2026</span>
-    <span class="pane" aria-hidden="true"><img src="/img/diwan/window-ar.webp" width="753" height="352" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img src="/img/diwan/window-ar.webp" width="540" height="253" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -376,10 +405,12 @@
       <h4>بُني باستعمال</h4>
       <ul class="chips"><li dir="ltr">JavaScript</li><li>HTML وCSS من دون إطار عمل</li><li>حفظ في المتصفح (localStorage)</li><li>بلا خطوة بناء</li><li>العربية والإنجليزية</li></ul>
       <div class="acts"><a class="btn small" href="https://github.com/saifeldein0/Diwan" target="_blank" rel="noopener">الكود المصدري</a></div>
-      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
     </div>
   </div>
+  <div class="gal-box">
   <div class="gal" tabindex="0" role="region" aria-label="ديوان: الشاشات"><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/diwan/01-matrix-ar-l.webp"><img src="/img/diwan/01-matrix-ar-l.webp" width="1440" height="900" alt="مصفوفة المهام بالمظهر النهاري، بالعربية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 4">مصفوفة المهام بالمظهر النهاري، بالعربية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/diwan/02-matrix-night-en-l.webp"><img src="/img/diwan/02-matrix-night-en-l.webp" width="1440" height="900" alt="مصفوفة المهام بالمظهر الليلي، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 4">مصفوفة المهام بالمظهر الليلي، بالإنجليزية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/diwan/03-today-night-en-l.webp"><img src="/img/diwan/03-today-night-en-l.webp" width="1440" height="900" alt="مهام اليوم: الفائتة والمستحقة والمنجزة، بالمظهر الليلي، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 4">مهام اليوم: الفائتة والمستحقة والمنجزة، بالمظهر الليلي، بالإنجليزية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/diwan/04-completed-en-l.webp"><img src="/img/diwan/04-completed-en-l.webp" width="1440" height="900" alt="المهام المنجزة وأعدادها بحسب الأسبوع والتصنيف والربع، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 4">المهام المنجزة وأعدادها بحسب الأسبوع والتصنيف والربع، بالإنجليزية</figcaption></figure></div>
+  <div class="gal-nav js-only"><button type="button" data-dir="-1" disabled aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  </div>
   <button class="btn small shut js-only" type="button">إغلاق</button>
   </div>
 </details><details class="row" name="projects" id="grant-board" style="--tint-d:#5AC2AB;--tint-l:#0F6E5F">
@@ -387,7 +418,7 @@
     <h3>Grant board</h3>
     <span class="line">يضع أقرب موعد لمنحة أمامك ويتابع كل طلب</span>
     <span class="meta">مكتمل · 2026</span>
-    <span class="pane" aria-hidden="true"><img src="/img/grant-board/window.webp" width="990" height="463" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img src="/img/grant-board/window.webp" width="400" height="187" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -400,10 +431,12 @@
       <h4>بُني باستعمال</h4>
       <ul class="chips"><li dir="ltr">JavaScript</li><li>ملف HTML واحد</li><li>حفظ في المتصفح (localStorage)</li></ul>
       <div class="acts"><a class="btn small" href="https://github.com/saifeldein0/Grants" target="_blank" rel="noopener">الكود المصدري</a></div>
-      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
     </div>
   </div>
+  <div class="gal-box">
   <div class="gal" tabindex="0" role="region" aria-label="Grant board: الشاشات"><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/grant-board/01-board-light-l.webp"><img src="/img/grant-board/01-board-light-l.webp" width="1280" height="800" alt="اللوحة بالمظهر الفاتح وفي أعلاها أقرب موعد نهائي، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 4">اللوحة بالمظهر الفاتح وفي أعلاها أقرب موعد نهائي، بالإنجليزية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/grant-board/02-board-dark-l.webp"><img src="/img/grant-board/02-board-dark-l.webp" width="1280" height="800" alt="اللوحة نفسها بالمظهر الداكن، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 4">اللوحة نفسها بالمظهر الداكن، بالإنجليزية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/grant-board/03-board-l.webp"><img src="/img/grant-board/03-board-l.webp" width="1280" height="800" alt="خيارات التصفية مفتوحة: النوع والمنطقة والتمويل والمدة والحالة، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 4">خيارات التصفية مفتوحة: النوع والمنطقة والتمويل والمدة والحالة، بالإنجليزية</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/grant-board/04-discover-l.webp"><img src="/img/grant-board/04-discover-l.webp" width="1280" height="800" alt="لوحة Discover ونتائج البحث عن علم البيانات الصحية، بالإنجليزية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 4">لوحة Discover ونتائج البحث عن علم البيانات الصحية، بالإنجليزية</figcaption></figure></div>
+  <div class="gal-nav js-only"><button type="button" data-dir="-1" disabled aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  </div>
   <button class="btn small shut js-only" type="button">إغلاق</button>
   </div>
 </details><details class="row" name="projects" id="learning-plan-tracker" style="--tint-d:#A685FA;--tint-l:#7C3AED">
@@ -411,7 +444,7 @@
     <h3>Learning Plan Tracker</h3>
     <span class="line">يعرض خطوة الدراسة الحالية وموعد إتمام الخطة كلها</span>
     <span class="meta">مكتمل · 2026</span>
-    <span class="pane" aria-hidden="true"><img src="/img/learning-plan-tracker/window.webp" width="1064" height="498" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img src="/img/learning-plan-tracker/window.webp" width="780" height="365" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -424,14 +457,27 @@
       <h4>بُني باستعمال</h4>
       <ul class="chips"><li dir="ltr">JavaScript</li><li>ملف HTML واحد</li><li>حفظ في المتصفح (localStorage)</li><li>قاعدة بيانات Claude artifact</li></ul>
       
-      <div class="gal-nav js-only"><button type="button" data-dir="-1" aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
     </div>
   </div>
+  <div class="gal-box">
   <div class="gal" tabindex="0" role="region" aria-label="Learning Plan Tracker: الشاشات"><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/learning-plan-tracker/01-current-step-l.webp"><img src="/img/learning-plan-tracker/01-current-step-l.webp" width="1600" height="1000" alt="التقدّم والساعات الباقية وموعد الانتهاء المتوقع، وتحتها الخطوة الحالية وقائمة مهامها" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="1 / 4">التقدّم والساعات الباقية وموعد الانتهاء المتوقع، وتحتها الخطوة الحالية وقائمة مهامها</figcaption></figure><figure class="shot desktop" style="--r:1.6000"><a class="frame" href="/img/learning-plan-tracker/02-outline-l.webp"><img src="/img/learning-plan-tracker/02-outline-l.webp" width="1600" height="1000" alt="مخطط الخطة بمراحله ومواعيده وساعاته، مع إبراز الخطوة الحالية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="2 / 4">مخطط الخطة بمراحله ومواعيده وساعاته، مع إبراز الخطوة الحالية</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/learning-plan-tracker/03-phone-current-step-l.webp"><img src="/img/learning-plan-tracker/03-phone-current-step-l.webp" width="739" height="1600" alt="ملخص التقدّم والخطوة الحالية على الهاتف" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="3 / 4">ملخص التقدّم والخطوة الحالية على الهاتف</figcaption></figure><figure class="shot phone" style="--r:0.4619"><a class="frame" href="/img/learning-plan-tracker/04-phone-outline-l.webp"><img src="/img/learning-plan-tracker/04-phone-outline-l.webp" width="739" height="1600" alt="مخطط الخطة على الهاتف، مفتوحًا عند الخطوة الحالية" loading="lazy" decoding="async"></a><figcaption aria-hidden="true" data-at="4 / 4">مخطط الخطة على الهاتف، مفتوحًا عند الخطوة الحالية</figcaption></figure></div>
+  <div class="gal-nav js-only"><button type="button" data-dir="-1" disabled aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  </div>
   <button class="btn small shut js-only" type="button">إغلاق</button>
   </div>
 </details></div>
     </div>
+  </div>
+</section>
+<section class="bugs" id="bugs" aria-labelledby="bugs-h">
+  <div class="page">
+    <h2 class="rise" id="bugs-h">في هذا الحجز ثلاثة أخطاء. هل تستطيع أن تجدها؟</h2>
+    <div class="card rise" role="group" aria-labelledby="bugs-h" style="--d:70ms"><div class="part"><span>حجز حصة</span></div><div class="part"><span>الطالب: عمر</span></div><div class="part" data-why="لا يصل فبراير إلى 31 يومًا أبدًا."><span>الاثنين، 31 فبراير</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12.5l4 4 8-9"/></svg></div><div class="part" data-why="تنتهي الحصة قبل أن تبدأ."><span>من 16:00 إلى 15:30</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12.5l4 4 8-9"/></svg></div><div class="part"><span>حصتان × 150 جنيهًا</span></div><div class="part" data-why="حصتان بسعر 150 للواحدة مجموعهما 300."><span>المجموع: 350 جنيهًا</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12.5l4 4 8-9"/></svg></div><div class="part"><span>تأكيد الحجز</span></div></div>
+    <div class="verdict rise js-only" style="--d:140ms">
+      <div class="found"><span class="three" role="img" aria-label="وُجد 0 من 3"><i></i><i></i><i></i></span><button type="button">أرِني الأخطاء</button><a href="#say-hi" hidden>أخبرني بما تحتاج إليه</a></div>
+      <div class="reply" aria-live="polite" data-fine="هذا الجزء سليم." data-done="اكتملت الثلاثة. هكذا أقرأ كل ما أبنيه."></div>
+    </div>
+    <ul class="whys no-js"><li>لا يصل فبراير إلى 31 يومًا أبدًا.</li><li>تنتهي الحصة قبل أن تبدأ.</li><li>حصتان بسعر 150 للواحدة مجموعهما 300.</li></ul>
   </div>
 </section>
 <section class="hi" id="say-hi" aria-labelledby="hi-h">
@@ -447,13 +493,14 @@
         <div class="slot p-when" role="radiogroup" aria-label="الموعد"><span aria-hidden="true">متى؟</span><label><input type="radio" name="when" value="soon" data-say="في أقرب وقت" checked><span>في أقرب وقت</span></label><label><input type="radio" name="when" value="this_quarter" data-say="قبل نهاية ربع السنة"><span>قبل نهاية ربع السنة</span></label><label><input type="radio" name="when" value="no_rush" data-say="ودون استعجال"><span>دون استعجال</span></label></div>
       </div>
       <div class="out">
-        <p class="bubble js-only" aria-live="polite">أهلًا سيف، أحتاج إلى <span class="p-need">موقع</span> <span class="p-lang">بالعربية</span>، <span class="p-when">في أقرب وقت</span>. هل أحكي لك عن الفكرة؟</p>
+        <div class="bubble js-only" role="textbox" aria-multiline="true" aria-label="رسالتك">أهلًا سيف، أحتاج إلى <span class="p-need">موقع</span> <span class="p-lang">بالعربية</span>، <span class="p-when">في أقرب وقت</span>. هل أحكي لك عن الفكرة؟</div>
+        <div class="edit js-only" aria-live="polite"><span>عدّلها، أو اكتب رسالتك بنفسك.</span><button type="button" hidden>أعِد كتابتها من الاختيارات</button></div>
         <div class="acts"><a class="btn main magnet" id="by-whatsapp" href="https://wa.me/201013903878" target="_blank" rel="noopener">أرسل عبر واتساب</a><a class="btn" id="by-mail" href="mailto:saifeldein72@gmail.com" data-subject="مشروع أودّ أن أحدّثك عنه">أرسل بالبريد</a></div>
       </div>
     </div>
     <div class="also rise" style="--d:200ms">
-      <div><a id="mail" dir="ltr" href="mailto:saifeldein72@gmail.com">saifeldein72@gmail.com</a><button class="js-only" id="copy" type="button" aria-live="polite" data-done="تم النسخ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 9h11v11H9zM15 9V4H4v11h5"/></svg><span>انسخ البريد</span></button></div>
-      <div><a href="https://www.linkedin.com/in/saifeldein-ayman" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/saifeldein0" target="_blank" rel="noopener">GitHub</a></div>
+      <div><a class="btn soft" id="mail" href="mailto:saifeldein72@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 5.5h17v13h-17zM4 6.5l8 6.5 8-6.5"/></svg><span dir="ltr">saifeldein72@gmail.com</span></a><button class="js-only" id="copy" type="button" aria-live="polite" data-done="تم النسخ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 9h11v11H9zM15 9V4H4v11h5"/></svg><span>انسخ البريد</span></button></div>
+      <div><a class="btn soft" href="https://www.linkedin.com/in/saifeldein-ayman" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 9.5v10M4.5 4.5v.01M10.5 19.5v-10M10.5 14a4.5 4.5 0 0 1 9 0v5.5"/></svg>LinkedIn</a><a class="btn soft" href="https://github.com/saifeldein0" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21v-3.2c0-.9.2-1.6.7-2.1C6.7 15.3 4.5 13.7 4.5 10c0-1.3.4-2.4 1.2-3.3-.3-1-.3-2.1.1-3.2 1.2.1 2.3.6 3.2 1.3a12 12 0 0 1 6 0c.9-.7 2-1.2 3.2-1.3.4 1.1.4 2.2.1 3.2.8.9 1.2 2 1.2 3.3 0 3.7-2.2 5.3-5.2 5.7.5.5.7 1.2.7 2.1V21M9 18.8c-2.5.7-3.7-.4-4.8-2"/></svg>GitHub</a></div>
     </div>
   </div>
 </section>
@@ -464,14 +511,10 @@
   <div class="bar"><button class="round" type="button" data-dir="-1" aria-label="السابق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><p aria-hidden="true"></p><button class="round" type="button" data-dir="1" aria-label="التالي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
 </dialog>
 <footer id="foot"><div class="page">
+  <p class="closing">هذا ما بنيته حتى الآن. <a href="#say-hi">وقد يكون مشروعك هو التالي.</a></p>
+  <p class="sign"><span>سيف الدين</span> <span class="alt" lang="en" dir="ltr">Saif eldein</span></p>
   <div class="ends">
-    <p class="closing">رأيت عملي، ويسعدني أن أسمع عن عملك.</p>
-    <nav aria-label="الأقسام"><a href="#me">عني</a><a href="#projects">المشاريع</a><a href="#say-hi">راسلني</a></nav>
-    <nav aria-label="التواصل"><a href="https://wa.me/201013903878" target="_blank" rel="noopener">واتساب</a><a href="mailto:saifeldein72@gmail.com">البريد</a><a href="https://www.linkedin.com/in/saifeldein-ayman" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/saifeldein0" target="_blank" rel="noopener">GitHub</a></nav>
-  </div>
-  <p class="sign"><span>سيف الدين</span> <span class="alt" lang="en" dir="ltr">Saif Eldein</span></p>
-  <div class="ends">
-    <p>صُمّم وبُني في القاهرة.</p>
+    <p>صُمّم وبُني في غرفتي.</p>
     <div class="tail"><a href="/" lang="en" hreflang="en">English</a><a class="up" href="#top">إلى الأعلى <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></div>
   </div>
 </div></footer></body>
