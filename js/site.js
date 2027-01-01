@@ -114,11 +114,11 @@ const tick = () => {
   $('#time').textContent = `${h}:${m}`;
   $('#sec').textContent = s;
   $('#date').textContent = day.format(now);
-  if (chosen === null && !gliding && sun.minutes !== h * 60 + +m) { moveSun(h * 60 + +m); saySun(); }
+  if (chosen === null && !gliding && !showing && sun.minutes !== h * 60 + +m) { moveSun(h * 60 + +m); saySun(); }
 };
 const cairoTile = $('#cairo'), arc = $('.arc'), handle = $('.handle'), readings = $$('.readings p'), toNow = $('.invite button');
 const sun = {};
-let chosen = null, gliding = false, returning, grab;
+let chosen = null, gliding = false, showing = 0, returning, grab;
 const moveSun = (minutes) => {
   const a = (Math.PI * minutes) / 1440;
   sun.minutes = minutes;
@@ -130,14 +130,16 @@ const moveSun = (minutes) => {
   handle.style.left = `${(sun.x / 4.28).toFixed(2)}cqi`;
   handle.style.bottom = `${((184 - sun.y) / 4.28).toFixed(2)}cqi`;
 };
-const saySun = () => {
+const saySun = (minutes = sun.minutes) => {
   const { incairo, foryou, you, tomorrow, yesterday, same } = handle.dataset;
-  const { cairo: there, yours, days } = timesFor(new Date(), sun.minutes);
+  const { cairo: there, yours, days } = timesFor(new Date(), minutes);
   const alike = there === yours && !days, comma = rtl ? '، ' : ', ';
   const otherDay = days && (days > 0 ? tomorrow : yesterday);
-  handle.setAttribute('aria-valuenow', sun.minutes);
-  handle.setAttribute('aria-valuetext', `${there} ${incairo}${comma}${alike ? same : `${yours} ${otherDay ? `${otherDay} ` : ''}${foryou}`}`);
-  if (chosen === null) return;
+  if (!showing) {
+    handle.setAttribute('aria-valuenow', minutes);
+    handle.setAttribute('aria-valuetext', `${there} ${incairo}${comma}${alike ? same : `${yours} ${otherDay ? `${otherDay} ` : ''}${foryou}`}`);
+    if (chosen === null) return;
+  }
   readings[0].hidden = alike;
   $('b', readings[0]).textContent = there;
   $('b', readings[1]).textContent = yours;
@@ -177,9 +179,46 @@ const choose = (minutes) => {
 };
 tick();
 setInterval(tick, 1000);
+// The first time the tile is in view, the sun goes two hours along and back to show that it can be dragged. The slider keeps saying the live time
+const inView = new IntersectionObserver((entries) => {
+  clearTimeout(starting);
+  if (entries.at(-1).isIntersecting) starting = setTimeout(demonstrate, 600);
+}, { threshold: 0.9, rootMargin: '0px 0px -8% 0px' });
+let starting;
+const endDemo = () => {
+  inView.disconnect();
+  clearTimeout(starting);
+  if (!showing) return;
+  cancelAnimationFrame(showing);
+  showing = 0;
+  cairoTile.classList.remove('showing');
+  moveSun(minutesInCairo(new Date()));
+  saySun();
+};
+const demonstrate = () => {
+  if (root.dataset.place) return starting = setTimeout(demonstrate, 600); // the letters are still landing
+  inView.disconnect();
+  if (handle.matches(':hover')) return;
+  const from = sun.minutes, way = from > 1305 ? -120 : 120;
+  let start;
+  const step = (t) => {
+    start ??= t;
+    const part = (t - start) / 1500;
+    if (part >= 1) return endDemo();
+    moveSun(from + (way * (1 - Math.cos(2 * Math.PI * part))) / 2);
+    saySun(Math.round(sun.minutes / 15) * 15);
+    showing = requestAnimationFrame(step);
+  };
+  cairoTile.classList.add('showing');
+  showing = requestAnimationFrame(step);
+};
+if (!calm) inView.observe($('.dial'));
 handle.addEventListener('pointerdown', (e) => {
   if (e.button) return;
   handle.setPointerCapture(e.pointerId);
+  const caught = showing && sun.minutes; // on its way: it stays under the finger
+  endDemo();
+  if (caught) choose(caught);
   const { left, top, width } = arc.getBoundingClientRect(), k = 428 / width;
   grab = { x: sun.x - (e.clientX - left) * k, y: sun.y - (e.clientY - top) * k, from: [e.clientX, e.clientY] };
   clearTimeout(returning);
@@ -197,6 +236,8 @@ handle.addEventListener('lostpointercapture', () => {
   grab = null;
   returnLater();
 });
+cairoTile.addEventListener('focusin', endDemo);
+cairoTile.addEventListener('pointerdown', () => { if (showing) endDemo(); }); // before that it may only be a swipe down the page
 for (const type of ['focus', 'blur']) handle.addEventListener(type, returnLater);
 handle.addEventListener('keydown', (e) => {
   const step = { ArrowRight: 30, ArrowUp: 30, ArrowLeft: -30, ArrowDown: -30, Home: -1440, End: 1440 }[e.key]; // the arc runs left to right in both languages
@@ -279,36 +320,6 @@ field.addEventListener('keydown', (e) => {
   if (e.key !== 'Enter' || e.isComposing) return;
   e.preventDefault();
   react();
-});
-
-// Spot the bugs: every part of the booking can be tapped, three of them are wrong
-const verdict = $('.verdict'), three = $('.three', verdict), verdictReply = $('.reply', verdict);
-const showBugs = $('button', verdict), afterBugs = $('a', verdict);
-const parts = $$('.part').map(toButton);
-const wrong = parts.filter((b) => b.dataset.why);
-const mark = (b) => {
-  b.setAttribute('aria-pressed', 'true');
-  const n = wrong.filter((w) => w.ariaPressed === 'true').length;
-  three.setAttribute('aria-label', three.ariaLabel.replace(/\d/, n));
-  $$('i', three).forEach((dot, i) => dot.classList.toggle('on', i < n));
-  if (n < 3) return false;
-  const focused = document.activeElement === showBugs;
-  showBugs.hidden = true;
-  afterBugs.hidden = false;
-  if (focused) afterBugs.focus({ preventScroll: true });
-  return true;
-};
-for (const b of parts) {
-  b.setAttribute('aria-pressed', 'false');
-  b.addEventListener('click', () => {
-    if (!b.dataset.why) { b.classList.add('ruled-out'); return answer(verdictReply, verdictReply.dataset.fine); }
-    const last = b.ariaPressed === 'false' && mark(b);
-    answer(verdictReply, last ? `${b.dataset.why} ${verdictReply.dataset.done}` : b.dataset.why);
-  });
-}
-showBugs.addEventListener('click', () => {
-  wrong.forEach(mark);
-  answer(verdictReply, verdictReply.dataset.done);
 });
 
 // Filter

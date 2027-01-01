@@ -95,12 +95,12 @@
       <article class="tile rise t-cairo" id="cairo">
         <div class="top"><h3>Cairo, Egypt</h3><p class="quiet js-only" id="date"></p></div>
         <div class="dial">
-        <svg class="arc" viewBox="0 0 428 184" aria-hidden="true"><defs><linearGradient id="ag" gradientUnits="userSpaceOnUse" x1="10" x2="418"><stop offset=".1" style="stop-color:var(--blue)"/><stop offset=".9" style="stop-color:var(--pink)"/></linearGradient><radialGradient id="hg"><stop offset="0" style="stop-color:var(--pink);stop-opacity:.75"/><stop offset=".5" style="stop-color:var(--blue);stop-opacity:.28"/><stop offset="1" style="stop-color:var(--blue);stop-opacity:0"/></radialGradient></defs><path class="track" d="M14 146A200 134 0 0 1 414 146"/><g class="ticks"><circle cx="14" cy="146" r="2"/><circle cx="72.6" cy="51.2" r="2"/><circle cx="214" cy="12" r="2"/><circle cx="355.4" cy="51.2" r="2"/><circle cx="414" cy="146" r="2"/></g><path class="gone"/><g class="js-only" id="now"><circle class="halo" r="34"/><circle r="11"/></g><text x="14" y="180">00</text><text x="93" y="76">06</text><text x="214" y="42">12</text><text x="335" y="76">18</text><text x="414" y="180">24</text></svg>
+        <svg class="arc" viewBox="0 0 428 184" aria-hidden="true"><defs><linearGradient id="ag" gradientUnits="userSpaceOnUse" x1="10" x2="418"><stop offset=".1" style="stop-color:var(--blue)"/><stop offset=".9" style="stop-color:var(--pink)"/></linearGradient><radialGradient id="hg"><stop offset="0" style="stop-color:var(--pink);stop-opacity:.75"/><stop offset=".5" style="stop-color:var(--blue);stop-opacity:.28"/><stop offset="1" style="stop-color:var(--blue);stop-opacity:0"/></radialGradient></defs><path class="track" d="M14 146A200 134 0 0 1 414 146"/><g class="ticks"><circle cx="14" cy="146" r="2"/><circle cx="72.6" cy="51.2" r="2"/><circle cx="214" cy="12" r="2"/><circle cx="355.4" cy="51.2" r="2"/><circle cx="414" cy="146" r="2"/></g><path class="gone"/><g class="js-only" id="now"><circle class="halo" r="34"/><circle class="ring" r="19"/><circle r="13"/></g><text x="14" y="180">00</text><text x="93" y="76">06</text><text x="214" y="42">12</text><text x="335" y="76">18</text><text x="414" y="180">24</text></svg>
         <div class="clock js-only" lang="en"><span id="time"></span><small id="sec" aria-hidden="true"></small></div>
         <div class="readings js-only"><p><span>Cairo</span><b></b></p><p><span>You</span><b></b></p></div>
         <span class="handle js-only" role="slider" tabindex="0" aria-label="Time in Cairo" aria-valuemin="0" aria-valuemax="1439" aria-valuenow="0" data-incairo="in Cairo" data-foryou="for you" data-you="You" data-tomorrow="tomorrow" data-yesterday="yesterday" data-same="Same time as yours"></span>
         </div>
-        <div class="invite js-only"><p>Drag the sun to find a time to talk.</p><button type="button">Back to now</button></div>
+        <div class="invite js-only"><p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.5 7.5L3 12l4.5 4.5M16.5 7.5L21 12l-4.5 4.5M3 12h18"/></svg>Drag the sun to find a time to talk.</p><button type="button">Back to now</button></div>
       </article>
       <article class="tile rise t-day" id="day" style="--d:70ms">
         <div class="words">
@@ -468,17 +468,6 @@
   </div>
 </details></div>
     </div>
-  </div>
-</section>
-<section class="bugs" id="bugs" aria-labelledby="bugs-h">
-  <div class="page">
-    <h2 class="rise" id="bugs-h">Three things are wrong with this booking. Can you find them?</h2>
-    <div class="card rise" role="group" aria-labelledby="bugs-h" style="--d:70ms"><div class="part"><span>Lesson booking</span></div><div class="part"><span>Student: Omar</span></div><div class="part" data-why="February never has 31 days."><span>Monday, 31 February</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12.5l4 4 8-9"/></svg></div><div class="part" data-why="It ends before it starts."><span>16:00 to 15:30</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12.5l4 4 8-9"/></svg></div><div class="part"><span>2 lessons × 150 EGP</span></div><div class="part" data-why="Two lessons at 150 make 300."><span>Total: 350 EGP</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12.5l4 4 8-9"/></svg></div><div class="part"><span>Confirm booking</span></div></div>
-    <div class="verdict rise js-only" style="--d:140ms">
-      <div class="found"><span class="three" role="img" aria-label="0 of 3 found"><i></i><i></i><i></i></span><button type="button">Show me</button><a href="#say-hi" hidden>Tell me what you need</a></div>
-      <div class="reply" aria-live="polite" data-fine="That part is fine." data-done="All three. This is how I read everything I build."></div>
-    </div>
-    <ul class="whys no-js"><li>February never has 31 days.</li><li>It ends before it starts.</li><li>Two lessons at 150 make 300.</li></ul>
   </div>
 </section>
 <section class="hi" id="say-hi" aria-labelledby="hi-h">

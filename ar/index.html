@@ -95,12 +95,12 @@
       <article class="tile rise t-cairo" id="cairo">
         <div class="top"><h3>القاهرة، مصر</h3><p class="quiet js-only" id="date"></p></div>
         <div class="dial">
-        <svg class="arc" viewBox="0 0 428 184" aria-hidden="true"><defs><linearGradient id="ag" gradientUnits="userSpaceOnUse" x1="10" x2="418"><stop offset=".1" style="stop-color:var(--blue)"/><stop offset=".9" style="stop-color:var(--pink)"/></linearGradient><radialGradient id="hg"><stop offset="0" style="stop-color:var(--pink);stop-opacity:.75"/><stop offset=".5" style="stop-color:var(--blue);stop-opacity:.28"/><stop offset="1" style="stop-color:var(--blue);stop-opacity:0"/></radialGradient></defs><path class="track" d="M14 146A200 134 0 0 1 414 146"/><g class="ticks"><circle cx="14" cy="146" r="2"/><circle cx="72.6" cy="51.2" r="2"/><circle cx="214" cy="12" r="2"/><circle cx="355.4" cy="51.2" r="2"/><circle cx="414" cy="146" r="2"/></g><path class="gone"/><g class="js-only" id="now"><circle class="halo" r="34"/><circle r="11"/></g><text x="14" y="180">00</text><text x="93" y="76">06</text><text x="214" y="42">12</text><text x="335" y="76">18</text><text x="414" y="180">24</text></svg>
+        <svg class="arc" viewBox="0 0 428 184" aria-hidden="true"><defs><linearGradient id="ag" gradientUnits="userSpaceOnUse" x1="10" x2="418"><stop offset=".1" style="stop-color:var(--blue)"/><stop offset=".9" style="stop-color:var(--pink)"/></linearGradient><radialGradient id="hg"><stop offset="0" style="stop-color:var(--pink);stop-opacity:.75"/><stop offset=".5" style="stop-color:var(--blue);stop-opacity:.28"/><stop offset="1" style="stop-color:var(--blue);stop-opacity:0"/></radialGradient></defs><path class="track" d="M14 146A200 134 0 0 1 414 146"/><g class="ticks"><circle cx="14" cy="146" r="2"/><circle cx="72.6" cy="51.2" r="2"/><circle cx="214" cy="12" r="2"/><circle cx="355.4" cy="51.2" r="2"/><circle cx="414" cy="146" r="2"/></g><path class="gone"/><g class="js-only" id="now"><circle class="halo" r="34"/><circle class="ring" r="19"/><circle r="13"/></g><text x="14" y="180">00</text><text x="93" y="76">06</text><text x="214" y="42">12</text><text x="335" y="76">18</text><text x="414" y="180">24</text></svg>
         <div class="clock js-only" lang="en"><span id="time"></span><small id="sec" aria-hidden="true"></small></div>
         <div class="readings js-only"><p><span>القاهرة</span><b></b></p><p><span>عندك</span><b></b></p></div>
         <span class="handle js-only" role="slider" tabindex="0" aria-label="الوقت في القاهرة" aria-valuemin="0" aria-valuemax="1439" aria-valuenow="0" data-incairo="في القاهرة" data-foryou="عندك" data-you="عندك" data-tomorrow="غدًا" data-yesterday="أمس" data-same="التوقيت نفسه عندك"></span>
         </div>
-        <div class="invite js-only"><p>اسحب الشمس لتجد وقتًا نتحدث فيه.</p><button type="button">العودة إلى الآن</button></div>
+        <div class="invite js-only"><p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.5 7.5L3 12l4.5 4.5M16.5 7.5L21 12l-4.5 4.5M3 12h18"/></svg>اسحب الشمس لتجد وقتًا نتحدث فيه.</p><button type="button">العودة إلى الآن</button></div>
       </article>
       <article class="tile rise t-day" id="day" style="--d:70ms">
         <div class="words">
@@ -468,17 +468,6 @@
   </div>
 </details></div>
     </div>
-  </div>
-</section>
-<section class="bugs" id="bugs" aria-labelledby="bugs-h">
-  <div class="page">
-    <h2 class="rise" id="bugs-h">في هذا الحجز ثلاثة أخطاء. هل تستطيع أن تجدها؟</h2>
-    <div class="card rise" role="group" aria-labelledby="bugs-h" style="--d:70ms"><div class="part"><span>حجز حصة</span></div><div class="part"><span>الطالب: عمر</span></div><div class="part" data-why="لا يصل فبراير إلى 31 يومًا أبدًا."><span>الاثنين، 31 فبراير</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12.5l4 4 8-9"/></svg></div><div class="part" data-why="تنتهي الحصة قبل أن تبدأ."><span>من 16:00 إلى 15:30</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12.5l4 4 8-9"/></svg></div><div class="part"><span>حصتان × 150 جنيهًا</span></div><div class="part" data-why="حصتان بسعر 150 للواحدة مجموعهما 300."><span>المجموع: 350 جنيهًا</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12.5l4 4 8-9"/></svg></div><div class="part"><span>تأكيد الحجز</span></div></div>
-    <div class="verdict rise js-only" style="--d:140ms">
-      <div class="found"><span class="three" role="img" aria-label="وُجد 0 من 3"><i></i><i></i><i></i></span><button type="button">أرِني الأخطاء</button><a href="#say-hi" hidden>أخبرني بما تحتاج إليه</a></div>
-      <div class="reply" aria-live="polite" data-fine="هذا الجزء سليم." data-done="اكتملت الثلاثة. هكذا أقرأ كل ما أبنيه."></div>
-    </div>
-    <ul class="whys no-js"><li>لا يصل فبراير إلى 31 يومًا أبدًا.</li><li>تنتهي الحصة قبل أن تبدأ.</li><li>حصتان بسعر 150 للواحدة مجموعهما 300.</li></ul>
   </div>
 </section>
 <section class="hi" id="say-hi" aria-labelledby="hi-h">
