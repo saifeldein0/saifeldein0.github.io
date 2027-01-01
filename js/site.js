@@ -1,7 +1,6 @@
 import { lineAt, linePath } from './fit.js';
 import { fly, land, prepare } from './letters.js';
 import { minutesInCairo, timesFor } from './zones.js';
-import { replyTo } from './nasty.js';
 
 const root = document.documentElement;
 root.classList.add('js');
@@ -73,17 +72,6 @@ const toButton = (el) => {
   b.append(...el.childNodes);
   el.replaceWith(b);
   return b;
-};
-
-// A new reply comes in while the old one leaves
-const answer = (box, text) => {
-  while (box.children.length > 1) box.firstChild.remove();
-  const old = box.firstChild, p = document.createElement('p');
-  p.textContent = text;
-  box.append(p);
-  if (calm) return old?.remove();
-  old?.animate({ opacity: 0 }, { duration: 180, easing: 'ease-out', fill: 'forwards' }).finished.then(() => old.remove(), () => {});
-  p.animate([{ opacity: 0, translate: '0 8px' }, {}], { duration: 260, delay: old ? 60 : 0, easing: 'cubic-bezier(.22,.8,.26,1)', fill: 'backwards' });
 };
 
 // The name changes script on hover, on tap, and by itself now and then
@@ -306,21 +294,6 @@ for (const b of fieldButtons) {
   b.addEventListener('pointerleave', (e) => e.pointerType === 'mouse' && showField(kept));
   b.addEventListener('click', () => keepField(kept === b.dataset.field ? '' : b.dataset.field));
 }
-
-// Try to break this field: what is typed is looked at and never used
-const field = $('#try'), fieldReply = $('.try .reply'), replies = JSON.parse(fieldReply.dataset.replies);
-let replied, thinking;
-const react = () => {
-  clearTimeout(thinking);
-  const key = replyTo(field.value, root.lang);
-  if (key !== replied) answer(fieldReply, replies[replied = key]);
-};
-field.addEventListener('input', () => { clearTimeout(thinking); thinking = setTimeout(react, 250); });
-field.addEventListener('keydown', (e) => {
-  if (e.key !== 'Enter' || e.isComposing) return;
-  e.preventDefault();
-  react();
-});
 
 // Filter
 const show = (el) => el.classList.remove('wait');
@@ -600,7 +573,7 @@ if (mouse && !calm) {
 }
 
 // Changing the language keeps the place: the last block that starts above the top of the screen, how far into it the screen is,
-// the open row, the filter and the message; at the end of the page it stays at the end. The other page has the same blocks at other heights;
+// the open row, the filter, the choices and the message; at the end of the page it stays at the end. The other page has the same blocks at other heights;
 // layout.mjs hides it until it is in place, and its letters float into place after the old ones lifted off
 const blocks = () => $$('section[id], .tile, .group, .row, footer, .row[open] :is(.story, .gal, .feats li, .side)')
   .filter((el) => el.getClientRects().length)
@@ -626,7 +599,7 @@ for (const a of $$('a[hreflang]')) a.addEventListener('click', async (e) => {
   }
   const say = $$('input:checked', sentence);
   const rewritten = around() !== untouched || say.some((input) => $(`.p-${input.name}`, bubble).textContent !== written[input.name]);
-  try { sessionStorage.setItem('spot', JSON.stringify({ ...best, end: scrollY + innerHeight > root.scrollHeight - 2, row: $('.row[open]')?.id, filter, say: say.map((input) => input.value), words: rewritten ? bubble.innerText.trim() : null })); } catch {}
+  try { sessionStorage.setItem('spot', JSON.stringify({ ...best, end: scrollY + innerHeight > root.scrollHeight - 2, row: $('.row[open]')?.id, filter, say: $$('input:checked').map((input) => input.value), words: rewritten ? bubble.innerText.trim() : null })); } catch {}
   if (calm) return waiting = setTimeout(restore, 4000);
   e.preventDefault();
   leaving = held = true;
@@ -641,7 +614,7 @@ for (const a of $$('a[hreflang]')) a.addEventListener('click', async (e) => {
 // data-spot hides the page and goes after 2 s; data-place stays for a script that comes later, unless the reader has scrolled by then
 const spot = root.dataset.place && JSON.parse(root.dataset.place);
 if (spot?.say) {
-  for (const input of $$('input', sentence)) input.checked = spot.say.includes(input.value);
+  for (const input of $$('input')) input.checked = spot.say.includes(input.value);
   rebuild();
   if (spot.words !== null) {
     bubble.textContent = spot.words;

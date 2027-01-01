@@ -263,25 +263,13 @@ mark { white-space: nowrap; color: var(--ink); background: var(--blend); border-
 
 /* what I bring */
 .edge { margin-block-start: 104px; }
-.edge h2, .group-head h2 { font-size: clamp(25px, 2.6vw, 34px); line-height: 1.2; letter-spacing: -.025em; }
+.edge h2, .pick h2, .group-head h2 { font-size: clamp(25px, 2.6vw, 34px); line-height: 1.2; letter-spacing: -.025em; }
 .edge ul { display: grid; grid-template-columns: 1fr 1fr; gap: 44px 72px; margin: 36px 0 0; padding: 0; list-style: none; }
 .edge li { position: relative; padding-inline-start: 34px; }
 .edge li::before { content: ""; position: absolute; inset-inline-start: 0; inset-block-start: .62em; inline-size: 14px; block-size: 14px; border-radius: 50%; background: var(--blue); }
 .edge li:nth-child(4n + 2)::before, .edge li:nth-child(4n + 3)::before { background: var(--pink); }
 .edge h3 { font-size: 23px; font-weight: 700; letter-spacing: -.02em; line-height: 1.35; }
 .edge p { margin-block-start: 6px; max-inline-size: 32em; color: var(--muted); text-wrap: pretty; }
-.try { margin-block-start: 20px; }
-.try label { display: block; font-size: 17px; font-weight: 600; }
-.try input {
-  inline-size: 100%; max-inline-size: 420px; min-block-size: 52px; margin-block-start: 10px; padding-inline: 20px; border-radius: 18px; border: 1.5px solid var(--edge); background: var(--surface);
-  color: var(--text); font: inherit; font-size: 17px; font-weight: 500; transition: border-color .3s;
-}
-.try input:placeholder-shown { direction: inherit; }
-.try input::placeholder { color: var(--muted); opacity: 1; }
-.try input:hover, .try input:focus { border-color: var(--text); }
-.reply { display: grid; align-content: start; }
-.reply p { grid-area: 1 / 1; margin: 0; font-size: 17px; font-weight: 500; color: var(--text); }
-.try .reply { min-block-size: 1lh; margin-block-start: 10px; }
 
 /* projects */
 .note { margin-block-start: 14px; font-size: clamp(17px, 1.5vw, 20px); font-weight: 500; color: var(--muted); }
@@ -299,9 +287,9 @@ mark { white-space: nowrap; color: var(--ink); background: var(--blend); border-
 .group-head p { color: var(--muted); font-size: 16px; text-align: end; text-wrap: balance; }
 .rows { border-radius: 28px; background: var(--surface); border: 1px solid var(--line); overflow: clip; }
 
-/* A project's colour lives only on its own row: --tint-d / --tint-l for the wash. --in lines its text up with the category heading */
-[data-theme="dark"] .row { --tint: var(--tint-d); --wash-a: 20%; --rest: brightness(.84); }
-[data-theme="light"] .row { --tint: var(--tint-l); --wash-a: 13%; --rest: none; }
+/* A project's colour lives only on its own row and behind its own picture: --tint-d / --tint-l for the wash. --in lines its text up with the category heading */
+[data-theme="dark"] :is(.row, .answer) { --tint: var(--tint-d); --wash-a: 20%; --rest: brightness(.84); }
+[data-theme="light"] :is(.row, .answer) { --tint: var(--tint-l); --wash-a: 13%; --rest: none; }
 .row { position: relative; overflow: clip; scroll-margin-block-start: 100px; }
 .row + .row { border-block-start: 1px solid var(--line); }
 .row::before {
@@ -322,7 +310,7 @@ mark { white-space: nowrap; color: var(--ink); background: var(--blend); border-
 .row .meta { grid-area: 3 / 1; align-self: start; margin-block-start: 8px; font-size: 15px; font-weight: 600; line-height: 1.5; color: var(--muted); }
 
 /* a window onto the project */
-.row .pane { position: relative; overflow: hidden; align-self: center; aspect-ratio: 248 / 116; border-radius: 18px; background: var(--raised); }
+.pane { position: relative; overflow: hidden; align-self: center; aspect-ratio: 248 / 116; border-radius: 18px; background: var(--raised); }
 .pane::after { content: ""; position: absolute; inset: 0; border-radius: inherit; border: 1px solid var(--line); }
 .pane img {
   inline-size: 100%; block-size: 100%; object-fit: cover;
@@ -411,6 +399,48 @@ html:has(.viewer[open]) { overflow: hidden; }
 .p-need { --pick: var(--blue); }
 .p-lang { --pick: var(--pink); }
 .p-when { --pick: var(--blend); }
+
+/* pick one, read its answer. Without :has(), and on paper, every question is listed with its answer */
+.picks, .answer .pane { display: none; }
+.picks { --pick: var(--blue); margin-block-start: 30px; }
+.slot.picks label span { min-block-size: 46px; padding: 8px 18px; border-radius: 24px; font-size: 16px; line-height: 1.4; white-space: normal; }
+.answers { display: grid; gap: 32px; }
+.asked { font-weight: 700; }
+@supports selector(:has(a)) {
+  @media screen {
+    .picks { display: flex; }
+    .answer .pane { display: block; }
+    .asked { display: none; }
+    .answer { grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity .22s var(--ease), visibility .22s; }
+    .answer > :not(.pane) { translate: 0 10px; transition: translate 0s .22s; } /* stays where it is while it fades */
+    :is(.pick:has(label:nth-child(1) :checked) .answer:nth-child(1),
+      .pick:has(label:nth-child(2) :checked) .answer:nth-child(2),
+      .pick:has(label:nth-child(3) :checked) .answer:nth-child(3),
+      .pick:has(label:nth-child(4) :checked) .answer:nth-child(4),
+      .pick:has(label:nth-child(5) :checked) .answer:nth-child(5),
+      .pick:has(label:nth-child(6) :checked) .answer:nth-child(6),
+      .pick:has(label:nth-child(7) :checked) .answer:nth-child(7)) {
+      opacity: 1; visibility: visible; transition-duration: .32s;
+      > :not(.pane) { translate: none; transition: translate .32s var(--ease); }
+    }
+  }
+}
+.familiar { margin-block-start: 104px; }
+.familiar .answers { margin-block-start: 24px; padding: 24px; border-radius: 28px; background: var(--surface); border: 1px solid var(--line); }
+.familiar .answer { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 560px); gap: 40px; }
+.tell { display: flex; flex-direction: column; align-items: flex-start; padding: 8px; }
+.solved { font-size: clamp(22px, 2.1vw, 28px); font-weight: 500; line-height: 1.35; letter-spacing: -.02em; text-wrap: balance; }
+.solved b { font-weight: 800; }
+.tell .quiet { margin-block: 12px 24px; max-inline-size: 32em; font-size: 18px; }
+.tell .btn { margin-block-start: auto; }
+.ask { padding-block-end: 120px; }
+.ask .pick { display: grid; grid-template: auto 1fr / minmax(0, 5fr) minmax(0, 7fr); gap: 0 72px; }
+.ask .picks { --pick: var(--pink); grid-area: 2 / 1; align-content: start; }
+.ask .answers { grid-area: 2 / 2; align-content: start; margin-block-start: 30px; }
+.ask .answer { display: grid; gap: 10px; align-content: start; }
+.said, .reply { padding: 16px 24px 18px; border-radius: 26px; text-wrap: pretty; }
+.said { justify-self: end; border-end-end-radius: 8px; background: var(--pink); color: var(--ink); font-weight: 600; }
+.reply { justify-self: start; border-end-start-radius: 8px; background: var(--raised); font-size: 19px; font-weight: 500; line-height: 1.75; }
 .out { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 8px 32px; margin-block-start: 34px; }
 .bubble { position: relative; inline-size: 100%; max-inline-size: 34em; min-block-size: calc(2lh + 42px); white-space: pre-wrap; overflow-wrap: anywhere; unicode-bidi: plaintext; cursor: text; padding-block: 20px 22px; padding-inline: 26px 50px; border-radius: 26px; border-end-start-radius: 8px; background: var(--raised); font-size: 19px; line-height: 1.75; font-weight: 500; text-wrap: pretty; }
 /* a pencil in the corner until the visitor has typed */
@@ -466,6 +496,7 @@ footer a:hover { text-decoration: underline; text-decoration-thickness: 2px; tex
 .vt-filter .g-web { view-transition-name: g-web; }
 .vt-filter .g-mobile { view-transition-name: g-mobile; }
 .vt-filter .g-tools { view-transition-name: g-tools; }
+.vt-filter .ask { view-transition-name: ask; }
 .vt-filter .hi { view-transition-name: hi; }
 .vt-filter .dock { view-transition-name: dock; }
 .vt-filter::view-transition-group(*) { animation-duration: .5s; animation-timing-function: cubic-bezier(.22, .8, .26, 1); }
@@ -492,7 +523,9 @@ footer a:hover { text-decoration: underline; text-decoration-thickness: 2px; tex
   .t-lang { grid-column: span 5; }
   .t-day, .t-use, .t-how, .t-count { grid-column: span 12; }
   .edge ul { gap: 36px 40px; }
-  .try .reply { min-block-size: 2lh; }
+  .familiar .answer { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; }
+  .ask .pick { display: block; }
+  .ask .answers { margin-block-start: 28px; }
   .row summary { grid-template-columns: minmax(0, 1fr) 270px 44px; column-gap: 20px; }
   .detail { grid-template-columns: minmax(0, 1fr); }
   .out { grid-template-columns: minmax(0, 1fr); }
@@ -550,9 +583,18 @@ footer a:hover { text-decoration: underline; text-decoration-thickness: 2px; tex
   .named a { display: inline-block; padding-block: 8px; }
   .arc text { font-size: 19px; }
   .clock small { font-size: max(.24em, 13px); }
-  .edge { margin-block-start: 72px; }
+  .edge, .familiar { margin-block-start: 72px; }
   .edge ul { grid-template-columns: 1fr; gap: 28px; margin-block-start: 26px; }
   .edge h3 { font-size: 21px; }
+  .picks { margin-block-start: 22px; }
+  .slot.picks label span { min-block-size: 44px; padding: 8px 14px; font-size: 14px; }
+  .familiar .answers { margin-block-start: 18px; padding: 14px; }
+  .familiar .answer { grid-template: auto 1fr / minmax(0, 1fr); gap: 12px; }
+  .answer .pane { order: -1; border-radius: 16px; }
+  .tell .quiet { margin-block: 8px 18px; font-size: 16px; }
+  .ask { padding-block-end: 64px; }
+  .ask .answers { margin-block-start: 26px; }
+  .said, .reply { padding: 12px 18px 14px; font-size: 16px; }
   .filters { inline-size: auto; max-inline-size: none; margin-inline: -12px; padding: 4px; margin-block-start: 24px; border-radius: 28px; }
   .filters button { flex: 1 0 auto; padding-inline: 8px; font-size: 14px; text-align: center; }
   .group { margin-block-start: 48px; }
@@ -676,7 +718,7 @@ mark:lang(ar) { margin-inline-start: .1em; padding-block: .06em .16em; }
     --ground: #fff; --soft: #fff; --surface: #fff; --raised: #EDF3F9; --text: #0E0E11; --muted: #585863;
     --line: rgba(14, 14, 17, .2); --edge: rgba(14, 14, 17, .28); --blue: #BFE4FF; --pink: #FFC6DD; --lift: none;
   }
-  .dock, .glow, .pane, .filters, .plus, .gal-nav, .shut, .face.f2, .again, .invite, .readings, .try, .sentence, .edit, .bubble::before, #copy { display: none !important; }
+  .dock, .glow, .pane, .filters, .plus, .gal-nav, .shut, .face.f2, .again, .invite, .readings, .sentence, .edit, .bubble::before, .answer .btn, #copy { display: none !important; }
   h2 { break-after: avoid; }
   .wait { opacity: 1; }
   .clock { opacity: 1 !important; visibility: visible !important; }
@@ -685,7 +727,7 @@ mark:lang(ar) { margin-inline-start: .1em; padding-block: .06em .16em; }
   .face { transform: none !important; transition: none; }
   mark, mark:lang(ar) { padding: 0; margin: 0; }
   .hero { min-block-size: 0; }
-  .me, .work, .hi { padding-block: 40px; }
+  .me, .work, .ask, .hi { padding-block: 40px; }
   .row::details-content { content-visibility: visible; block-size: auto; transition: none; }
   .gal { flex-wrap: wrap; --h: 200px; block-size: auto; }
   .tile, .shot, .row summary { break-inside: avoid; }
