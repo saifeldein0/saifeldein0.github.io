@@ -17,6 +17,7 @@
 <script>(function (root) {
   addEventListener('pagereveal', function (e) {
     if (!e.viewTransition) return;
+    e.viewTransition.ready.catch(function () {});
     if (root.dataset.place) e.viewTransition.types.add('lang');
     else e.viewTransition.skipTransition();
   });
@@ -152,7 +153,7 @@
     <h3>Mashwary Nour</h3>
     <span class="line">Walks couples through IVF stage by stage, and collects a nurse’s research data</span>
     <span class="meta">Live · 2026</span>
-    <span class="pane" aria-hidden="true"><img src="/img/mashwary-nour/window.webp" width="631" height="295" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img src="/img/mashwary-nour/window.webp" width="1064" height="498" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -204,7 +205,7 @@
     <h3>Tadarus Academy</h3>
     <span class="line">Shows students the path through Islamic studies, stage by stage, and where to begin</span>
     <span class="meta">Complete · 2026</span>
-    <span class="pane" aria-hidden="true"><img src="/img/tadarus-academy/window.webp" width="653" height="305" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img src="/img/tadarus-academy/window.webp" width="1064" height="498" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -230,7 +231,7 @@
     <h3>LearnQuran-Arabic Academy</h3>
     <span class="line">Families book Quran and Arabic lessons and follow each child’s progress</span>
     <span class="meta">In progress · 2026</span>
-    <span class="pane" aria-hidden="true"><img src="/img/quran-academy/window.webp" width="497" height="232" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img src="/img/quran-academy/window.webp" width="1064" height="498" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -256,7 +257,7 @@
     <h3>Cafe-POS</h3>
     <span class="line">Tells a cafe owner what each drink costs and earns, even with no internet</span>
     <span class="meta">Complete · 2026</span>
-    <span class="pane" aria-hidden="true"><img src="/img/cafe-pos/window.webp" width="859" height="402" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img src="/img/cafe-pos/window.webp" width="1064" height="498" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -285,7 +286,7 @@
     <h3>Motab3a</h3>
     <span class="line">Helps pregnant women, especially in low-income and rural areas, follow all their tests</span>
     <span class="meta">Complete · 2023</span>
-    <span class="pane" aria-hidden="true"><img class="screens" src="/img/motab3a/window.webp" width="848" height="397" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img class="screens" src="/img/motab3a/window.webp" width="1064" height="498" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -340,7 +341,7 @@
     <h3>Tadarus Auto Editor</h3>
     <span class="line">Turns a recorded lecture and its slides into an edited video or short clips</span>
     <span class="meta">Complete · 2026</span>
-    <span class="pane" aria-hidden="true"><img src="/img/tadarus-auto-editor/window.webp" width="600" height="281" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img src="/img/tadarus-auto-editor/window.webp" width="1010" height="472" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -392,7 +393,7 @@
     <h3>Diwan</h3>
     <span class="line">Shows what to do first, what to schedule and what can wait</span>
     <span class="meta">Complete · 2026</span>
-    <span class="pane" aria-hidden="true"><img src="/img/diwan/window.webp" width="356" height="167" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img src="/img/diwan/window.webp" width="1064" height="498" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -418,7 +419,7 @@
     <h3>Grant board</h3>
     <span class="line">Puts the next scholarship deadline first and tracks every application</span>
     <span class="meta">Complete · 2026</span>
-    <span class="pane" aria-hidden="true"><img src="/img/grant-board/window.webp" width="400" height="187" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img src="/img/grant-board/window.webp" width="1064" height="498" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -444,7 +445,7 @@
     <h3>Learning Plan Tracker</h3>
     <span class="line">Shows your current study step and when you should finish the whole plan</span>
     <span class="meta">Complete · 2026</span>
-    <span class="pane" aria-hidden="true"><img src="/img/learning-plan-tracker/window.webp" width="780" height="365" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img src="/img/learning-plan-tracker/window.webp" width="1064" height="498" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">

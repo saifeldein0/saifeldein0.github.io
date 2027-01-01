@@ -308,7 +308,7 @@ mark { white-space: nowrap; color: var(--ink); background: var(--blend); border-
 }
 .row:has(summary:focus-visible)::before, .row[open]::before { opacity: 1; }
 .row summary {
-  display: grid; grid-template: auto auto auto / minmax(0, 1fr) 248px 44px; align-items: center; column-gap: 24px;
+  display: grid; grid-template: auto auto auto / minmax(0, 1fr) 340px 44px; align-items: center; column-gap: 24px;
   padding-block: 24px; padding-inline: calc(var(--in) - 1px) 28px; position: relative; list-style: none; cursor: pointer;
 }
 .row summary::-webkit-details-marker { display: none; }
@@ -519,7 +519,7 @@ footer a:hover { text-decoration: underline; text-decoration-thickness: 2px; tex
   .try .reply { min-block-size: 2lh; }
   .bugs .page { grid-template-columns: minmax(0, 1fr) 360px; gap: 24px 40px; }
   .verdict .reply { min-block-size: 3lh; }
-  .row summary { grid-template-columns: minmax(0, 1fr) 200px 44px; column-gap: 20px; }
+  .row summary { grid-template-columns: minmax(0, 1fr) 270px 44px; column-gap: 20px; }
   .detail { grid-template-columns: minmax(0, 1fr); }
   .out { grid-template-columns: minmax(0, 1fr); }
   .out .acts { grid-area: auto; margin-block-start: 8px; }
@@ -532,6 +532,11 @@ footer a:hover { text-decoration: underline; text-decoration-thickness: 2px; tex
   .cat { padding-inline: 20px 18px; gap: 10px; font-size: 17px; min-block-size: 72px; }
   .cat::before { inset-inline-start: 20px; }
   .cat .t { padding-inline-start: 26px; }
+}
+/* the picture gives way before a description needs a third line */
+@media (max-width: 900px) {
+  .row summary { grid-template-columns: minmax(342px, 1fr) minmax(0, 270px) 44px; column-gap: 16px; padding-inline-end: 20px; }
+  .row .line { font-size: 16px; }
 }
 @media (max-width: 720px) {
   :root { --gutter: 20px; --in: 22px; }

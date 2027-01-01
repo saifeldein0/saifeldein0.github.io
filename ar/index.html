@@ -17,6 +17,7 @@
 <script>(function (root) {
   addEventListener('pagereveal', function (e) {
     if (!e.viewTransition) return;
+    e.viewTransition.ready.catch(function () {});
     if (root.dataset.place) e.viewTransition.types.add('lang');
     else e.viewTransition.skipTransition();
   });
@@ -152,7 +153,7 @@
     <h3>مشواري نور</h3>
     <span class="line">ترافق الزوجين في رحلة أطفال الأنابيب مرحلةً مرحلة، وتجمع بيانات بحث تمريضي</span>
     <span class="meta">يعمل الآن · 2026</span>
-    <span class="pane" aria-hidden="true"><img src="/img/mashwary-nour/window.webp" width="631" height="295" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img src="/img/mashwary-nour/window.webp" width="1064" height="498" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -204,7 +205,7 @@
     <h3>تدارس للعلوم الشرعية</h3>
     <span class="line">يبيّن لطالب العلم الشرعي مراحل الطريق، ومن أين يبدأ</span>
     <span class="meta">مكتمل · 2026</span>
-    <span class="pane" aria-hidden="true"><img src="/img/tadarus-academy/window.webp" width="653" height="305" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img src="/img/tadarus-academy/window.webp" width="1064" height="498" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -230,7 +231,7 @@
     <h3>أكاديمية تعلّم القرآن والعربية</h3>
     <span class="line">تحجز الأسر حصص القرآن والعربية وتتابع تقدّم كل طفل</span>
     <span class="meta">قيد البناء · 2026</span>
-    <span class="pane" aria-hidden="true"><img src="/img/quran-academy/window-ar.webp" width="877" height="410" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img src="/img/quran-academy/window-ar.webp" width="1064" height="498" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -256,7 +257,7 @@
     <h3>Cafe-POS</h3>
     <span class="line">يبيّن لصاحب المقهى تكلفة كل مشروب وربحه، حتى مع انقطاع الإنترنت</span>
     <span class="meta">مكتمل · 2026</span>
-    <span class="pane" aria-hidden="true"><img src="/img/cafe-pos/window.webp" width="859" height="402" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img src="/img/cafe-pos/window.webp" width="1064" height="498" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -285,7 +286,7 @@
     <h3>متابعة</h3>
     <span class="line">يساعد الحوامل، ولا سيما في المناطق الريفية ومحدودة الدخل، على متابعة كل فحوصهن</span>
     <span class="meta">مكتمل · 2023</span>
-    <span class="pane" aria-hidden="true"><img class="screens" src="/img/motab3a/window.webp" width="848" height="397" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img class="screens" src="/img/motab3a/window.webp" width="1064" height="498" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -340,7 +341,7 @@
     <h3>مونتاج تدارس</h3>
     <span class="line">يحوّل المحاضرة المسجّلة وشرائحها إلى فيديو ممنتَج أو مقاطع قصيرة</span>
     <span class="meta">مكتمل · 2026</span>
-    <span class="pane" aria-hidden="true"><img src="/img/tadarus-auto-editor/window.webp" width="600" height="281" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img src="/img/tadarus-auto-editor/window.webp" width="1010" height="472" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -366,7 +367,7 @@
     <h3>ميزان</h3>
     <span class="line">الصق ملاحظات مصروفك واعرف كم يمكنك أن تنفق كل يوم</span>
     <span class="meta">مكتمل · 2026</span>
-    <span class="pane" aria-hidden="true"><img src="/img/mizan/window-ar.webp" width="930" height="435" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img src="/img/mizan/window-ar.webp" width="1064" height="498" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -392,7 +393,7 @@
     <h3>ديوان</h3>
     <span class="line">يريك ما تبدأ به وما تخطّط له وما يحتمل التأجيل</span>
     <span class="meta">مكتمل · 2026</span>
-    <span class="pane" aria-hidden="true"><img src="/img/diwan/window-ar.webp" width="540" height="253" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img src="/img/diwan/window-ar.webp" width="1064" height="498" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -418,7 +419,7 @@
     <h3>Grant board</h3>
     <span class="line">يضع أقرب موعد لمنحة أمامك ويتابع كل طلب</span>
     <span class="meta">مكتمل · 2026</span>
-    <span class="pane" aria-hidden="true"><img src="/img/grant-board/window.webp" width="400" height="187" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img src="/img/grant-board/window.webp" width="1064" height="498" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
@@ -444,7 +445,7 @@
     <h3>Learning Plan Tracker</h3>
     <span class="line">يعرض خطوة الدراسة الحالية وموعد إتمام الخطة كلها</span>
     <span class="meta">مكتمل · 2026</span>
-    <span class="pane" aria-hidden="true"><img src="/img/learning-plan-tracker/window.webp" width="780" height="365" alt="" loading="lazy" decoding="async"></span>
+    <span class="pane" aria-hidden="true"><img src="/img/learning-plan-tracker/window.webp" width="1064" height="498" alt="" loading="lazy" decoding="async"></span>
     <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
   </summary>
   <div class="open">
